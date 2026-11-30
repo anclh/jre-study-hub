@@ -767,14 +767,10 @@
     back.innerHTML = `
       <div class="flash-kicker">${brief.n} / ${deck.length} · 背面 ${markChip}</div>
       <h2>${escapeHtml(brief.title_zh || "")}</h2>
-      ${englishFactsHtml(brief)}
       ${memory ? `<section class="flash-block"><h3>五步答題 · 記憶卡</h3>${memory}</section>` : ""}
+      ${flashFactsBlock(brief)}
       ${brief.sample_answer ? `<details class="flash-sample"><summary>閱讀範文</summary>${brief.sample_note ? `<p class="muted">${escapeHtml(brief.sample_note)}</p>` : ""}<div class="flash-sample-text">${escapeHtml(brief.sample_answer)}</div>${englishSampleHtml(brief.sample_answer_en)}</details>` : ""}
-      ${flashBlock("利", "Pros", flashFullItems(brief.pros))}
-      ${flashBlock("弊", "Cons", flashFullItems(brief.cons))}
-      ${flashStanceBlock(brief, stanceShort)}
-      ${flashBlock("措施", "Measures", flashFullItems(brief.measures))}
-      ${flashFactsBlock(brief)}`;
+      ${englishFactsHtml(brief)}`;
     card.classList.toggle("is-flipped", flashFlipped);
     card.scrollTop = 0;
     card.setAttribute("aria-pressed", String(flashFlipped));

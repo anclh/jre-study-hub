@@ -405,18 +405,13 @@
   }
 
   function flashBack(card) {
-    const stance = card.stance_zh || card.flashStance || card.stance_en;
     const facts = factsHtml(card.facts, "text");
     const status = card.factStatus ? `<p class="muted">狀態 · ${escapeHtml(card.factStatus)}</p>` : "";
     return `<h2 class="jre-pf-theme-zh">${escapeHtml(card.title_zh || card.title_en || card.id)}</h2>
-      ${englishFactsHtml(card)}
       ${flashSection("五步答題 · 記憶卡", memoryHtml(card.memory))}
+      ${flashSection("必記 · Facts", status + facts)}
       ${sampleHtml(card)}
-      ${flashSection("利 · Pros", flashList(card.pros_zh, card.pros_en), "pros")}
-      ${flashSection("弊 · Cons", flashList(card.cons_zh, card.cons_en), "cons")}
-      ${flashSection("立場 · Stance", (stance ? bilingualBlock(stance, card.stance_en) : "") + flashList(card.stancePoints), "stance")}
-      ${flashSection("措施 · Measures", measuresBilingual(card))}
-      ${flashSection("必記 · Facts", status + facts)}`;
+      ${englishFactsHtml(card)}`;
   }
 
   function englishGloss({ title_en, heading }) {
