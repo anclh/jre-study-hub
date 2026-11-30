@@ -45,6 +45,14 @@
       card.prompt_en,
       card.stance_zh,
       card.stance_en,
+      card.flashStance,
+      ...(card.stancePoints || []),
+      card.factStatus,
+      card.memory?.stance,
+      ...(card.memory?.arguments || []),
+      card.memory?.rebuttal,
+      card.memory?.recommendation,
+      card.memory?.closing,
       ...(card.pros_zh || []),
       ...(card.pros_en || []),
       ...(card.cons_zh || []),
@@ -111,9 +119,10 @@
     }
   }
 
-  function factsBilingual(facts) {
-    if (!facts.length) return '<p class="muted">—</p>';
-    return `<ul class="facts-list">${facts.map((fact) => {
+  function factsHtml(facts, lang) {
+    const rows = facts.map((fact) => {
+      const content = lang ? escapeHtml(fact[lang]) : pairHtml(fact.text, fact.text_en);
+      if (!content) return "";
       const sources = new Map();
       for (const source of Array.isArray(fact.urls) ? fact.urls : []) {
         const url = httpsUrl(source?.url);
@@ -124,8 +133,9 @@
       const links = [...sources].map(([href, label]) =>
         `<a href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} ↗</a>`
       ).join("");
-      return `<li>${pairHtml(fact.text, fact.text_en)}${links ? `<div class="fact-links">${links}</div>` : ""}</li>`;
-    }).join("")}</ul>`;
+      return `<li>${content}${links ? `<div class="fact-links">${links}</div>` : ""}</li>`;
+    }).join("");
+    return rows ? `<ul class="facts-list">${rows}</ul>` : "";
   }
 
   function measuresBilingual(card, omitKey = false) {
@@ -225,7 +235,7 @@
           ${keyMeasureHtml(card)}
           <div class="brief-section">
             <h4>必記事實 · Key facts</h4>
-            ${factsBilingual(card.facts)}
+            ${factsHtml(card.facts) || '<p class="muted">—</p>'}
           </div>
           <div class="brief-section pros">
             <h4>利 · Pros</h4>
@@ -332,42 +342,114 @@
 
   function flashFront(card) {
     return `<div class="jre-pf-theme">
-      <div class="jre-pf-theme-zh">${escapeHtml(card.title_zh || card.title_en || card.id)}</div>
-      <div class="jre-pf-theme-en" lang="en">${escapeHtml(card.title_en)}</div>
+      <h2 class="jre-pf-theme-zh">${escapeHtml(card.title_zh || card.title_en || card.id)}</h2>
+      <div class="jre-pf-theme-en" lang="en">${escapeHtml(card.title_en || card.englishGloss)}</div>
+      ${card.title_en && card.englishGloss !== card.title_en
+        ? `<div class="jre-pf-theme-en" lang="en">${escapeHtml(card.englishGloss)}</div>` : ""}
     </div>
     <div class="jre-pf-prompt-block">
       <h4>考試式題目 · Exam prompt</h4>
       ${bilingualBlock(card.prompt_zh, card.prompt_en)}
     </div>
     <div class="jre-pf-stance-front">
-      <div class="label">建議立場 · Stance</div>
-      ${bilingualBlock(card.stance_zh, card.stance_en)}
+      <div class="label">立場 · Stance</div>
+      ${bilingualBlock(card.flashStance || card.memory?.stance || card.stance_zh)}
     </div>`;
   }
 
+  function flashSection(heading, content, className = "") {
+    return content ? `<section class="jre-pf-sec ${className}"><h3>${heading}</h3>${content}</section>` : "";
+  }
+
+  function flashList(zh, en) {
+    return zh?.length || en?.length ? bilingualBlock(zh, en, true) : "";
+  }
+
+  function memoryHtml(memory) {
+    const { stance, arguments: reasons, rebuttal, recommendation, closing } = memory || {};
+    if (!Array.isArray(reasons) || reasons.length !== 2) return "";
+    if (![stance, ...reasons, rebuttal, recommendation, closing].every((text) => typeof text === "string" && text.trim())) return "";
+    return `<dl class="policy-memory">
+      <div><dt>立場</dt><dd>${escapeHtml(stance)}</dd></div>
+      <div><dt>兩項理據</dt><dd><ol>${reasons.map((reason) => `<li>${escapeHtml(reason)}</li>`).join("")}</ol></dd></div>
+      <div><dt>反駁</dt><dd>${escapeHtml(rebuttal)}</dd></div>
+      <div><dt>建議</dt><dd>${escapeHtml(recommendation)}</dd></div>
+      <div><dt>短結</dt><dd>${escapeHtml(closing)}</dd></div>
+    </dl>`;
+  }
+
+  function englishFactsHtml(card) {
+    const facts = factsHtml(card.facts, "text_en");
+    const measure = card.measures_en[card.keyMeasureIndex];
+    if (!facts && !measure) return "";
+    return `<details class="policy-flash-details">
+      <summary>重要資料 · <span lang="en">Key facts in English</span></summary>
+      <div lang="en">
+        ${facts}
+        ${measure ? `<p><strong>Key measure</strong><br>${escapeHtml(measure)}</p>` : ""}
+      </div>
+    </details>`;
+  }
+
+  function sampleHtml(card) {
+    if (!card.sampleAnswer) return "";
+    return `<details class="policy-flash-details">
+      <summary>閱讀範文</summary>
+      ${card.sampleNote ? `<p class="muted">${escapeHtml(card.sampleNote)}</p>` : ""}
+      <p class="policy-sample-text">${escapeHtml(card.sampleAnswer)}</p>
+      ${card.sampleAnswerEn ? `<details class="policy-flash-details" lang="en">
+        <summary>英文版 / English version</summary>
+        <p class="policy-sample-text">${escapeHtml(card.sampleAnswerEn)}</p>
+      </details>` : ""}
+    </details>`;
+  }
+
   function flashBack(card) {
-    const measures = measuresBilingual(card, true);
-    return `${keyMeasureHtml(card)}
-      <section class="jre-pf-sec">
-        <h4>必記事實 · Key facts</h4>
-        ${factsBilingual(card.facts)}
-      </section>
-      <section class="jre-pf-sec pros">
-        <h4>利 · Pros</h4>
-        ${bilingualBlock(card.pros_zh, card.pros_en, true)}
-      </section>
-      <section class="jre-pf-sec cons">
-        <h4>弊 · Cons</h4>
-        ${bilingualBlock(card.cons_zh, card.cons_en, true)}
-      </section>
-      <section class="jre-pf-sec stance">
-        <h4>建議立場 · Stance</h4>
-        ${bilingualBlock(card.stance_zh, card.stance_en)}
-      </section>
-      ${measures ? `<section class="jre-pf-sec">
-        <h4>${card.keyMeasureIndex === -1 ? "措施 · Measures" : "其他措施 · Other measures"}</h4>
-        ${measures}
-      </section>` : ""}`;
+    const stance = card.stance_zh || card.flashStance || card.stance_en;
+    const facts = factsHtml(card.facts, "text");
+    const status = card.factStatus ? `<p class="muted">狀態 · ${escapeHtml(card.factStatus)}</p>` : "";
+    return `<h2 class="jre-pf-theme-zh">${escapeHtml(card.title_zh || card.title_en || card.id)}</h2>
+      ${englishFactsHtml(card)}
+      ${flashSection("五步答題 · 記憶卡", memoryHtml(card.memory))}
+      ${sampleHtml(card)}
+      ${flashSection("利 · Pros", flashList(card.pros_zh, card.pros_en), "pros")}
+      ${flashSection("弊 · Cons", flashList(card.cons_zh, card.cons_en), "cons")}
+      ${flashSection("立場 · Stance", (stance ? bilingualBlock(stance, card.stance_en) : "") + flashList(card.stancePoints), "stance")}
+      ${flashSection("措施 · Measures", measuresBilingual(card))}
+      ${flashSection("必記 · Facts", status + facts)}`;
+  }
+
+  function englishGloss({ title_en, heading }) {
+    const title = String(title_en || "").trim();
+    const head = String(heading || "").split("·")[0].trim();
+    if (!head || /[\u4e00-\u9fff]/.test(head)) return title;
+    if (!title || title.includes(head) || head.includes(title)) return title || head;
+    return `${title} · ${head}`;
+  }
+
+  // Match Q2's two-pass quick-reference assignment. Legacy rows lack IDs and
+  // some numbers changed when topics were inserted. Reserve title hits first.
+  function flashStances(briefs, quickRef) {
+    const rows = (quickRef || []).map((row) => ({
+      ...row,
+      parts: String(row.theme || "").split(/[／/、]/).map((part) => part.trim()).filter((part) => part.length >= 2),
+      used: false,
+    }));
+    const matched = new Map();
+    for (const brief of briefs) {
+      const title = brief.title_zh || brief.title || "";
+      const row = rows.find((entry) => !entry.used && entry.parts.some((part) => title.includes(part)));
+      if (!row) continue;
+      row.used = true;
+      matched.set(brief.id, row.stance_one_liner);
+    }
+    for (const brief of briefs) {
+      if (matched.has(brief.id)) continue;
+      const row = rows.find((entry) => !entry.used && entry.n === brief.n);
+      if (row) row.used = true;
+      matched.set(brief.id, row?.stance_one_liner || "");
+    }
+    return matched;
   }
 
   async function loadJson(url) {
@@ -385,7 +467,8 @@
         loadJson(ENGLISH_URL).catch(() => ({})),
       ]);
       if (!Array.isArray(q2?.briefs) || !q2.briefs.length) throw new Error("Missing Q2 briefs");
-      const cards = q2.briefs.map((brief) => {
+      const stances = flashStances(q2.briefs, q2.quick_ref);
+      const cards = q2.briefs.slice().sort((a, b) => (a.n || 0) - (b.n || 0)).map((brief) => {
         const notes = english?.[brief.id] || {};
         const measures = brief.measures || notes.measures_zh || [];
         const key = brief.key_measure;
@@ -398,12 +481,20 @@
           id: brief.id,
           n: brief.n,
           title_zh: brief.title_zh || brief.title,
-          title_en: brief.title_en,
+          title_en: String(brief.title_en || "").trim(),
+          englishGloss: englishGloss(brief),
           theme_ids: brief.theme_ids,
           prompt_zh: brief.prompt,
           prompt_en: notes.prompt,
           stance_zh: brief.stance || notes.stance_zh,
           stance_en: notes.stance,
+          flashStance: stances.get(brief.id) || String(brief.stance || "").replace(/\s+/g, " ").trim(),
+          stancePoints: brief.stance_points,
+          memory: brief.memory,
+          sampleAnswer: brief.sample_answer,
+          sampleAnswerEn: brief.sample_answer_en,
+          sampleNote: brief.sample_note,
+          factStatus: brief.fact_status,
           pros_zh: brief.pros || notes.pros_zh,
           cons_zh: brief.cons || notes.cons_zh,
           measures_zh: measures,

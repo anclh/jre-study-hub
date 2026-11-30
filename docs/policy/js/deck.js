@@ -84,6 +84,7 @@
         $("complete").focus();
         return;
       }
+      surface.dataset.id = card.id;
       front.innerHTML = renderFront(card);
       back.innerHTML = renderBack(card);
       showSide(false);
@@ -140,7 +141,7 @@
     });
 
     dialog.addEventListener("keydown", (event) => {
-      if ($("stage").hidden || event.target.closest("a")) return;
+      if ($("stage").hidden || event.target.closest("a, details")) return;
       if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         event.preventDefault();
         go(event.key === "ArrowLeft" ? -1 : 1);
@@ -152,10 +153,10 @@
     });
 
     surface.addEventListener("click", (event) => {
-      if (!event.target.closest("a")) showSide(!flipped);
+      if (!event.target.closest("a, details")) showSide(!flipped);
     });
     surface.addEventListener("touchstart", (event) => {
-      touch = event.touches.length === 1 && !event.target.closest("a") ? event.touches[0] : null;
+      touch = event.touches.length === 1 && !event.target.closest("a, details") ? event.touches[0] : null;
     }, { passive: true });
     surface.addEventListener("touchcancel", () => { touch = null; });
     surface.addEventListener("touchend", (event) => {
