@@ -370,32 +370,38 @@ textarea {
   z-index: 80;
   --flash-top: calc(var(--hub-tab-h, 56px) + env(safe-area-inset-top, 0px));
   --flash-width: min(100%, 72rem);
-  inset: var(--flash-top) 0 0;
-  box-sizing: border-box;
+  top: var(--flash-top);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: calc(100vh - var(--flash-top));
+  height: calc(100dvh - var(--flash-top));
   max-height: calc(100dvh - var(--flash-top));
-  display: flex; flex-direction: column; gap: var(--space-2);
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: var(--space-2);
   padding: var(--space-2) max(clamp(0.75rem, 2.5vw, 1.5rem), env(safe-area-inset-right)) max(var(--space-3), env(safe-area-inset-bottom)) max(clamp(0.75rem, 2.5vw, 1.5rem), env(safe-area-inset-left));
   background: var(--bg);
-  overflow: auto;
+  overflow: hidden;
   overscroll-behavior: contain;
-  -webkit-overflow-scrolling: touch;
 }
 .flash-overlay[hidden] { display: none !important; }
 body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
-.flash-overlay > :is(.flash-bar, .flash-card, .flash-nav) {
+.flash-overlay > :is(.flash-bar, .flash-card, .flash-hint, .flash-nav) {
   width: 100%;
   max-width: var(--flash-width);
   margin-inline: auto;
 }
-.flash-bar { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; flex: 0 0 auto; }
+.flash-bar { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
 .flash-bar .btn { min-height: 44px; font-size: 0.95rem; }
 .flash-progress { font-weight: 700; font-size: 1rem; font-variant-numeric: tabular-nums; }
 .flash-score { margin-left: auto; color: var(--muted); font-size: 0.95rem; }
 .flash-card {
   display: block;
-  flex: 1 1 auto;
   box-sizing: border-box;
-  min-height: 12rem;
+  height: 100%;
+  min-height: 0;
   text-align: left;
   font: clamp(1.125rem, 1.85vw, 1.32rem)/1.65 var(--font-body);
   color: inherit;
@@ -406,7 +412,8 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
   background: var(--card);
 
   padding: clamp(1.25rem, 3vw, 2.25rem);
-  overflow: auto;
+  overflow-y: auto;
+  overflow-x: hidden;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
   touch-action: pan-y pinch-zoom;

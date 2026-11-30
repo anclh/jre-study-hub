@@ -650,15 +650,23 @@
 
 .policy-study .policy-deck {
   box-sizing: border-box;
+  position: fixed;
+  inset: 0;
   width: 100%;
-  height: 100%;
+  height: 100vh;
   height: 100dvh;
   max-width: none;
   max-height: none;
   margin: 0;
   border: 0;
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
   overflow: hidden;
   color: var(--color-ink);
+}
+
+.policy-study .policy-deck[open] {
+  display: flex;
+  flex-direction: column;
 }
 
 .policy-study .policy-deck:not([open]),
@@ -666,9 +674,14 @@
 
 .policy-study .policy-deck .jre-pf-shell {
   box-sizing: border-box;
+  flex: 1 1 0%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
   max-width: min(100%, 72rem);
   padding: var(--space-2) clamp(0.75rem, 2.5vw, 1.5rem) var(--space-3);
-  overflow: auto;
+  overflow: hidden;
   overscroll-behavior: contain;
 }
 
@@ -683,25 +696,56 @@
 
 .policy-study .policy-deck .jre-pf-stage:not([hidden]) {
   display: grid;
-  grid-template-rows: minmax(12rem, 1fr) auto auto auto;
+  grid-template-rows: minmax(0, 1fr) auto auto auto;
+  gap: var(--space-2);
+  height: 100%;
+  min-height: 0;
 }
 
-.policy-study .policy-deck .jre-pf-flip-scene { min-height: 0; touch-action: pan-y pinch-zoom; }
+.policy-study .policy-deck .jre-pf-summary:not([hidden]) {
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
 
-.policy-study .policy-deck .jre-pf-flip-card {
+.policy-study .policy-deck .jre-pf-flip-scene {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  align-items: stretch;
+  justify-items: stretch;
+  width: 100%;
   height: 100%;
   min-height: 0;
   touch-action: pan-y pinch-zoom;
 }
 
+.policy-study .policy-deck .jre-pf-flip-card {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  touch-action: pan-y pinch-zoom;
+}
+
+.policy-study .policy-deck .jre-pf-flip-inner {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
 .policy-study .policy-deck .jre-pf-nav { grid-template-columns: 1fr 1.25fr 1fr; }
 .policy-study .policy-deck .jre-pf-nav button { padding-inline: var(--space-2); }
+.policy-study .policy-deck :is(.jre-pf-nav, .jre-pf-actions, .jre-pf-swipe-hint) { margin-top: 0; }
 .policy-study .policy-deck .jre-pf-btn {
-  min-height: 54px;
+  min-height: 52px;
   font-size: clamp(1rem, 1.6vw, 1.15rem);
 }
 
 .policy-study .policy-deck .jre-pf-face {
+  box-sizing: border-box;
   padding: clamp(1.25rem, 3vw, 2.25rem);
   gap: clamp(0.85rem, 2vw, 1.35rem);
   overscroll-behavior: contain;
@@ -753,21 +797,27 @@
 .policy-study .policy-deck .facts-list { list-style: none; padding: 0; }
 
 @media (min-width: 48rem) {
-  .policy-study .policy-deck .jre-pf-stage {
+  .policy-study .policy-deck .jre-pf-stage:not([hidden]) {
     grid-template-columns: 3fr 2fr;
-    grid-template-rows: minmax(12rem, 1fr) auto auto;
+    grid-template-rows: minmax(0, 1fr) auto auto;
     gap: var(--space-2);
   }
 
   .policy-study .policy-deck :is(.jre-pf-flip-scene, .jre-pf-swipe-hint) { grid-column: 1 / -1; }
-  .policy-study .policy-deck :is(.jre-pf-nav, .jre-pf-actions, .jre-pf-swipe-hint) { margin-top: 0; }
 }
 
 /* Keep momentum scrolling on an ordinary, untransformed face on touch layouts. */
 @media (max-width: 75rem), (any-pointer: coarse) {
   .policy-study .policy-deck .jre-pf-flip-scene { perspective: none; }
   .policy-study .policy-deck .jre-pf-flip-card.is-flipped .jre-pf-flip-inner { transform: none; }
-  .policy-study .policy-deck .jre-pf-face { transform: none; }
+  .policy-study .policy-deck .jre-pf-face {
+    position: static;
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    transform: none;
+  }
   .policy-study .policy-deck .jre-pf-face[inert] { display: none; }
 }
 
