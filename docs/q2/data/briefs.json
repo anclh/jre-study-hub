@@ -4907,7 +4907,12 @@
           "url": "https://www.info.gov.hk/gia/general/202611/24/P2026112400508.htm",
           "text_en": "The proposed Building Maintenance Support and Services Council would help owners arrange building inspections, run and assess tenders and monitor work on site."
         }
-      ]
+      ],
+      "memory": {
+        "benefit": "開工前審核施工方案同臨時保護，及早發現消防同工程風險。",
+        "risk": "審批積壓可能拖慢急修，令舊樓安全隱患持續。",
+        "action": "按風險分流，急修設限時快線兼保留安全覆核，並支援業主公開招標。"
+      }
     },
     {
       "id": "ride-hailing-licensing",
@@ -4936,7 +4941,12 @@
           "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600455.htm",
           "text_en": "On 26 November 2026 the Transport Department said driver permit applications would open at 10 am on 30 November 2026. A separate public application round for vehicle permits was planned for early 2027."
         }
-      ]
+      ],
+      "memory": {
+        "benefit": "初期設車輛上限，有助控制新增車流，觀察道路負荷同的士服務變化。",
+        "risk": "供應不足或令繁忙時段等車更耐、偏遠地區選擇更少。",
+        "action": "分區追蹤等候時間、繁忙路段車流同的士服務，定期檢討一萬個車輛許可證上限。"
+      }
     }
   ],
   "pair_kits": [

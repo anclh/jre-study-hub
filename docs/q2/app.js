@@ -114,6 +114,11 @@
 
   function applyHash() {
     const h = (location.hash || "").replace(/^#/, "");
+    if (h === "memory-guide") {
+      showPanel("bank");
+      scrollToId(h);
+      return;
+    }
     const known = new Set([
       "structure",
       "tips",
@@ -130,6 +135,9 @@
 
   applyHash();
   window.addEventListener("hashchange", applyHash);
+  $("#tipsMemoryGuide")?.addEventListener("click", () => {
+    if (location.hash === "#memory-guide") applyHash();
+  });
   document.addEventListener("click", (e) => {
     const a = e.target.closest("[data-goto]");
     if (!a) return;
@@ -388,6 +396,8 @@
     const sourcesEl = $("#briefsSources");
     if (!list) return;
 
+    const briefs = filteredBriefs();
+    renderMemoryGuide(briefs);
     if (!briefsData) {
       countEl.textContent = "題庫: —";
       list.innerHTML = `<div class="empty">無法載入 data/briefs.json</div>`;
@@ -395,8 +405,6 @@
       return;
     }
 
-    const briefs = filteredBriefs();
-    renderMemoryGuide();
     countEl.textContent = `題庫: ${briefs.length}`;
     list.innerHTML = "";
     if (!briefs.length) {
@@ -557,10 +565,12 @@
 
   async function loadBriefs() {
     try {
-      const res = await fetch("./data/briefs.json?v=20261130c", { cache: "no-store" });
+      const res = await fetch("./data/briefs.json?v=20261130d", { cache: "no-store" });
       if (!res.ok) throw new Error(String(res.status));
-      briefsData = await res.json();
-      const extras = (briefsData.briefs || []).map((b) => ({
+      const data = await res.json();
+      if (!Array.isArray(data?.briefs)) throw new Error("Missing briefs");
+      briefsData = data;
+      const extras = briefsData.briefs.map((b) => ({
         id: b.id,
         title_zh: b.title_zh || b.heading || b.id,
         prompt: b.prompt || "",
@@ -584,33 +594,35 @@
     renderDrill(pick);
     renderBriefs();
     renderPairKits();
-    renderMemoryGuide();
-  }
-
-  function hasMemoryCard(brief) {
-    const memory = brief.memory;
-    return Boolean(memory?.benefit && memory.risk && memory.action);
   }
 
   function memoryRows(brief) {
-    if (!hasMemoryCard(brief)) return "";
-    const memory = brief.memory;
-    return `<dl class="memory-rows"><div><dt>利</dt><dd>${escapeHtml(memory.benefit)}</dd></div><div><dt>弊</dt><dd>${escapeHtml(memory.risk)}</dd></div><div><dt>做</dt><dd>${escapeHtml(memory.action)}</dd></div></dl>`;
+    const { benefit, risk, action } = brief.memory || {};
+    if (![benefit, risk, action].every((text) => typeof text === "string" && text.trim())) return "";
+    return `<dl class="memory-rows"><div><dt>利</dt><dd>${escapeHtml(benefit)}</dd></div><div><dt>弊</dt><dd>${escapeHtml(risk)}</dd></div><div><dt>做</dt><dd>${escapeHtml(action)}</dd></div></dl>`;
   }
 
-  function renderMemoryGuide() {
-    const el = $("#memory-guide-list");
-    if (!el) return;
-    const title = $("#memory-guide-title");
-    if (title && briefsData) {
-      const total = briefsData.briefs.filter(hasMemoryCard).length;
-      title.textContent = `利 → 弊 → 做｜${total} 題記憶卡`;
-    }
-    const briefs = briefsData ? filteredBriefs() : [];
-    el.innerHTML = briefs.length ? briefs.map((brief) => {
+  function renderMemoryGuide(briefs) {
+    const list = $("#memory-guide-list");
+    if (!list) return;
+    const cards = new Map();
+    for (const brief of briefs) {
+      if (!brief.id || cards.has(brief.id)) continue;
       const rows = memoryRows(brief);
-      return rows ? `<details class="memory-card"><summary>${escapeHtml(String(brief.n))}. ${escapeHtml(brief.title_zh || brief.title || "")}</summary>${rows}</details>` : "";
-    }).join("") : '<p>沒有符合條件的記憶卡。</p>';
+      if (!rows) continue;
+      const label = `${brief.n}. ${brief.title_zh || brief.title || ""}`;
+      cards.set(brief.id, `<details class="memory-card" data-id="${escapeAttr(brief.id)}"><summary>${escapeHtml(label)}</summary>${rows}</details>`);
+    }
+
+    list.innerHTML = cards.size
+      ? Array.from(cards.values()).join("")
+      : "<p>沒有符合條件的記憶卡。</p>";
+    const heading = $("#memory-guide-title");
+    if (heading) {
+      heading.textContent = briefsData
+        ? `利 → 弊 → 做｜${cards.size} 題記憶卡`
+        : "利 → 弊 → 做｜記憶卡";
+    }
   }
 
   function renderPairKits() {
@@ -743,11 +755,12 @@
       <p class="flash-kicker">立場 · Stance</p>
       <p class="flash-stance">${escapeHtml(stanceShort)}</p>
       <p class="flash-tap">點一下翻面</p>`;
+    const memory = memoryRows(brief);
     back.innerHTML = `
       <div class="flash-kicker">${brief.n} / ${deck.length} · 背面 ${markChip}</div>
       <h2>${escapeHtml(brief.title_zh || "")}</h2>
       ${englishFactsHtml(brief)}
-      ${brief.memory ? `<section class="flash-block"><h3>利 → 弊 → 做 · 記憶卡</h3>${memoryRows(brief)}</section>` : ""}
+      ${memory ? `<section class="flash-block"><h3>利 → 弊 → 做 · 記憶卡</h3>${memory}</section>` : ""}
       ${brief.sample_answer ? `<details class="flash-sample"><summary>閱讀範文</summary>${brief.sample_note ? `<p class="muted">${escapeHtml(brief.sample_note)}</p>` : ""}<div class="flash-sample-text">${escapeHtml(brief.sample_answer)}</div>${englishSampleHtml(brief.sample_answer_en)}</details>` : ""}
       ${flashBlock("利", "Pros", flashFullItems(brief.pros))}
       ${flashBlock("弊", "Cons", flashFullItems(brief.cons))}
