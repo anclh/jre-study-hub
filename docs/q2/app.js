@@ -156,7 +156,7 @@
   function briefMatches(brief) {
     const q = bankQuery.trim().toLowerCase();
     if (!q) return true;
-    const factText = (brief.facts || []).map((f) => f.text).join(" ");
+    const factText = (brief.facts || []).flatMap((fact) => [fact.text, fact.text_en]).join(" ");
     const hay = [
       brief.title_zh,
       brief.title_en,
@@ -168,6 +168,7 @@
       ...(brief.stance_points || []),
       ...(brief.measures || []),
       factText,
+      brief.key_measure?.text_en || "",
       brief.fact_status || "",
       ...(brief.theme_ids || []).map(themeLabel),
       brief.sample_answer || "",
@@ -249,20 +250,32 @@
     return `<details class="brief-nest"><summary>${summary}</summary><div class="brief-nest-body">${innerHtml}</div></details>`;
   }
 
-  function factsListHtml(facts) {
-    const items = (facts || [])
-      .map((f) => {
-        const text = String((f && f.text) || "").trim();
+  function factItemsHtml(facts, english = false) {
+    return (facts || [])
+      .map((fact) => {
+        const text = String((english ? fact?.text_en : fact?.text) || "").trim();
         if (!text) return "";
-        const url = String((f && f.url) || "").trim();
+        const url = String(fact?.url || "").trim();
+        const linkLabel = english ? "Source" : "來源";
         const link = url
-          ? `<br><a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">來源 ↗</a>`
+          ? `<br><a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">${linkLabel} ↗</a>`
           : "";
         return `<li>${escapeHtml(text)}${link}</li>`;
       })
-      .filter(Boolean);
-    if (!items.length) return "";
-    return `<ul class="facts-list">${items.join("")}</ul>`;
+      .join("");
+  }
+
+  function englishFactsHtml(brief) {
+    const facts = factItemsHtml(brief.facts, true);
+    const measure = brief.key_measure?.text_en;
+    if (!facts && !measure) return "";
+    return `<details class="english-sample english-facts">
+      <summary>重要資料 · <span lang="en-HK">Key facts in English</span></summary>
+      <div class="english-sample-text" lang="en-HK">
+        ${facts ? `<ul class="facts-list">${facts}</ul>` : ""}
+        ${measure ? `<p><strong>Key measure</strong><br>${escapeHtml(measure)}</p>` : ""}
+      </div>
+    </details>`;
   }
 
   function factStatusHtml(brief) {
@@ -284,10 +297,10 @@
       nestBlock("開首句", outline.stance ? `<p>${escapeHtml(outline.stance)}</p>` : ""),
     ].join("");
     const support = listHtml(brief.pros, false);
-    const facts = factsListHtml(brief.facts);
+    const facts = factItemsHtml(brief.facts);
     const argumentBody = [
       support ? `<p class="brief-sub">支持論點</p>${support}` : "",
-      facts ? `<p class="brief-sub">例子／硬數</p>${factStatusHtml(brief)}${facts}` : "",
+      facts ? `<p class="brief-sub">例子／硬數</p>${factStatusHtml(brief)}${englishFactsHtml(brief)}<ul class="facts-list">${facts}</ul>` : "",
       nestBlock("大綱理據", outline.arguments?.length ? listHtml(outline.arguments, true) : ""),
     ].join("");
     const cons = listHtml(brief.cons, false);
@@ -544,7 +557,7 @@
 
   async function loadBriefs() {
     try {
-      const res = await fetch("./data/briefs.json?v=20261130b", { cache: "no-store" });
+      const res = await fetch("./data/briefs.json?v=20261130c", { cache: "no-store" });
       if (!res.ok) throw new Error(String(res.status));
       briefsData = await res.json();
       const extras = (briefsData.briefs || []).map((b) => ({
@@ -630,7 +643,7 @@
     renderBriefs();
   });
 
-  /* —— 閃卡：題庫 briefs，中文題幹 + 英文主題，唔譯政策事實 —— */
+  /* 題庫閃卡 */
   const STORAGE_FLASH = "jre-q2-flash-v1";
   let flashIndex = 0;
   let flashFlipped = false;
@@ -679,21 +692,11 @@
   }
 
   function flashFactsBlock(brief) {
-    const items = (brief.facts || [])
-      .map((f) => {
-        const text = String((f && f.text) || "").trim();
-        if (!text) return "";
-        const url = String((f && f.url) || "").trim();
-        const link = url
-          ? `<br><a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">來源 ↗</a>`
-          : "";
-        return `<li>${escapeHtml(text)}${link}</li>`;
-      })
-      .filter(Boolean);
+    const items = factItemsHtml(brief.facts);
     const status = factStatusHtml(brief);
     if (!items.length && !status) return "";
     return `<section class="flash-block"><h3>必記 <span>Facts</span></h3>${status}${
-      items.length ? `<ul>${items.join("")}</ul>` : ""
+      items.length ? `<ul>${items}</ul>` : ""
     }</section>`;
   }
 
@@ -736,13 +739,14 @@
       <p class="flash-kicker">中文題目</p>
       <p class="flash-prompt">${escapeHtml(brief.prompt || "")}</p>
       ${extraEn ? `<p class="flash-kicker">English</p><p class="flash-en">${escapeHtml(extraEn)}</p>` : ""}
-      <p class="flash-tap">題幹只有中文。英文係主題（title／heading），唔另譯題目或事實。</p>
+      <p class="flash-tap">重點資料英文版喺背面。</p>
       <p class="flash-kicker">立場 · Stance</p>
       <p class="flash-stance">${escapeHtml(stanceShort)}</p>
       <p class="flash-tap">點一下翻面</p>`;
     back.innerHTML = `
       <div class="flash-kicker">${brief.n} / ${deck.length} · 背面 ${markChip}</div>
       <h2>${escapeHtml(brief.title_zh || "")}</h2>
+      ${englishFactsHtml(brief)}
       ${brief.memory ? `<section class="flash-block"><h3>利 → 弊 → 做 · 記憶卡</h3>${memoryRows(brief)}</section>` : ""}
       ${brief.sample_answer ? `<details class="flash-sample"><summary>閱讀範文</summary>${brief.sample_note ? `<p class="muted">${escapeHtml(brief.sample_note)}</p>` : ""}<div class="flash-sample-text">${escapeHtml(brief.sample_answer)}</div>${englishSampleHtml(brief.sample_answer_en)}</details>` : ""}
       ${flashBlock("利", "Pros", flashFullItems(brief.pros))}
