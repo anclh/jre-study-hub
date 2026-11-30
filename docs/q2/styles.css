@@ -639,6 +639,7 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
 .memory-rows > div { display: grid; grid-template-columns: 4em minmax(0, 1fr); gap: var(--space-2); }
 .memory-rows dt { font-weight: 700; color: var(--accent); }
 .memory-rows dd { margin: 0; overflow-wrap: anywhere; }
+.flash-card .memory-rows > div { grid-template-columns: 4.5em minmax(0, 1fr); }
 .memory-rows ol { margin: 0; padding-inline-start: 1.35em; }
 .memory-rows li + li { margin-top: var(--space-2); }
 
