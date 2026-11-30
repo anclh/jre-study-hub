@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="../shell/tabbar.css?v=20261111" />
   <link rel="stylesheet" href="../shell/study-theme.css?v=20261127type" />
   <link rel="stylesheet" href="../shared/exam-workspace.css?v=20261127type" />
-  <link rel="stylesheet" href="styles.css?v=20261130five" />
+  <link rel="stylesheet" href="styles.css?v=20261130tablet" />
   <link rel="stylesheet" href="../shared/reference-lookup.css?v=20261123b" />
 </head>
 <body class="study-screen exam-screen">
@@ -470,15 +470,16 @@
     <p class="flash-hint" id="flashHint">點卡片翻面</p>
     <div class="flash-nav">
       <button type="button" class="btn" id="flashPrev">上一張</button>
+      <button type="button" class="btn" id="flashFlip" aria-controls="flashCard" aria-pressed="false">翻面</button>
+      <button type="button" class="btn" id="flashNext">下一張</button>
       <button type="button" class="btn" id="flashUnknown">未識</button>
       <button type="button" class="btn" id="flashKnown">識</button>
-      <button type="button" class="btn" id="flashNext">下一張</button>
     </div>
   </div>
   <div class="toast" id="toast" role="status"></div>
   <script src="../shared/reference-lookup.js?v=20261123b"></script>
   <script>JreReferenceLookup.mount({base: "../"});</script>
-  <script src="app.js?v=20261130stance"></script>
+  <script src="app.js?v=20261130tablet"></script>
   <script src="../phrases/app.js?v=20261108b"></script>
   <script src="../shell/tabbar.js?v=20261109a"></script>
 </body>

@@ -777,7 +777,8 @@
       ${flashFactsBlock(brief)}`;
     card.classList.toggle("is-flipped", flashFlipped);
     card.scrollTop = 0;
-    card.setAttribute("aria-pressed", flashFlipped ? "true" : "false");
+    card.setAttribute("aria-pressed", String(flashFlipped));
+    $("#flashFlip")?.setAttribute("aria-pressed", String(flashFlipped));
     const progress = $("#flashProgress");
     if (progress) progress.textContent = `${flashIndex + 1} / ${deck.length}`;
     const deckMarks = deck.map((entry) => flashMarks[entry.id]);
@@ -833,20 +834,24 @@
     renderFlash();
   }
 
+  function flipFlash() {
+    flashFlipped = !flashFlipped;
+    renderFlash();
+  }
+
   const btnFlashcards = $("#btnFlashcards");
   if (btnFlashcards) btnFlashcards.addEventListener("click", openFlash);
   $("#flashClose")?.addEventListener("click", closeFlash);
+  $("#flashFlip")?.addEventListener("click", flipFlash);
   $("#flashCard")?.addEventListener("click", (e) => {
     if (e.target.closest("a, details")) return;
-    flashFlipped = !flashFlipped;
-    renderFlash();
+    flipFlash();
   });
   $("#flashCard")?.addEventListener("keydown", (e) => {
     if (e.key !== " " && e.key !== "Enter") return;
     if (e.target.closest("a, details")) return;
     e.preventDefault();
-    flashFlipped = !flashFlipped;
-    renderFlash();
+    flipFlash();
   });
   $("#flashPrev")?.addEventListener("click", () => stepFlash(-1));
   $("#flashNext")?.addEventListener("click", () => stepFlash(1));
