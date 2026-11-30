@@ -565,7 +565,7 @@
 
   async function loadBriefs() {
     try {
-      const res = await fetch("./data/briefs.json?v=20261130urbtix", { cache: "no-store" });
+      const res = await fetch("./data/briefs.json?v=20261130five", { cache: "no-store" });
       if (!res.ok) throw new Error(String(res.status));
       const data = await res.json();
       if (!Array.isArray(data?.briefs)) throw new Error("Missing briefs");
@@ -597,9 +597,16 @@
   }
 
   function memoryRows(brief) {
-    const { benefit, risk, action } = brief.memory || {};
-    if (![benefit, risk, action].every((text) => typeof text === "string" && text.trim())) return "";
-    return `<dl class="memory-rows"><div><dt>利</dt><dd>${escapeHtml(benefit)}</dd></div><div><dt>弊</dt><dd>${escapeHtml(risk)}</dd></div><div><dt>做</dt><dd>${escapeHtml(action)}</dd></div></dl>`;
+    const { stance, arguments: reasons, rebuttal, recommendation, closing } = brief.memory || {};
+    if (!Array.isArray(reasons) || reasons.length !== 2) return "";
+    if (![stance, ...reasons, rebuttal, recommendation, closing].every((text) => typeof text === "string" && text.trim())) return "";
+    return `<dl class="memory-rows">
+      <div><dt>立場</dt><dd>${escapeHtml(stance)}</dd></div>
+      <div><dt>兩項理據</dt><dd><ol>${reasons.map((reason) => `<li>${escapeHtml(reason)}</li>`).join("")}</ol></dd></div>
+      <div><dt>反駁</dt><dd>${escapeHtml(rebuttal)}</dd></div>
+      <div><dt>建議</dt><dd>${escapeHtml(recommendation)}</dd></div>
+      <div><dt>短結</dt><dd>${escapeHtml(closing)}</dd></div>
+    </dl>`;
   }
 
   function renderMemoryGuide(briefs) {
@@ -620,8 +627,8 @@
     const heading = $("#memory-guide-title");
     if (heading) {
       heading.textContent = briefsData
-        ? `利 → 弊 → 做｜${cards.size} 題記憶卡`
-        : "利 → 弊 → 做｜記憶卡";
+        ? `五步答題｜${cards.size} 題記憶卡`
+        : "五步答題｜記憶卡";
     }
   }
 
@@ -760,7 +767,7 @@
       <div class="flash-kicker">${brief.n} / ${deck.length} · 背面 ${markChip}</div>
       <h2>${escapeHtml(brief.title_zh || "")}</h2>
       ${englishFactsHtml(brief)}
-      ${memory ? `<section class="flash-block"><h3>利 → 弊 → 做 · 記憶卡</h3>${memory}</section>` : ""}
+      ${memory ? `<section class="flash-block"><h3>五步答題 · 記憶卡</h3>${memory}</section>` : ""}
       ${brief.sample_answer ? `<details class="flash-sample"><summary>閱讀範文</summary>${brief.sample_note ? `<p class="muted">${escapeHtml(brief.sample_note)}</p>` : ""}<div class="flash-sample-text">${escapeHtml(brief.sample_answer)}</div>${englishSampleHtml(brief.sample_answer_en)}</details>` : ""}
       ${flashBlock("利", "Pros", flashFullItems(brief.pros))}
       ${flashBlock("弊", "Cons", flashFullItems(brief.cons))}

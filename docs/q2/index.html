@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="../shell/tabbar.css?v=20261111" />
   <link rel="stylesheet" href="../shell/study-theme.css?v=20261127type" />
   <link rel="stylesheet" href="../shared/exam-workspace.css?v=20261127type" />
-  <link rel="stylesheet" href="styles.css?v=20261127c" />
+  <link rel="stylesheet" href="styles.css?v=20261130five" />
   <link rel="stylesheet" href="../shared/reference-lookup.css?v=20261123b" />
 </head>
 <body class="study-screen exam-screen">
@@ -119,8 +119,8 @@
     </section>
 
     <section class="panel" id="panel-tips">
-      <p><strong>利、弊、做、影響｜題庫共通答法</strong></p>
-      <p>開啟 <a href="#memory-guide" id="tipsMemoryGuide">利 → 弊 → 做記憶卡</a>，先收埋答案，試用三句講出邊個受惠、咩情況會出問題、點樣減低風險。再展開同題嘅「理據／例子」及「重要資料」，對照中英重點、措施同來源，核對日期、數字和門檻，分清已生效規則、試行、政策目標同立法建議。</p>
+      <p><strong>五步答題｜題庫共通答法</strong></p>
+      <p>開啟 <a href="#memory-guide" id="tipsMemoryGuide">五步答題記憶卡</a>，先收埋答案，試講立場、兩項理據、反駁、建議同短結。再展開同題嘅「理據／例子」及「重要資料」，對照中英重點、措施同來源，核對日期、數字和門檻，分清已生效規則、試行、政策目標同立法建議。</p>
 
       <div class="card" id="tips-status">
         <h2>事實狀態｜由題庫六張卡歸納</h2>
@@ -361,7 +361,7 @@
     <section class="panel" id="panel-bank">
       <div class="card">
         <h2>中文 Q2 政策題庫</h2>
-        <p class="lede">先用下面「利 → 弊 → 做」記憶卡練習，或開閃卡翻面練。列表卡預設見題目、一句立場、硬數同措施要點；展開先見利弊全文。範文收在最底。</p>
+        <p class="lede">先用下面嘅五步答題記憶卡練習，或開閃卡翻面練。列表卡會先顯示題目、一句立場、硬數同措施要點。展開可睇利弊全文，範文喺最底。</p>
         <div class="search-bar">
           <input id="bankSearch" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="搜尋主題、題目、立場、事實…" aria-label="搜尋題庫" />
           <button type="button" class="btn" id="bankClear">清除</button>
@@ -372,14 +372,14 @@
         <div class="count" id="bankCount">題庫載入中…</div>
       </div>
       <div class="card" id="memory-guide">
-        <h2 id="memory-guide-title">利 → 弊 → 做｜記憶卡</h2>
-        <ul class="bullet-list">
-          <li><strong>利寫因果</strong>：講清楚點解有效、邊個受惠。</li>
-          <li><strong>弊寫情境</strong>：講清楚咩情況下會出問題、邊個受影響。</li>
-          <li><strong>做對準弊</strong>：提出能減輕嗰個問題嘅做法。</li>
-        </ul>
-        <p class="lede">每日抽三題，每題用 30 秒講利、弊、做，再用 30 秒解釋因果；第二日遮住答案重講。</p>
-        <p>［措施］有助［效果］，但可能令［受影響者］面對［代價］，因此應透過［對策］減低影響。題目換咗問法，就重新判斷。</p>
+        <h2 id="memory-guide-title">五步答題｜記憶卡</h2>
+        <ol class="bullet-list">
+          <li><strong>立場</strong>　支持或反對，加一個必要條件。</li>
+          <li><strong>兩項理據</strong>　各一段：一個事實 → 機制 → 邊個受惠或受損。</li>
+          <li><strong>反駁</strong>　承認最強反方，再講點解立場仍然成立。</li>
+          <li><strong>建議</strong>　對準前文的弊：邊個做、做乜、點量度。</li>
+          <li><strong>短結</strong>　重申立場同首要條件。唔加新論點。</li>
+        </ol>
         <div id="memory-guide-list" aria-live="polite">載入中…</div>
       </div>
       <div class="briefs-list" id="briefsList"></div>
@@ -478,7 +478,7 @@
   <div class="toast" id="toast" role="status"></div>
   <script src="../shared/reference-lookup.js?v=20261123b"></script>
   <script>JreReferenceLookup.mount({base: "../"});</script>
-  <script src="app.js?v=20261130urbtix"></script>
+  <script src="app.js?v=20261130five"></script>
   <script src="../phrases/app.js?v=20261108b"></script>
   <script src="../shell/tabbar.js?v=20261109a"></script>
 </body>
