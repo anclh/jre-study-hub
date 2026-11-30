@@ -13,6 +13,7 @@
 
   let policyCardsData = undefined;
   let loadSettled = false;
+  let loading = false;
   const openPolicyCards = new Set();
   let bankQuery = "";
   let bankFlash = null;
@@ -29,8 +30,8 @@
     return escapeHtml(s).replace(/'/g, "&#39;");
   }
 
-  function factBlob(arr) {
-    return (arr || []).map((f) => (typeof f === "string" ? f : f.text || "")).join("\n");
+  function factBlob(facts) {
+    return facts.flatMap(({ text, text_en }) => [text, text_en]).join("\n");
   }
 
   function cardMatches(card) {
@@ -40,24 +41,17 @@
       card.id,
       card.title_zh,
       card.title_en,
-      card.prompt,
       card.prompt_zh,
       card.prompt_en,
-      card.stance,
       card.stance_zh,
       card.stance_en,
-      ...(card.pros || []),
       ...(card.pros_zh || []),
       ...(card.pros_en || []),
-      ...(card.cons || []),
       ...(card.cons_zh || []),
       ...(card.cons_en || []),
-      ...(card.measures || []),
       ...(card.measures_zh || []),
       ...(card.measures_en || []),
       factBlob(card.facts),
-      factBlob(card.facts_zh),
-      factBlob(card.facts_en),
       ...(card.theme_ids || []),
     ]
       .join("\n")
@@ -70,7 +64,7 @@
     return (policyCardsData.cards || []).filter(cardMatches);
   }
 
-  function bilingualBlock(zh, en, asList, ordered) {
+  function bilingualBlock(zh, en, asList) {
     const z = Array.isArray(zh) ? zh : zh ? [zh] : [];
     const e = Array.isArray(en) ? en : en ? [en] : [];
     const n = Math.max(z.length, e.length);
@@ -79,48 +73,76 @@
       const zhT = z[0] || "";
       const enT = e[0] || "";
       return `<div class="bilingual-pair"><p class="zh">${escapeHtml(zhT || enT)}</p>${
-        zhT && enT ? `<p class="en">${escapeHtml(enT)}</p>` : ""
+        zhT && enT ? `<p class="en" lang="en">${escapeHtml(enT)}</p>` : ""
       }</div>`;
     }
-    const tag = ordered ? "ol" : "ul";
-    let html = `<${tag} class="bilingual-list">`;
+    let html = '<ul class="bilingual-list">';
     for (let i = 0; i < n; i++) {
       const zhT = z[i] || "";
       const enT = e[i] || "";
       html += `<li><span class="zh">${escapeHtml(zhT || enT)}</span>${
-        zhT && enT ? `<span class="en">${escapeHtml(enT)}</span>` : ""
+        zhT && enT ? `<span class="en" lang="en">${escapeHtml(enT)}</span>` : ""
       }</li>`;
     }
-    html += `</${tag}>`;
+    html += "</ul>";
     return html;
   }
 
-  function factsBilingual(zhFacts, enFacts) {
-    const z = zhFacts || [];
-    const e = enFacts || [];
-    const n = Math.max(z.length, e.length);
-    let html = `<ul class="facts-list">`;
-    for (let i = 0; i < n; i++) {
-      const zf = z[i];
-      const ef = e[i];
-      const zhT = zf ? (typeof zf === "string" ? zf : zf.text || "") : "";
-      const enT = ef ? (typeof ef === "string" ? ef : ef.text || "") : "";
-      const references = new Map();
-      for (const fact of [zf, ef]) {
-        for (const source of fact?.urls || []) {
-          if (/^https:\/\//i.test(source.url)) references.set(source.url, source.label || "來源");
-        }
-        if (/^https:\/\//i.test(fact?.url) && !references.has(fact.url)) references.set(fact.url, "來源");
-      }
-      const link = [...references].map(([url, label]) =>
-        `<br><a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} ↗</a>`
-      ).join("");
-      html += `<li><span class="zh">${escapeHtml(zhT || enT)}</span>${
-        zhT && enT ? `<span class="en">${escapeHtml(enT)}</span>` : ""
-      }${link}</li>`;
+  function pairHtml(zh, en) {
+    return `<span class="zh">${escapeHtml(zh)}</span>${
+      en ? `<span class="en" lang="en">${escapeHtml(en)}</span>` : ""
+    }`;
+  }
+
+  function sourceLabel(url) {
+    const host = new URL(url).hostname;
+    if (host === "hk01.com" || host.endsWith(".hk01.com")) return "香港01 · HK01";
+    if (host.endsWith(".gov.hk")) return "政府來源 · Government source";
+    return host.replace(/^www\./, "");
+  }
+
+  function httpsUrl(value) {
+    if (typeof value !== "string") return null;
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" ? url.href : null;
+    } catch {
+      return null;
     }
-    html += `</ul>`;
-    return html;
+  }
+
+  function factsBilingual(facts) {
+    if (!facts.length) return '<p class="muted">—</p>';
+    return `<ul class="facts-list">${facts.map((fact) => {
+      const sources = new Map();
+      for (const source of Array.isArray(fact.urls) ? fact.urls : []) {
+        const url = httpsUrl(source?.url);
+        if (url) sources.set(url, source.label || sourceLabel(url));
+      }
+      const url = httpsUrl(fact.url);
+      if (url && !sources.has(url)) sources.set(url, sourceLabel(url));
+      const links = [...sources].map(([href, label]) =>
+        `<a href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} ↗</a>`
+      ).join("");
+      return `<li>${pairHtml(fact.text, fact.text_en)}${links ? `<div class="fact-links">${links}</div>` : ""}</li>`;
+    }).join("")}</ul>`;
+  }
+
+  function measuresBilingual(card, omitKey = false) {
+    const rows = card.measures_zh.map((zh, index) => {
+      if (omitKey && index === card.keyMeasureIndex) return "";
+      return `<li value="${index + 1}">${pairHtml(zh, card.measures_en[index])}</li>`;
+    }).join("");
+    return rows ? `<ol class="bilingual-list">${rows}</ol>` : "";
+  }
+
+  function keyMeasureHtml(card) {
+    const index = card.keyMeasureIndex;
+    if (index === -1) return "";
+    return `<section class="policy-key-measure">
+      <h4>重點措施 · Key measure</h4>
+      <p>${pairHtml(card.measures_zh[index], card.measures_en[index])}</p>
+    </section>`;
   }
 
   function setStatus(msg) {
@@ -145,8 +167,9 @@
     if (!policyCardsData) {
       countEl.textContent = "溫習卡: —";
       list.innerHTML = `<div class="empty">${
-        loadSettled ? "無法載入政策溫習卡。請重新整理。" : "載入政策溫習卡…"
+        loadSettled ? '暫時無法載入 Q2 題庫。<button type="button" class="btn" data-bank-retry>重試 · Retry</button>' : "載入政策溫習卡…"
       }</div>`;
+      $("[data-bank-retry]", list)?.addEventListener("click", retryLoad);
       if (quickRef) quickRef.hidden = true;
       if (sourcesEl) sourcesEl.hidden = true;
       return;
@@ -173,8 +196,8 @@
         .map((th) => `<span class="chip">${escapeHtml(th)}</span>`)
         .join("");
 
-      const stanceZh = card.stance_zh || card.stance || "";
-      const stanceEn = card.stance_en || card.stance || "";
+      const stanceZh = card.stance_zh || "";
+      const stanceEn = card.stance_en || "";
 
       el.innerHTML = `
         <div class="brief-summary-row">
@@ -197,27 +220,28 @@
         <div class="brief-body">
           <div class="brief-section">
             <h4>考試式題目</h4>
-            ${bilingualBlock(card.prompt_zh, card.prompt_en || card.prompt, false, false)}
+            ${bilingualBlock(card.prompt_zh, card.prompt_en)}
+          </div>
+          ${keyMeasureHtml(card)}
+          <div class="brief-section">
+            <h4>必記事實 · Key facts</h4>
+            ${factsBilingual(card.facts)}
           </div>
           <div class="brief-section pros">
             <h4>利 · Pros</h4>
-            ${bilingualBlock(card.pros_zh, card.pros_en || card.pros, true, false)}
+            ${bilingualBlock(card.pros_zh, card.pros_en, true)}
           </div>
           <div class="brief-section cons">
             <h4>弊 · Cons</h4>
-            ${bilingualBlock(card.cons_zh, card.cons_en || card.cons, true, false)}
+            ${bilingualBlock(card.cons_zh, card.cons_en, true)}
           </div>
           <div class="brief-section stance">
             <h4>建議立場 · Stance</h4>
-            ${bilingualBlock(stanceZh, stanceEn, false, false)}
+            ${bilingualBlock(stanceZh, stanceEn)}
           </div>
           <div class="brief-section">
-            <h4>措施 · Measures</h4>
-            ${bilingualBlock(card.measures_zh, card.measures_en || card.measures, true, true)}
-          </div>
-          <div class="brief-section">
-            <h4>必記事實 · Key facts</h4>
-            ${factsBilingual(card.facts_zh, card.facts_en || card.facts)}
+            <h4>${card.keyMeasureIndex === -1 ? "措施 · Measures" : "其他措施 · Other measures"}</h4>
+            ${measuresBilingual(card, true) || '<p class="muted">—</p>'}
           </div>
           <div class="brief-actions">
             <button type="button" class="btn primary brief-open-flash" data-flash-id="${escapeAttr(card.id)}">閃卡溫習此題</button>
@@ -290,28 +314,60 @@
   }
 
   function openBankFlash(startId) {
+    if (!policyCardsData) {
+      setStatus(loadSettled ? "暫時無法載入 Q2 題庫 · Q2 bank unavailable" : "載入溫習卡…");
+      return;
+    }
     if (!bankFlash) {
-      if (!window.JrePolicyFlash) {
-        console.warn("JrePolicyFlash missing");
-        setStatus("閃卡元件未載入");
-        return;
-      }
-      bankFlash = window.JrePolicyFlash.create({
-        getCards: () => filteredPolicyCards(),
-        hashOpen: "bank-study",
-        hashClose: "flash",
-        manageHash: true,
-        onOpen: () => {
-          const h = (location.hash || "").replace(/^#/, "");
-          if (OPEN_HASHES.indexOf(h) === -1) {
-            history.replaceState(null, "", "#flash");
-          }
-        },
+      bankFlash = window.JrePolicyDeck.create({
+        getCards: filteredPolicyCards,
+        renderFront: flashFront,
+        renderBack: flashBack,
       });
     }
     setStatus("");
     const ok = bankFlash.open(startId ? { startId } : {});
     if (!ok) setStatus("沒有可溫習的卡");
+  }
+
+  function flashFront(card) {
+    return `<div class="jre-pf-theme">
+      <div class="jre-pf-theme-zh">${escapeHtml(card.title_zh || card.title_en || card.id)}</div>
+      <div class="jre-pf-theme-en" lang="en">${escapeHtml(card.title_en)}</div>
+    </div>
+    <div class="jre-pf-prompt-block">
+      <h4>考試式題目 · Exam prompt</h4>
+      ${bilingualBlock(card.prompt_zh, card.prompt_en)}
+    </div>
+    <div class="jre-pf-stance-front">
+      <div class="label">建議立場 · Stance</div>
+      ${bilingualBlock(card.stance_zh, card.stance_en)}
+    </div>`;
+  }
+
+  function flashBack(card) {
+    const measures = measuresBilingual(card, true);
+    return `${keyMeasureHtml(card)}
+      <section class="jre-pf-sec">
+        <h4>必記事實 · Key facts</h4>
+        ${factsBilingual(card.facts)}
+      </section>
+      <section class="jre-pf-sec pros">
+        <h4>利 · Pros</h4>
+        ${bilingualBlock(card.pros_zh, card.pros_en, true)}
+      </section>
+      <section class="jre-pf-sec cons">
+        <h4>弊 · Cons</h4>
+        ${bilingualBlock(card.cons_zh, card.cons_en, true)}
+      </section>
+      <section class="jre-pf-sec stance">
+        <h4>建議立場 · Stance</h4>
+        ${bilingualBlock(card.stance_zh, card.stance_en)}
+      </section>
+      ${measures ? `<section class="jre-pf-sec">
+        <h4>${card.keyMeasureIndex === -1 ? "措施 · Measures" : "其他措施 · Other measures"}</h4>
+        ${measures}
+      </section>` : ""}`;
   }
 
   async function loadJson(url) {
@@ -321,14 +377,23 @@
   }
 
   async function loadPolicyCards() {
+    if (loading) return;
+    loading = true;
     try {
       const [q2, english] = await Promise.all([
         loadJson(Q2_URL),
         loadJson(ENGLISH_URL).catch(() => ({})),
       ]);
-      if (!Array.isArray(q2.briefs)) throw new Error("Missing Q2 briefs");
+      if (!Array.isArray(q2?.briefs) || !q2.briefs.length) throw new Error("Missing Q2 briefs");
       const cards = q2.briefs.map((brief) => {
-        const notes = Object.hasOwn(english, brief.id) ? english[brief.id] : {};
+        const notes = english?.[brief.id] || {};
+        const measures = brief.measures || notes.measures_zh || [];
+        const key = brief.key_measure;
+        const keyMeasureIndex = Number.isInteger(key?.index) && measures[key.index] &&
+          typeof key.text_en === "string" && key.text_en.trim() ? key.index : -1;
+        const facts = (brief.facts || [])
+          .map((fact) => typeof fact === "string" ? { text: fact } : fact)
+          .filter((fact) => fact?.text);
         return {
           id: brief.id,
           n: brief.n,
@@ -341,8 +406,10 @@
           stance_en: notes.stance,
           pros_zh: brief.pros || notes.pros_zh,
           cons_zh: brief.cons || notes.cons_zh,
-          measures_zh: brief.measures || notes.measures_zh,
-          facts_zh: brief.facts,
+          measures_zh: measures,
+          measures_en: measures.map((_, index) => index === keyMeasureIndex ? key.text_en : ""),
+          keyMeasureIndex,
+          facts,
         };
       });
       const quick_ref = cards.map((card) => ({
@@ -354,13 +421,22 @@
       }));
       const sources = (q2.sources || []).filter((source) => /^https:\/\//i.test(source.url));
       policyCardsData = { cards, quick_ref, sources };
+      setStatus("");
     } catch (err) {
       console.warn("policy-cards load failed", err);
       policyCardsData = null;
     } finally {
+      loading = false;
       loadSettled = true;
       renderPolicyCards();
     }
+  }
+
+  function retryLoad() {
+    loadSettled = false;
+    setStatus("");
+    renderPolicyCards();
+    loadPolicyCards().then(applyHash);
   }
 
   function hashName() {
@@ -381,16 +457,7 @@
     if (OPEN_HASHES.indexOf(h) === -1) return;
     const target = document.getElementById("flash");
     if (target) target.scrollIntoView({ block: "start" });
-    let tries = 0;
-    const tryOpen = () => {
-      if (policyCardsData) {
-        openBankFlash();
-        return;
-      }
-      if (loadSettled || tries++ > 40) return;
-      setTimeout(tryOpen, 80);
-    };
-    tryOpen();
+    if (policyCardsData && !bankFlash?.isActive()) openBankFlash();
   }
 
   function init() {
