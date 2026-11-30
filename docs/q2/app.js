@@ -741,6 +741,7 @@
     const rows = buildQuickRefRows(briefsData.briefs || [], briefsData.quick_ref || []);
     const row = rows.find((r) => r.n === brief.n);
     const stanceShort = (row && row.stance_one_liner) || brief.stance || "";
+    const frontStance = stanceShort || brief.memory?.stance || "";
     const gloss = englishGloss(brief);
     const titleEn = String(brief.title_en || "").trim();
     const extraEn = gloss && gloss !== titleEn ? gloss : "";
@@ -760,7 +761,7 @@
       ${extraEn ? `<p class="flash-kicker">English</p><p class="flash-en">${escapeHtml(extraEn)}</p>` : ""}
       <p class="flash-tap">重點資料英文版喺背面。</p>
       <p class="flash-kicker">立場 · Stance</p>
-      <p class="flash-stance">${escapeHtml(stanceShort)}</p>
+      <p class="flash-stance">${escapeHtml(frontStance)}</p>
       <p class="flash-tap">點一下翻面</p>`;
     const memory = memoryRows(brief);
     back.innerHTML = `
