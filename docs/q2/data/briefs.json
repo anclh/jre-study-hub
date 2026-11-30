@@ -4582,10 +4582,15 @@
       "measures": [
         "判斷資料是否必需：由負責私隱監管的部門訂立「必要性測試」指引，機構須為每類欄位對應具體服務目的，欠缺該資料仍可完成核心服務或非屬法例規定者不得設為必填（研習建議，非政府承諾）。",
         "核實刪除安排：要求機構設自動化到期清理機制，保留不含個人資料本身的刪除日誌（記錄批次、時間及審批人），配合監管抽查與事故後審計（研習建議，非政府承諾）。",
-        "劃分機構與外判責任：確立「收集機構負首要問責、外判商負合約與執行責任」原則，機構不得以外判免責，合約須訂明保安標準、轉判限制、事故通報時限及違約賠償（研習建議，非政府承諾）。",
+        "劃分機構與外判責任：確立「收集機構負首要問責、外判商負合約與執行責任」原則，高風險公共資訊系統的採購合約應訂明保安標準、轉判限制、獨立保安審計、事故須限時通報、整改期限及違約賠償，並由採購部門跟進及核實整改，以維持市民對數碼服務的信心（研習建議）。",
         "雙指標檢討：推行後同步檢視事故暴露資料量是否減少，以及中小機構合規成本與服務延誤有否上升，作微調依據（研習建議，非政府承諾）。"
       ],
       "facts": [
+        {
+          "text": "康文署於2026年11月25日公布，外判商營運的城市售票網（URBTIX）遭入侵。初步調查顯示事件涉及約130萬名用戶的個人資料，包括姓名或用戶名稱、電話及電郵。公告未確認資料有否遭複製或取走。",
+          "text_en": "On 25 November 2026, the LCSD reported unauthorised access to the contractor-operated URBTIX ticketing system. Preliminary findings indicated that the incident involved personal data of around 1.3 million users, including names or usernames, phone numbers and email addresses. The announcement did not confirm whether any data had been copied or taken.",
+          "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500565p.htm"
+        },
         {
           "text": "現行《個人資料（私隱）條例》（第486章）下，企業遭黑客入侵或違反保障資料第4原則（資料保安）本身不自動構成刑事罪行；私隱專員可發執行通知要求整改，不遵從執行通知方構成罪行（第50及50A條：首次定罪最高罰款5萬港元及監禁2年；再犯最高罰款10萬港元及監禁2年，持續違規每日2,000元）；受損害市民可按第66條循民事索償。",
           "text_en": "Under the Personal Data (Privacy) Ordinance (Cap. 486), a hack or breach of Data Protection Principle 4 on security does not automatically constitute a criminal offence. The Privacy Commissioner may issue an enforcement notice. Failure to comply is an offence under sections 50 and 50A, with a maximum fine of HK$50,000 and two years' imprisonment for a first conviction, HK$100,000 and two years for a subsequent conviction, and a daily HK$2,000 fine for a continuing offence. People who suffer damage may seek civil compensation under section 66."
@@ -4659,8 +4664,8 @@
         ]
       },
       "key_measure": {
-        "index": 0,
-        "text_en": "Apply a necessity test. Tie each field to a service purpose and require it only where essential to the core service or required by law."
+        "index": 2,
+        "text_en": "Study recommendation: keep the collecting body primarily accountable and make the contractor responsible for meeting its contractual obligations. For high-risk public information systems, contracts should set security standards, limit subcontracting, require independent security audits and prompt breach notification within a specified time limit, and set remediation deadlines and compensation for contractual breaches. The contracting authority should follow up and verify fixes to maintain public trust in digital services."
       }
     },
     {
