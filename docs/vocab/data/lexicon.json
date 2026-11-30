@@ -15620,5 +15620,293 @@
     ],
     "example": "The six-month review should track both service-uptake metrics and unit-cost figures against the baseline.",
     "topic": "governance"
+  },
+  {
+    "term": "statutory work injury compensation",
+    "zh": "法定工傷補償",
+    "pos": "n. phr.",
+    "related": [
+      "work injury claim",
+      "compensable injury"
+    ],
+    "note": "指法例訂明的工傷補償。提及送遞平台條例草案時，可用 would provide 說明擬議安排。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "The Bill would provide statutory work injury compensation to eligible delivery platform workers.",
+        "zh": "條例草案擬向合資格送遞平台工作者提供法定工傷補償。"
+      },
+      {
+        "en": "Clear eligibility rules can help workers determine whether they qualify for statutory work injury compensation.",
+        "zh": "清晰的資格準則有助工作者判斷自己是否符合申領法定工傷補償的條件。"
+      }
+    ],
+    "example": "The Bill would provide statutory work injury compensation to eligible delivery platform workers.",
+    "topic": "fiscal-regulation"
+  },
+  {
+    "term": "compulsory work injury compensation insurance",
+    "zh": "強制工傷補償保險",
+    "pos": "n. phr.",
+    "related": [
+      "insurance coverage",
+      "insurance premium"
+    ],
+    "note": "常配 take out insurance（購買保險）。可分析投保如何確保有資金支付補償，以及保費對營運成本的影響。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "The Bill would require delivery platform operators to take out compulsory work injury compensation insurance.",
+        "zh": "條例草案擬規定送遞平台營運商購買強制工傷補償保險。"
+      },
+      {
+        "en": "When designing compulsory work injury compensation insurance, the authority should assess how premiums would affect smaller operators.",
+        "zh": "當局設計強制工傷補償保險安排時，應評估保費對小型營運商的影響。"
+      }
+    ],
+    "example": "The Bill would require delivery platform operators to take out compulsory work injury compensation insurance.",
+    "topic": "fiscal-regulation"
+  },
+  {
+    "term": "accident notification",
+    "zh": "意外通知；意外呈報",
+    "pos": "n. phr.",
+    "related": [
+      "report an accident",
+      "reporting deadline"
+    ],
+    "note": "常配 submit an accident notification（提交意外通知）。適合寫呈報責任、限期及跟進程序。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "Under the Bill, platform operators and workers would have duties in relation to accident notification.",
+        "zh": "根據條例草案，平台營運商及工作者均須履行意外呈報責任。"
+      },
+      {
+        "en": "A common accident notification form could reduce delays caused by incomplete reports.",
+        "zh": "採用統一意外通知表格可減少因資料不全造成的延誤。"
+      }
+    ],
+    "example": "Under the Bill, platform operators and workers would have duties in relation to accident notification.",
+    "topic": "governance"
+  },
+  {
+    "term": "liability to pay compensation",
+    "zh": "支付補償的法律責任",
+    "pos": "n. phr.",
+    "related": [
+      "liable to pay compensation",
+      "liability for compensation"
+    ],
+    "note": "常配 establish liability（確立法律責任）。用於解釋誰須支付補償。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "The Bill would establish the circumstances in which a delivery platform operator is liable to pay compensation.",
+        "zh": "條例草案擬訂明在甚麼情況下送遞平台營運商須支付補償。"
+      },
+      {
+        "en": "Set out the operator's liability to pay compensation in plain language so that workers know whom to contact.",
+        "zh": "應以淺白文字說明營運商支付補償的法律責任，讓工作者知道應聯絡誰。"
+      }
+    ],
+    "example": "The Bill would establish the circumstances in which a delivery platform operator is liable to pay compensation.",
+    "topic": "fiscal-regulation"
+  },
+  {
+    "term": "ride-hailing vehicle driving permit",
+    "zh": "網約車車輛駕駛許可證",
+    "pos": "n. phr.",
+    "related": [
+      "driving permit holder",
+      "pre-service training course"
+    ],
+    "note": "駕駛許可證由司機申領，香港公布的發證數目不設上限，並全年接受申請。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "The Transport Department announced that it would accept applications for ride-hailing vehicle driving permits from 30 November 2026.",
+        "zh": "運輸署公布由2026年11月30日起接受網約車車輛駕駛許可證申請。"
+      },
+      {
+        "en": "The licensing team should explain the eligibility requirements for a ride-hailing vehicle driving permit in a single checklist.",
+        "zh": "發牌組應以一份清單說明申領網約車車輛駕駛許可證的資格要求。"
+      }
+    ],
+    "example": "The Transport Department announced that it would accept applications for ride-hailing vehicle driving permits from 30 November 2026.",
+    "topic": "transport-infra"
+  },
+  {
+    "term": "ride-hailing vehicle permit",
+    "zh": "網約車車輛許可證",
+    "pos": "n. phr.",
+    "related": [
+      "vehicle permit holder",
+      "registered vehicle owner"
+    ],
+    "note": "車輛許可證適用於車輛，由登記車主申請；與司機申領的駕駛許可證分開。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "If valid applications for ride-hailing vehicle permits exceed the limit, the Transport Department will allocate permits by ballot.",
+        "zh": "如網約車車輛許可證的有效申請超出上限，運輸署會以抽籤方式分配許可證。"
+      },
+      {
+        "en": "The department should track how many vehicles with a ride-hailing vehicle permit enter service.",
+        "zh": "部門應追蹤有多少持網約車車輛許可證的車輛實際投入服務。"
+      }
+    ],
+    "example": "If valid applications for ride-hailing vehicle permits exceed the limit, the Transport Department will allocate permits by ballot.",
+    "topic": "transport-infra"
+  },
+  {
+    "term": "statutory cap",
+    "zh": "法定上限",
+    "pos": "n. phr.",
+    "related": [
+      "statutory limit",
+      "permit ceiling"
+    ],
+    "note": "常配 set a statutory cap 或 exceed the statutory cap。適合闡明供應上限及超額分配安排。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "Hong Kong has set a statutory cap of 10,000 ride-hailing vehicle permits.",
+        "zh": "香港的網約車車輛許可證法定上限為一萬個。"
+      },
+      {
+        "en": "Review passenger waiting times and vehicle utilisation before proposing a change to the statutory cap.",
+        "zh": "建議調整法定上限前，應檢視乘客等候時間及車輛使用率。"
+      }
+    ],
+    "example": "Hong Kong has set a statutory cap of 10,000 ride-hailing vehicle permits.",
+    "topic": "fiscal-regulation"
+  },
+  {
+    "term": "third-party risk insurance",
+    "zh": "第三者風險保險",
+    "pos": "n. phr.",
+    "related": [
+      "third-party liability",
+      "proof of insurance"
+    ],
+    "note": "寫網約車發證安排時，可用 cover passenger transport services 說明保單須涵蓋載客服務。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "Successful ballot applicants must obtain third-party risk insurance that covers ride-hailing passenger services before a vehicle permit can be issued.",
+        "zh": "中籤申請人須購備涵蓋網約車載客服務的第三者風險保險，才可獲發車輛許可證。"
+      },
+      {
+        "en": "The licensing team should verify that the third-party risk insurance policy covers the intended service.",
+        "zh": "發牌組應核實第三者風險保單涵蓋擬提供的服務。"
+      }
+    ],
+    "example": "Successful ballot applicants must obtain third-party risk insurance that covers ride-hailing passenger services before a vehicle permit can be issued.",
+    "topic": "fiscal-regulation"
+  },
+  {
+    "term": "flat toll",
+    "zh": "劃一通行費；劃一隧道費",
+    "pos": "n. phr.",
+    "related": [
+      "flat-rate charging",
+      "time-varying toll"
+    ],
+    "note": "指適用範圍內按同一費率收取的通行費。可與 time-varying toll（分時段收費）比較。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "The Central Kowloon Bypass will charge a flat toll of HK$8 for all vehicle types throughout the day upon full opening.",
+        "zh": "中九龍繞道全線通車後，所有車種全日劃一收費八港元。"
+      },
+      {
+        "en": "A flat toll is easy to explain, while a time-varying toll can encourage drivers to travel outside peak hours.",
+        "zh": "劃一通行費易於解釋，分時段收費則可鼓勵駕駛者避開繁忙時段。"
+      }
+    ],
+    "example": "The Central Kowloon Bypass will charge a flat toll of HK$8 for all vehicle types throughout the day upon full opening.",
+    "topic": "transport-infra"
+  },
+  {
+    "term": "free-flow tolling",
+    "zh": "不停車繳費",
+    "pos": "n. phr.",
+    "related": [
+      "electronic toll collection",
+      "vehicle tag"
+    ],
+    "note": "指車輛毋須在收費處停車即可繳費的安排。香港相關服務稱 HKeToll（易通行）。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "Motorists will pay the Central Kowloon Bypass toll through HKeToll, the free-flow tolling service.",
+        "zh": "駕駛者將透過不停車繳費服務「易通行」繳付中九龍繞道費用。"
+      },
+      {
+        "en": "During the switch to free-flow tolling, the operator should monitor unpaid transactions and explain how motorists can settle them.",
+        "zh": "轉用不停車繳費期間，營運商應監察未繳費紀錄，並說明駕駛者如何補繳。"
+      }
+    ],
+    "example": "Motorists will pay the Central Kowloon Bypass toll through HKeToll, the free-flow tolling service.",
+    "topic": "transport-infra"
+  },
+  {
+    "term": "franchised bus route",
+    "zh": "專營巴士路線",
+    "pos": "n. phr.",
+    "related": [
+      "franchised bus operator",
+      "bus franchise"
+    ],
+    "note": "常配 reroute a franchised bus route（改動專營巴士路線）及 service frequency（班次頻率）。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "Three franchised bus routes are scheduled to use the entire Route 6 after the Kowloon Bay section opens.",
+        "zh": "九龍灣段通車後，三條專營巴士路線將改行整條六號幹線。"
+      },
+      {
+        "en": "Review both journey times and service frequency before making a permanent change to a franchised bus route.",
+        "zh": "永久改動專營巴士路線前，應同時檢視車程及班次頻率。"
+      }
+    ],
+    "example": "Three franchised bus routes are scheduled to use the entire Route 6 after the Kowloon Bay section opens.",
+    "topic": "transport-infra"
+  },
+  {
+    "term": "divert traffic",
+    "zh": "分流車流；改道疏導車流",
+    "pos": "v. phr.",
+    "related": [
+      "traffic diversion",
+      "alternative route"
+    ],
+    "note": "常配 divert traffic away from congested roads（將車流從擠塞路段分流）。分析時可兼顧接駁道路的承載力。",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      {
+        "en": "The Transport Department expects the new bypass section to divert traffic away from existing major roads in Kwun Tong.",
+        "zh": "運輸署預期繞道新路段可分流觀塘現有主要道路的車流。"
+      },
+      {
+        "en": "If the bypass diverts traffic onto a busy feeder road, the department should review signal timings at the affected junctions.",
+        "zh": "若繞道將車流引往繁忙的接駁道路，部門應檢視受影響路口的交通燈號時間。"
+      }
+    ],
+    "example": "The Transport Department expects the new bypass section to divert traffic away from existing major roads in Kwun Tong.",
+    "topic": "transport-infra"
   }
 ]

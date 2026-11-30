@@ -3,9 +3,9 @@
     "title": "JRE Policy Bank",
     "title_zh": "JRE 政策資料庫",
     "description": "Hong Kong current affairs and policy cards.",
-    "updated": "2026-11-25",
-    "sources_note": "Hong Kong Government and Legislative Council materials are primary sources. Selected historical cards also reference reporting by the South China Morning Post.",
-    "last_scmp_refresh": "2026-11-18"
+    "updated": "2026-11-30",
+    "sources_note": "Hong Kong Government and Legislative Council materials are primary sources. Selected cards also reference reporting by the South China Morning Post.",
+    "last_scmp_refresh": "2026-11-30"
   },
   "departments": [
     {
@@ -242,6 +242,74 @@
     }
   ],
   "items": [
+    {
+      "id": "20261127-adaptation-of-laws-completed",
+      "date": "2026-11-27",
+      "title": "特區完成法律適應化修改：較原定計劃提早七個月",
+      "title_en": "Hong Kong completes adaptation of laws seven months ahead of schedule",
+      "departments": [
+        "doj",
+        "legco"
+      ],
+      "themes": [
+        "legislation",
+        "governance"
+      ],
+      "summary": "《2026年成文法（雜項規定）條例》及三項法院規則修訂於11月27日刊憲，標誌着特區的法律適應化修改工作完成，較原定期限提前七個月。這項工作修訂在1997年7月1日前有效且獲採用為特區法律的條文，使文字直接反映《基本法》第160條下的全國人大常委會決定及特區憲制地位。律政司與法改會秘書處協調政策局和司法機構，重點研究185項法例，並分批提交修訂。這些修訂有助市民直接理解法例文字，減少查閱舊稱謂替換規則的需要。",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/27/P2026112700225.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報"
+    },
+    {
+      "id": "20260916-route6",
+      "date": "2026-11-27",
+      "title": "六號幹線12月6日全線開通：中九龍繞道劃一收費8元",
+      "title_en": "Route 6 opens in full on 6 December with a flat HK$8 Central Kowloon Bypass toll",
+      "departments": [
+        "tlb",
+        "ceo"
+      ],
+      "themes": [
+        "transport-logistics"
+      ],
+      "summary": "中九龍繞道九龍灣段定於12月6日上午7時通車，接通油麻地段及將軍澳—藍田隧道。政府預計繁忙時段將軍澳往來油麻地的車程由約65分鐘縮至約12分鐘。繞道全日各類車輛均以「易通行」繳付8元。三條專營巴士路線將改行整條六號幹線。運輸署預計年底行經幹線任何路段的巴士服務合計達20條路線、每日約300班，並會監察車流及公共交通服務表現。",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/27/P2026112700184.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報"
+    },
+    {
+      "id": "20260711-platform-workers-comp-details",
+      "date": "2026-11-27",
+      "title": "數碼平台工作者補償條例草案刊憲：擬規定送遞平台投保",
+      "title_en": "Platform workers compensation bill proposes compulsory injury insurance for delivery platforms",
+      "departments": [
+        "lwb"
+      ],
+      "themes": [
+        "labour",
+        "legislation"
+      ],
+      "summary": "《數碼平台工作者補償條例草案》於11月27日刊憲，擬為餐飲及貨品送遞平台工作者建立法定工傷補償制度。平台營運商須負責支付補償、購買工傷保險、呈報意外及保存工作紀錄。據《南華早報》引述政府提交立法會的文件，工傷病假期間的定期付款擬按事發前90天的跨平台工作時數分三級：少於230小時、230至385小時、逾385小時，最長分別為3、6及12個月。草案擬於12月9日提交立法會首讀及二讀，獲通過後分階段實施。",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報",
+      "scmp_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375809/injured-delivery-workers-could-get-year-sick-pay-under-proposed-scheme"
+    },
+    {
+      "id": "20260916-ride-hailing",
+      "date": "2026-11-26",
+      "title": "網約車司機11月30日起可申領許可證：車輛上限1萬輛",
+      "title_en": "Ride-hailing driver permit applications open 30 November, with a 10,000-vehicle cap",
+      "departments": [
+        "tlb"
+      ],
+      "themes": [
+        "transport-logistics",
+        "legislation",
+        "labour"
+      ],
+      "summary": "網約車規管分別要求平台、司機和車輛取得牌照或許可證。運輸署11月26日公布，司機可由11月30日上午10時起申領駕駛許可證，名額不限。車輛許可證上限為1萬個，擬於2027年初接受申請，屆時合資格申請超額便以抽籤分配。已通過綜合筆試或持有有效駕駛許可證人士，以及在2026年8月3日前已擁有私家車一段時間的人士，可獲額外中籤機會。獲發車輛許可證前須購備涵蓋載客服務的第三者風險保險。運輸署將利用營運數據監察合規及評估供求。",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600455.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報",
+      "scmp_url": "https://www.scmp.com/news/hong-kong/transport/article/3375943/hong-kong-clears-route-ride-hailing-licences-private-car-owners"
+    },
     {
       "id": "20261125-legco-family-formation",
       "date": "2026-11-25",
@@ -3197,39 +3265,6 @@
       "source_name": "policyaddress.gov.hk / 2026 Policy Address Highlights"
     },
     {
-      "id": "20260916-route6",
-      "date": "2026-09-16",
-      "title": "2026年《施政報告》：六號幹線全線開通　將軍澳至油麻地車程大幅縮短",
-      "title_en": "2026 Policy Address: Route 6 full opening cuts TKO–Yau Ma Tei travel time",
-      "departments": [
-        "tlb",
-        "ceo"
-      ],
-      "themes": [
-        "transport-logistics"
-      ],
-      "summary": "中九龍繞道（九龍灣段）工程將於2026年內完成，標誌六號幹線（含中九龍繞道及將軍澳—藍田隧道）全線開通。預計繁忙時段往來將軍澳及油麻地行車時間由約65分鐘減至約12分鐘。智慧綠色集體運輸系統目標年內批出啟德項目（2031年落成），翌年批出洪水橋／厦村及東九龍項目。",
-      "source_url": "https://www.info.gov.hk/gia/general/202609/16/P2026091600273.htm#route6",
-      "source_name": "info.gov.hk / 2026 Policy Address (full text X)"
-    },
-    {
-      "id": "20260916-ride-hailing",
-      "date": "2026-09-16",
-      "title": "網約車服務規管制度生效　公開邀請平台申請牌照",
-      "title_en": "Ride-hailing regime in force; platforms invited to apply for licences",
-      "departments": [
-        "tlb"
-      ],
-      "themes": [
-        "transport-logistics",
-        "legislation",
-        "labour"
-      ],
-      "summary": "網約車服務規管制度大部分法律條文於2026年8月3日生效，政府正公開邀請平台申請牌照，並於同年第四季開始向司機和車輛發出許可證。運輸署構建網約車數據管理系統監察合規與保障數據安全，並收集數據作日後供求動態評估，目標為市民提供合規安全的個人化點對點交通服務。",
-      "source_url": "https://www.info.gov.hk/gia/general/202609/16/P2026091600273.htm#ridehail",
-      "source_name": "info.gov.hk / 2026 Policy Address (full text X)"
-    },
-    {
       "id": "20260916-primary-care",
       "date": "2026-09-16",
       "title": "2026年《施政報告》：強化基層醫療　家庭醫學門診每年約增22萬名額",
@@ -3527,22 +3562,6 @@
       "summary": "據《南華早報》7月14日報道，政府公布由關愛基金撥款、於2026年10月1日推行為期三年的就業獎勵試驗計劃，鼓勵綜援家庭透過持續就業實現自力更生。合資格家庭由綜援轉投在職家庭津貼（職津），首年可獲10,000元、次年15,000元、第三年20,000元，三年合共最高45,000元；申請戶須脫離綜援並在12個月內連續兩次獲批職津（且領取津貼至少10個月）。議員指單親家庭基本職津工時門檻僅每月36小時（一般申請人為144至192小時），料最受惠，但亦關注散工及就業斷層或令單親戶未能符合10個月要求，促請設寬限期並加強託兒及彈性工時配對。截至5月全港有194,367宗綜援個案（涉256,452人）；截至2月職津涵蓋約47,000戶（約16萬人）。",
       "source_url": "https://www.scmp.com/news/hong-kong/society/article/3360468/new-hk45000-job-scheme-expected-benefit-single-parent-families-most",
       "source_name": "South China Morning Post / news report"
-    },
-    {
-      "id": "20260711-platform-workers-comp-details",
-      "date": "2026-07-11",
-      "title": "數碼平台送遞員工傷補償擬立法，多層次計算仍待敲定",
-      "title_en": "Proposed multi-tier work injury compensation for platform delivery workers",
-      "departments": [
-        "lwb"
-      ],
-      "themes": [
-        "labour",
-        "legislation"
-      ],
-      "summary": "約51萬元的死亡補償是勞福局7月11日提出的參考水平，方案仍在草擬。政府已設政府、平台公司及勞工團體三方小組，先處理食物及貨物送遞員工傷。局方擬按從業時間分層計算，研究計入多平台收入，保障擬涵蓋接單至送達及取消訂單的指定期間。提交條例草案的目標為2026年底。",
-      "source_url": "https://www.info.gov.hk/gia/general/202607/11/P2026071100610.htm",
-      "source_name": "info.gov.hk / 香港政府新聞公報"
     },
     {
       "id": "20260708-public-museum-operation",
