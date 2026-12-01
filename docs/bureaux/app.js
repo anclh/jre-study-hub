@@ -1,8 +1,8 @@
 /* Bureaux browse and flashcards use the local portfolio data and the current Q2 bank. */
 (() => {
-  const DATA_URL = "data/bureaux.json?v=20261127q2sync";
+  const DATA_URL = "data/bureaux.json?v=20261201news";
   const Q2_URL = "../q2/data/briefs.json";
-  const AS_OF = "2026-11-23";
+  const AS_OF = "2026-12-01";
 
   const state = {
     pack: null,
