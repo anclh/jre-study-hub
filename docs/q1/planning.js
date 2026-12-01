@@ -54,6 +54,84 @@
   function selectDrill(id) {
     try { localStorage.setItem(ACTIVE, id); } catch {} // Selection failure must never block the drill.
   }
+  function buildPlanningCheck(drillId, fieldId, items) {
+    if (!Array.isArray(items) || !items.length) return null;
+    const details = document.createElement('details');
+    details.className = 'planning-quick-check';
+    details.dataset.planCheck = fieldId;
+    const summary = document.createElement('summary');
+    const title = document.createElement('strong');
+    title.textContent = '選擇題＋填空題 / Quick check';
+    const meta = document.createElement('span');
+    meta.textContent = `${items.length} 題 · 先答，再睇解釋 / Answer before viewing feedback`;
+    summary.append(title, meta);
+    const body = document.createElement('div');
+    body.className = 'quick-check-body';
+    items.forEach((item, index) => {
+      const box = document.createElement('fieldset');
+      box.className = 'quick-question';
+      const legend = document.createElement('legend');
+      legend.textContent = `${index + 1}. ${item.question}`;
+      box.append(legend);
+      let blankInput = null;
+      const radioName = `plan-quick-${drillId}-${fieldId}-${index}`;
+      if (item.type === 'choice') {
+        const opts = document.createElement('div');
+        opts.className = 'quick-options';
+        item.options.forEach((option, choice) => {
+          const label = document.createElement('label');
+          const radio = document.createElement('input');
+          radio.type = 'radio';
+          radio.name = radioName;
+          radio.value = String(choice);
+          const span = document.createElement('span');
+          span.textContent = option;
+          label.append(radio, ' ', span);
+          opts.append(label);
+        });
+        box.append(opts);
+      } else {
+        const label = document.createElement('label');
+        label.className = 'quick-blank-label';
+        label.textContent = 'Fill in the blank / 填空 ';
+        blankInput = document.createElement('input');
+        blankInput.type = 'text';
+        blankInput.autocomplete = 'off';
+        blankInput.className = 'quick-blank';
+        blankInput.setAttribute('aria-label', item.question);
+        label.append(blankInput);
+        box.append(label);
+      }
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn quick-check-button';
+      btn.textContent = '核對答案 / Check';
+      const feedback = document.createElement('p');
+      feedback.className = 'quick-feedback';
+      feedback.setAttribute('role', 'status');
+      feedback.setAttribute('aria-live', 'polite');
+      feedback.hidden = true;
+      btn.addEventListener('click', () => {
+        const answer = item.type === 'choice'
+          ? box.querySelector('input[type="radio"]:checked')?.value
+          : blankInput?.value.trim();
+        if (!answer) {
+          feedback.textContent = '請先作答 / Choose or type an answer first.';
+        } else {
+          const correct = item.type === 'choice'
+            ? Number(answer) === item.answer
+            : item.answers.some(accepted => accepted.toLowerCase() === answer.toLowerCase());
+          const model = item.type === 'choice' ? item.options[item.answer] : item.model;
+          feedback.textContent = `${correct ? '答對 / Correct.' : `再諗一諗 / Review this. Answer: ${model}.`} ${item.explain}`;
+        }
+        feedback.hidden = false;
+      });
+      box.append(btn, feedback);
+      body.append(box);
+    });
+    details.append(summary, body);
+    return details;
+  }
   function mount(root, id) {
     const entry = load(id);
     root.replaceChildren();
@@ -64,6 +142,7 @@
     const status = document.createElement('p'); status.className = 'planning-status muted';
     status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
     status.textContent = entry.error;
+    const drillChecks = globalThis.Q1_PLANNING_CHECKS?.[id];
     fields.forEach((field, index) => {
       const section = document.createElement('section'); section.className = 'planning-section';
       const heading = document.createElement('h3');
@@ -75,7 +154,10 @@
       input.setAttribute('aria-describedby', cue.id); input.placeholder = 'Your planning notes…';
       input.value = entry.notes[field.id];
       input.addEventListener('input', () => { status.textContent = save(id, field.id, input.value); });
-      section.append(heading, cue, input); root.append(section);
+      section.append(heading, cue, input);
+      const checkEl = buildPlanningCheck(id, field.id, drillChecks?.[field.id]);
+      if (checkEl) section.append(checkEl);
+      root.append(section);
     });
     root.append(status);
   }

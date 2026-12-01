@@ -627,3 +627,6 @@
 .quick-blank-label { display: grid; gap: var(--space-2); margin: var(--space-3) 0; }
 .quick-blank { width: 100%; min-height: 44px; padding: var(--space-2); border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text); font: inherit; }
 .quick-feedback { margin: var(--space-2) 0 0; line-height: 1.5; color: var(--accent); overflow-wrap: anywhere; }
+.planning-quick-check { margin-top: var(--space-3); padding: var(--space-3); border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
+.planning-quick-check > summary { cursor: pointer; display: grid; gap: 2px; font-size: .92rem; }
+.planning-quick-check > summary span { color: var(--muted); font-size: .78rem; font-weight: 400; }
