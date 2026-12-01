@@ -524,7 +524,6 @@
           </div>
         </div>
       </div>
-      ${learnHtml}
       ${modelHtml}
     `;
 
