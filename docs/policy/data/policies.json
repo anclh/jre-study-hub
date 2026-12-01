@@ -243,6 +243,22 @@
   ],
   "items": [
     {
+      "id": "20261201-counter-terrorism-exercise",
+      "date": "2026-12-01",
+      "title": "反恐督導組部署四階段演練：大型跨部門演練擬明年初舉行",
+      "title_en": "Four-stage counter-terrorism exercise planned, with a large interdepartmental drill in early 2027",
+      "departments": [
+        "ceo",
+        "sb"
+      ],
+      "themes": [
+        "governance"
+      ],
+      "summary": "【12月1日公布；會議11月27日舉行】行政長官反恐督導組檢視三層防範機制及情報交流，並部署涵蓋情報分析、網絡安全、社會復原及緊急應變的四階段演練；大型跨部門演練擬於2027年初舉行。這是已公布的演練安排，並非演練已完成或威脅級別提高。\nAnnounced on 1 December following the 27 November meeting: a four-stage exercise will cover intelligence, cybersecurity, recovery and emergency response. The large interdepartmental drill is planned for early 2027. The release does not announce a completed exercise or a raised threat level.",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100318.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報"
+    },
+    {
       "id": "20261201-gleneagles-ehealth-restored",
       "date": "2026-12-01",
       "title": "港怡醫院醫健通連接已於11月30日恢復",
@@ -274,6 +290,64 @@
       ],
       "summary": "【諮詢中，並非已生效】政府建議更新《玩具及兒童產品安全條例》（第424章）附表1及2，採用玩具、家用兒童安全欄柵及家用嬰兒床的最新指明安全標準。公眾可於2026年12月1至31日向商務及經濟發展局提交意見。溫習重點：比較兒童安全、業界合規成本及過渡支援；過渡期屬可討論的建議，並非本公報已宣布安排。\nConsultation, not an implemented change: the Government proposes updating specified standards for toys, domestic child safety barriers and domestic cots under Cap. 424. Comments are invited from 1–31 December 2026. Study focus: child safety, compliance costs and transition support; a transition period is an analytical suggestion, not an announced arrangement.",
       "source_url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100180.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報"
+    },
+    {
+      "id": "20261130-quality-healthcare-ehealth-suspension",
+      "date": "2026-11-30",
+      "title": "卓健醫療醫健通連接暫停，衞生署要求四星期內交報告",
+      "title_en": "Quality HealthCare eHealth connection suspended; DH requires a report within four weeks",
+      "departments": [
+        "hhb",
+        "dh"
+      ],
+      "themes": [
+        "healthcare",
+        "digital-gov",
+        "governance"
+      ],
+      "summary": "【已暫停；調查中】醫務衞生局11月30日暫停卓健醫療與醫健通連接，待安全風險受控。涉事資料庫與醫健通並無直接連接，局方無證據顯示醫健通被入侵或資料外洩。衞生署另要求四星期內交詳細報告，屬個案要求，並非一般法定通報期限。勿與已恢復連接的港怡個案混淆。\nSuspended on 30 November pending risk control. The affected database had no direct eHealth connection; the bureau reported no evidence of an eHealth breach. DH's four-week investigation-report requirement is case-specific, not a universal statutory notification deadline. Gleneagles is a separate case.",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000678.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報",
+      "additional_sources": [
+        {
+          "title": "衞生署四星期報告要求",
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000677.htm"
+        }
+      ]
+    },
+    {
+      "id": "20261130-beneficial-ownership-consultation",
+      "date": "2026-11-30",
+      "title": "實益擁有權透明度諮詢：2027年1月29日截止",
+      "title_en": "Beneficial ownership transparency consultation closes on 29 January 2027",
+      "departments": [
+        "fstb"
+      ],
+      "themes": [
+        "finance",
+        "legislation",
+        "governance"
+      ],
+      "summary": "【諮詢中，未生效】財庫局建議擴展重要控制人登記冊要求至註冊非香港公司，申報代名人安排，並研究與香港有相當關聯的明示信託備存實益擁有人資料。公眾諮詢至2027年1月29日；目標2027年提交草案，暫定約2028年年中起有序實施。信託方案下備存資料不供公眾查閱。\nConsultation, not enacted: proposals cover registered non-Hong Kong companies, nominee arrangements and beneficial-owner records for relevant express trusts. Deadline: 29 January 2027. A bill is targeted for 2027, with tentative implementation from around mid-2028. Stored trust information would not be publicly accessible.",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000341.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報"
+    },
+    {
+      "id": "20261130-fiscal-first-seven-months",
+      "date": "2026-11-30",
+      "title": "首七個月財政：未計債券赤字1,191億元，計入後191億元",
+      "title_en": "First seven months: HK$119.1bn deficit before bond transactions; HK$19.1bn after",
+      "departments": [
+        "fstb",
+        "fso"
+      ],
+      "themes": [
+        "finance",
+        "governance"
+      ],
+      "summary": "【2026/27年度首七個月，截至10月31日】收入3,214億元、開支4,405億元；未計發債及還本赤字約1,191億元，計入發債所得1,338億元及還本338億元後赤字約191億元，財政儲備6,464億元。這是期內數字，不是全年結果；發債款項不是經常收入，亦不能直接以兩個赤字之差判斷結構性改善。\nFor the seven months to 31 October: revenue HK$321.4bn, expenditure HK$440.5bn; deficit HK$119.1bn before bond issuance and principal repayment, HK$19.1bn after; reserves HK$646.4bn. These are interim figures. Borrowing is not recurrent revenue and the difference does not establish a structural improvement.",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000319.htm",
       "source_name": "info.gov.hk / 香港政府新聞公報"
     },
     {
