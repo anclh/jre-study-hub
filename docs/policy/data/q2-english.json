@@ -164,8 +164,23 @@
     "stance": "Expand trials in stages, test liquidity and failure scenarios, and preserve links to existing settlement systems."
   },
   "personal-data-retention-outsourcing": {
-    "prompt": "How should Hong Kong tighten data minimisation, retention and oversight of outsourced processing?",
-    "stance": "Set risk-based retention limits with lawful exceptions, keep deletion evidence, and clarify contractors' and data users' responsibilities."
+    "prompt": "How should Hong Kong tighten data minimisation, retention limits, outsourcing accountability and cybersecurity defences (including the 18 measures and proposed PDPO amendments)?",
+    "stance": "Combine the 18 cybersecurity measures with tiered PDPO amendments (retention policies, direct data-processor regulation, mandatory breach notification and administrative fines), backed by free SME/NGO scans and lawful exceptions.",
+    "stance_zh": "支持收緊個人資料收集、保存期限及外判問責，並同步落實2026年11月30日公布的18項網絡安全措施與修訂《私隱條例》（強制外洩通報、直接規管資料處理者及行政罰款）；反對一刀切縮短所有保存期，應按敏感度、機構規模與用途分級，並為法定要求及事故調查保留例外。",
+    "pros_zh": [
+      "實行資料最少化並訂立刪除期限，可減少過期及多餘個人資料長期滯留系統；一旦發生資料外洩事故，可能暴露的資料種類與受影響範圍較小。",
+      "加強外判系統核查與問責，可堵塞機構將系統交予第三方後疏於監管的管治漏洞，促使機構在招標與設計階段收窄存取權限。"
+    ],
+    "cons_zh": [
+      "過度嚴格或一刀切的收集及保存限制會推高系統改造及合規成本，對資源有限的中小機構壓力較大。",
+      "若保存期限劃一而欠缺合理例外，可能妨礙身分核實、客戶服務跟進、法定保存要求及事後事故調查。"
+    ],
+    "measures_zh": [
+      "判斷資料是否必需：由私隱監管部門配《實務指引》訂立「必要性測試」準則，機構須為每類欄位對應具體服務目的，非核心服務或非法例規定者不得設為必填（研習建議，非政府承諾）。",
+      "核實刪除安排與主動防禦：配合2026年12月起政府及中小企／非政府機構高風險系統AI保安掃描與2027年上半年「網絡安全防禦計劃」，要求機構設自動化到期清理及不含個資的刪除日誌供抽查（研習建議）。",
+      "劃分機構與外判責任：確立「收集機構負首要問責、外判商負合約與執行責任」，落實所有政府IT承辦商參加香港網絡安全攻防演練並納入招標評審；高風險系統合約訂明保安標準、轉判限制、獨立審計、限時通報及違約賠償，並於2026年12月21日立法會諮詢推進直接規管資料處理者、強制外洩通報及行政罰款。",
+      "雙指標檢討與公眾防騙：結合香港國際數據私隱學院培訓及警方「防騙視伏器／18222／守網者」提醒市民防範「精準詐騙」，推行後同步檢視事故暴露資料量、漏洞修復率及中小企合規成本作微調依據。"
+    ]
   },
   "ai-scam-content-regulation": {
     "prompt": "Should all online platforms be required to screen content in advance to combat AI scams?",
@@ -205,26 +220,6 @@
     "measures_zh": [
       "按地區和時段公布候車時間、空車里數和道路車速。",
       "定期檢查平台是否核實司機、車輛許可證及保險，再按數據檢討配額。"
-    ]
-  },
-  "cybersecurity-18-measures-pdpo": {
-    "prompt": "Following recent hacker-driven personal data breaches, should Hong Kong combine its 18 cybersecurity measures with Personal Data (Privacy) Ordinance amendments for mandatory breach notification, direct regulation of data processors and administrative fines?",
-    "stance": "Combine the 18 defence measures with PDPO amendments, using risk-based tiering and free scans/guidance to support SMEs and NGOs.",
-    "stance_zh": "支持同步落實18項防禦措施及修訂《私隱條例》，按風險與機構規模分級並先支援中小企及非政府機構。",
-    "pros_zh": [
-      "強制個人資料外洩通報要求資料使用者及處理者在指定時限內通報並通知受影響市民，有助市民及早防範外洩後的「精準詐騙」。",
-      "直接規管資料處理者並賦權私隱專員索取資料及引入行政罰款，配合所有政府IT承辦商參加攻防演練並計入招標評審，能堵塞外判問責漏洞。",
-      "為中小企及非政府機構高風險系統提供免費一次性AI保安掃描、《網絡保安快速指南》及香港國際數據私隱學院培訓，可降低技術門檻。"
-    ],
-    "cons_zh": [
-      "強制通報時限、資料保留政策及行政罰款可能增加中小企及社福機構的合規與系統升級成本，或引致資源緊絀機構承受過度壓力。",
-      "若缺乏清晰的事故嚴重程度分級及通報標準，可能出現過度通報或為避罰而隱瞞，削弱執法焦點。"
-    ],
-    "measures_zh": [
-      "按2026年12月起時間表落實政府系統AI保安掃描及中小企／非政府機構高風險系統免費一次性掃描，配合《網絡保安快速指南》與《實務指引》，並追蹤高危漏洞修復率。",
-      "安排涉事機構及所有政府IT承辦商參加香港網絡安全攻防演練，把演練表現正式納入招標甄選及續約評審，並於2027年上半年透過「網絡安全防禦計劃」推認證、共享防禦工具及威脅情報共享。",
-      "在2026年12月21日立法會政制事務委員會諮詢中，就強制通報時限、資料處理者責任、資料保留政策及行政罰款訂明按風險與機構規模分級的準則及過渡支援（研習建議，非政府承諾）。",
-      "持續透過香港國際數據私隱學院培訓中小企，並結合警方「防騙視伏器／App」、「18222」熱線、「守網者」及私隱公署防騙熱線提醒市民提防精準詐騙，按期公布漏洞修復及通報合規數據。"
     ]
   }
 }
