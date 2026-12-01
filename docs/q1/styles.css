@@ -613,3 +613,17 @@
   background: var(--card); color: var(--text); font: inherit; line-height: 1.55;
 }
 .planning-status { min-height: 1.6em; margin: var(--space-3) 0 0; overflow-wrap: anywhere; }
+
+/* Optional short checks sit before the existing planning and memo fields. */
+.quick-check { flex: 0 0 auto; min-width: 0; }
+.quick-check > summary { cursor: pointer; display: grid; gap: 2px; }
+.quick-check > summary span { color: var(--muted); font-size: .8rem; font-weight: 400; }
+.quick-check-body { padding-top: var(--space-3); }
+.quick-question { border: 0; border-top: 1px solid var(--line); margin: var(--space-4) 0 0; padding: var(--space-3) 0 0; min-width: 0; }
+.quick-question legend { font-weight: 700; line-height: 1.45; padding: 0; }
+.quick-options { display: grid; gap: var(--space-2); margin: var(--space-3) 0; }
+.quick-options label { display: flex; align-items: flex-start; gap: var(--space-2); padding: var(--space-2); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.quick-options input { margin-top: .25em; flex: 0 0 auto; }
+.quick-blank-label { display: grid; gap: var(--space-2); margin: var(--space-3) 0; }
+.quick-blank { width: 100%; min-height: 44px; padding: var(--space-2); border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text); font: inherit; }
+.quick-feedback { margin: var(--space-2) 0 0; line-height: 1.5; color: var(--accent); overflow-wrap: anywhere; }

@@ -348,6 +348,48 @@
     return packs.find((p) => p.id === state.caseId) || packs[0];
   }
 
+  function quickCheckHtml(pack) {
+    const items = window.Q1_QUICK_CHECKS?.[pack.id];
+    if (!items?.length) return "";
+    return `<details class="card quick-check" id="quickCheck">
+      <summary><strong>選擇題＋填空題 / Quick check</strong><span>3 題 · 先答，再睇解釋 / Answer before viewing feedback</span></summary>
+      <div class="quick-check-body">
+        <p class="muted">用 Data File 練判讀同英文表達。完成後繼續四步規劃及限時寫作。<br /><span lang="en">Use the Data File to check your reasoning, then continue to the four-step plan and timed memo.</span></p>
+        ${items.map((item, index) => `<fieldset class="quick-question" data-question="${index}">
+          <legend>${index + 1}. ${escapeHtml(item.question)}</legend>
+          ${item.type === "choice"
+            ? `<div class="quick-options">${item.options.map((option, choice) => `<label><input type="radio" name="quick-${index}" value="${choice}" /> <span>${escapeHtml(option)}</span></label>`).join("")}</div>`
+            : `<label class="quick-blank-label">Fill in the blank / 填空 <input type="text" autocomplete="off" class="quick-blank" aria-label="${escapeHtml(item.question)}" /></label>`}
+          <button type="button" class="btn quick-check-button">核對答案 / Check</button>
+          <p class="quick-feedback" role="status" aria-live="polite" hidden></p>
+        </fieldset>`).join("")}
+      </div>
+    </details>`;
+  }
+
+  function bindQuickChecks(pack) {
+    const items = window.Q1_QUICK_CHECKS?.[pack.id] || [];
+    $$(".quick-question").forEach((box) => {
+      const item = items[Number(box.dataset.question)];
+      box.querySelector(".quick-check-button")?.addEventListener("click", () => {
+        const answer = item.type === "choice"
+          ? box.querySelector('input[type="radio"]:checked')?.value
+          : box.querySelector(".quick-blank")?.value.trim();
+        const feedback = box.querySelector(".quick-feedback");
+        if (!answer) {
+          feedback.textContent = "請先作答 / Choose or type an answer first.";
+        } else {
+          const correct = item.type === "choice"
+            ? Number(answer) === item.answer
+            : item.answers.some((accepted) => accepted.toLowerCase() === answer.toLowerCase());
+          const model = item.type === "choice" ? item.options[item.answer] : item.model;
+          feedback.textContent = `${correct ? "答對 / Correct." : `再諗一諗 / Review this. Answer: ${model}.`} ${item.explain}`;
+        }
+        feedback.hidden = false;
+      });
+    });
+  }
+
   function renderCase() {
     const root = $("#caseRoot");
     const packs = getCasePacks();
@@ -440,6 +482,7 @@
           </div>
         </div>
         <div class="practice-pane practice-pane-write">
+          ${quickCheckHtml(pack)}
           <div class="card practice-planning" id="planningRoot"></div>
           <div class="card practice-write-card">
             <h2>作答</h2>
@@ -508,6 +551,7 @@
       };
     }
     Q1Planning.mount($("#planningRoot"), pack.id);
+    bindQuickChecks(pack);
     initPractice();
   }
 
