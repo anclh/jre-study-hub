@@ -206,5 +206,25 @@
       "按地區和時段公布候車時間、空車里數和道路車速。",
       "定期檢查平台是否核實司機、車輛許可證及保險，再按數據檢討配額。"
     ]
+  },
+  "cybersecurity-18-measures-pdpo": {
+    "prompt": "Following recent hacker-driven personal data breaches, should Hong Kong combine its 18 cybersecurity measures with Personal Data (Privacy) Ordinance amendments for mandatory breach notification, direct regulation of data processors and administrative fines?",
+    "stance": "Combine the 18 defence measures with PDPO amendments, using risk-based tiering and free scans/guidance to support SMEs and NGOs.",
+    "stance_zh": "支持同步落實18項防禦措施及修訂《私隱條例》，按風險與機構規模分級並先支援中小企及非政府機構。",
+    "pros_zh": [
+      "強制個人資料外洩通報要求資料使用者及處理者在指定時限內通報並通知受影響市民，有助市民及早防範外洩後的「精準詐騙」。",
+      "直接規管資料處理者並賦權私隱專員索取資料及引入行政罰款，配合所有政府IT承辦商參加攻防演練並計入招標評審，能堵塞外判問責漏洞。",
+      "為中小企及非政府機構高風險系統提供免費一次性AI保安掃描、《網絡保安快速指南》及香港國際數據私隱學院培訓，可降低技術門檻。"
+    ],
+    "cons_zh": [
+      "強制通報時限、資料保留政策及行政罰款可能增加中小企及社福機構的合規與系統升級成本，或引致資源緊絀機構承受過度壓力。",
+      "若缺乏清晰的事故嚴重程度分級及通報標準，可能出現過度通報或為避罰而隱瞞，削弱執法焦點。"
+    ],
+    "measures_zh": [
+      "按2026年12月起時間表落實政府系統AI保安掃描及中小企／非政府機構高風險系統免費一次性掃描，配合《網絡保安快速指南》與《實務指引》，並追蹤高危漏洞修復率。",
+      "安排涉事機構及所有政府IT承辦商參加香港網絡安全攻防演練，把演練表現正式納入招標甄選及續約評審，並於2027年上半年透過「網絡安全防禦計劃」推認證、共享防禦工具及威脅情報共享。",
+      "在2026年12月21日立法會政制事務委員會諮詢中，就強制通報時限、資料處理者責任、資料保留政策及行政罰款訂明按風險與機構規模分級的準則及過渡支援（研習建議，非政府承諾）。",
+      "持續透過香港國際數據私隱學院培訓中小企，並結合警方「防騙視伏器／App」、「18222」熱線、「守網者」及私隱公署防騙熱線提醒市民提防精準詐騙，按期公布漏洞修復及通報合規數據。"
+    ]
   }
 }

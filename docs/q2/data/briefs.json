@@ -5182,6 +5182,88 @@
         "recommendation": "運輸署定期公布分區候車、未能配對率、繁忙路段車流及的士候車時間，按服務缺口與承載力檢討證量。",
         "closing": "支持初期維持一萬上限，首要是依分區服務及道路數據檢討。"
       }
+    },
+    {
+      "id": "cybersecurity-18-measures-pdpo",
+      "n": 47,
+      "title_zh": "強化網絡安全 18 項措施與修訂《私隱條例》",
+      "title": "強化網絡安全 18 項措施與修訂《私隱條例》",
+      "title_en": "18 cybersecurity measures & Personal Data (Privacy) Ordinance amendments",
+      "heading": "Cybersecurity 18 measures & PDPO amendments · 強化網絡安全 18 項措施與修訂《私隱條例》",
+      "theme_ids": [
+        "digital-gov",
+        "governance"
+      ],
+      "prompt": "因應近期接連發生黑客入侵引致個人資料外洩事件，政府於2026年11月30日公布四方面共18項強化網絡安全措施，並擬修訂《個人資料（私隱）條例》，引入強制性資料外洩通報機制、直接規管資料處理者及行政罰款。你是否支持以立法規管配合防禦支援雙軌推進？請從保障市民私隱、中小企及非政府機構合規負擔與制度執行成效三方面分析，回應一項有力的反對意見，並提出具體落實建議。請用中文作答。",
+      "fact_status": "2026年11月30日公布四方面18項強化措施（12月起推AI掃描、指南及培訓，2027年上半年推網絡安全防禦計劃）；修訂《私隱條例》將於2026年12月21日諮詢立法會政制事務委員會（屬修例建議，尚未立法）。",
+      "stance": "支持同步落實18項防禦措施及修訂《私隱條例》（引入強制通報、直接規管資料處理者及行政罰款），但須按機構規模與風險分級落實，先以免費AI掃描及合規指引支援中小企與非政府機構。",
+      "stance_points": [
+        "防禦支援與法律問責互補：12月起的AI保安掃描、攻防演練與明年上半年防禦計劃處理技術防線，修例則補齊強制通報、資料處理者直接問責及行政罰款的阻嚇力。",
+        "修訂《個人資料（私隱）條例》定於2026年12月21日諮詢立法會政制事務委員會，現屬立法建議階段，應藉諮詢訂明分級門檻與合理通報時限。"
+      ],
+      "pros": [
+        "強制個人資料外洩通報要求資料使用者及處理者在指定時限內通報並通知受影響市民，有助市民及早防範外洩後的「精準詐騙」。",
+        "直接規管資料處理者並賦權私隱專員索取資料及引入行政罰款，配合所有政府IT承辦商參加攻防演練並計入招標評審，能堵塞外判問責漏洞。",
+        "為中小企及非政府機構高風險系統提供免費一次性AI保安掃描、《網絡保安快速指南》及香港國際數據私隱學院培訓，可降低技術門檻。"
+      ],
+      "cons": [
+        "強制通報時限、資料保留政策及行政罰款可能增加中小企及社福機構的合規與系統升級成本，或引致資源緊絀機構承受過度壓力。",
+        "若缺乏清晰的事故嚴重程度分級及通報標準，可能出現過度通報或為避罰而隱瞞，削弱執法焦點。"
+      ],
+      "measures": [
+        "按2026年12月起時間表落實政府系統AI保安掃描及中小企／非政府機構高風險系統免費一次性掃描，配合《網絡保安快速指南》與《實務指引》，並追蹤高危漏洞修復率。",
+        "安排涉事機構及所有政府IT承辦商參加香港網絡安全攻防演練，把演練表現正式納入招標甄選及續約評審，並於2027年上半年透過「網絡安全防禦計劃」推認證、共享防禦工具及威脅情報共享。",
+        "在2026年12月21日立法會政制事務委員會諮詢中，就強制通報時限、資料處理者責任、資料保留政策及行政罰款訂明按風險與機構規模分級的準則及過渡支援（研習建議，非政府承諾）。",
+        "持續透過香港國際數據私隱學院培訓中小企，並結合警方「防騙視伏器／App」、「18222」熱線、「守網者」及私隱公署防騙熱線提醒市民提防精準詐騙，按期公布漏洞修復及通報合規數據。"
+      ],
+      "memory": {
+        "stance": "支持同步落實18項防禦措施及修訂《私隱條例》（強制通報、直接規管資料處理者及行政罰款），條件是按機構規模與風險分級落實並先提供免費掃描與合規支援。",
+        "arguments": [
+          "政府於2026年11月30日公布四方面18項措施，12月起為政府系統安排AI保安掃描並為中小企及非政府機構高風險系統提供免費一次性掃描，同時規定所有政府IT承辦商參加香港網絡安全攻防演練並納入日後甄選評審，能從源頭找出漏洞並把保安表現連結採購誘因，減低公私營系統遭黑客入侵的風險。",
+          "政制局與私隱公署將於2026年12月21日就修訂《私隱條例》諮詢立法會政制事務委員會，擬規定訂立資料保留時限政策、直接規管資料處理者、引入強制性外洩通報及行政罰款；把外判處理者納入直接規管並要求限時通知受影響市民，可堵塞間接監管漏洞並讓市民及早防範「精準詐騙」。"
+        ],
+        "rebuttal": "強制通報與行政罰款或加重中小企及非政府機構合規成本，亦可能引致過度通報；透過免費AI掃描、《實務指引》、香港國際數據私隱學院培訓，並在修例諮詢訂明按風險與規模分級的通報及罰則準則，可在兼顧承受力下守住私隱底線。",
+        "recommendation": "數字辦與創科局按期落實12月AI掃描、攻防演練評審及2027年上半年「網絡安全防禦計劃」（認證、共享工具及威脅情報共享）；政制局與私隱公署在12月21日諮詢中釐清分級通報時限與罰款準則，結合警方「防騙視伏器」及「18222」教育，按季公布高危漏洞修復率與通報處理時間。",
+        "closing": "支持防禦支援與修例問責雙軌並行，首要是分級落實並先助中小企與社福機構補齊防線。"
+      },
+      "facts": [
+        {
+          "text": "2026年11月30日，政務司副司長卓永興統籌跨局署公布四方面共18項強化網絡安全措施：強化防禦黑客攻擊（10項）、加強個人資料收集與保留要求（3項）、強化事故後處理機制（2項）及公眾教育（3項）。",
+          "text_en": "On 30 November 2026, Deputy Chief Secretary for Administration Cheuk Wing-hing co-ordinated bureaux and departments to announce 18 cybersecurity measures across four areas: defences against hacker attacks (10), personal data collection and retention (3), post-incident handling (2), and public education (3).",
+          "urls": [
+            {
+              "label": "政府新聞公報（中文）",
+              "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm"
+            },
+            {
+              "label": "Government press release (EN)",
+              "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm"
+            }
+          ]
+        },
+        {
+          "text": "2026年12月起為各政府部門系統安排AI保安掃描，同時為中小企及非政府機構高風險系統提供免費一次性AI保安掃描，並發布《網絡保安快速指南》及企業《實務指引》；2027年上半年推出「網絡安全防禦計劃」（提供認證、共享防禦工具及威脅情報共享）。",
+          "text_en": "From December 2026, AI-powered security scans will be arranged for government department systems, alongside free one-off AI scans for high-risk SME and NGO systems, an AI Cybersecurity Quick Guide and a Code of Practice. A Cybersecurity Defence Programme (certification, shared defence tools and threat-intelligence sharing) will launch in H1 2027.",
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm"
+        },
+        {
+          "text": "受網絡安全事故影響的機構及所有政府資訊科技承辦商須參加香港網絡安全攻防演練，政府IT承辦商的演練表現將納入日後甄選和評審要求。",
+          "text_en": "Affected organisations and all government IT contractors will participate in the Hong Kong Cybersecurity Attack and Defence Drill, with IT contractors' performance factored into future selection and assessment.",
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm"
+        },
+        {
+          "text": "政制及內地事務局及私隱專員公署將於2026年12月21日就修訂《個人資料（私隱）條例》諮詢立法會政制事務委員會，擬議修例包括規定訂立資料保留時限政策、直接規管資料處理者並賦權索取資料、引入強制性外洩通報機制及行政罰款（屬立法建議，尚未立法）。",
+          "text_en": "The Constitutional and Mainland Affairs Bureau and the Privacy Commissioner will consult the LegCo Panel on Constitutional Affairs on 21 December 2026 on proposed PDPO amendments: mandatory retention-period policies, direct regulation of data processors, mandatory breach notification (to regulators and affected individuals), and administrative fines (legislative proposals, not yet enacted).",
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm"
+        }
+      ],
+      "key_measure": {
+        "index": 1,
+        "text_en": "Require affected organisations and all government IT contractors to join the Hong Kong Cybersecurity Attack and Defence Drill—factoring contractor performance into future IT tender selection and assessment—and launch the Cybersecurity Defence Programme in H1 2027 for local certification, shared defence tools and threat-intelligence sharing."
+      },
+      "sample_note": "五步範文（2026-12-01）：立場、兩項理據、反駁、建議、短結。區分已公布推行的18項行政及支援措施（2026年12月起／2027年上半年）與2026年12月21日提交立法會政制事務委員會諮詢的《私隱條例》修例建議；分級準則與追蹤指標屬研習建議。",
+      "sample_answer": "本人支持政府同步落實四方面18項強化網絡安全措施，並推進修訂《個人資料（私隱）條例》，引入強制性資料外洩通報機制、直接規管資料處理者及行政罰款；惟修例須按機構規模與事故風險分級落實，並先為中小企及非政府機構提供免費檢測與合規支援。\n\n首先，結合主動防禦與採購問責，能從源頭收窄公私營系統被黑客入侵的風險。政府於2026年11月30日公布，由12月起為政府部門系統安排AI保安掃描，並為中小企及非政府機構高風險系統提供免費一次性AI保安掃描，同時發布《網絡保安快速指南》及《實務指引》，明年上半年再推出「網絡安全防禦計劃」。更重要的是，政府要求所有政府資訊科技承辦商參加香港網絡安全攻防演練，並把表現納入日後甄選及評審要求。把保安實測直接掛鈎招標誘因，配合免費掃描協助資源有限機構及早修補漏洞，較事後補救更能提升整體數碼韌性。\n\n其次，立法補齊強制通報、資料處理者直接規管及行政罰款，方能建立具阻嚇力的私隱保障。現行制度未能直接規管外判資料處理者，亦欠缺強制外洩通報及行政罰款。政制及內地事務局與私隱專員公署將於2026年12月21日諮詢立法會政制事務委員會，擬透過修例要求資料使用者訂立資料保留時限政策、直接規管資料處理者並賦權私隱專員索取資料，並要求涉事方在指定時限內通報及通知受影響市民。此舉既堵塞外判監管漏洞，亦讓市民及早知悉外洩風險，配合警方「防騙視伏器」及「18222」熱線防範「精準詐騙」。\n\n反對意見或指，強制通報時限與行政罰款會加重中小企及社福機構的合規與系統升級負擔，甚至引致過度通報。有關憂慮值得重視，但問題在於劃一執法而非立法本身。政府已同步提供免費一次性AI掃描、實務指引及香港國際數據私隱學院培訓；只要在12月21日諮詢期間按資料敏感度、受影響人數及機構規模訂明分級通報與罰款準則，便可在保障市民私隱與維持中小企承受力之間取得平衡。\n\n為確保政策有效落地，建議分三方面跟進：第一，數字政策辦公室與創科局按期落實12月AI保安掃描及攻防演練評審，並公開政府及受助機構高危漏洞修復進度，再於2027年上半年把認證、共享防禦工具及威脅情報共享納入防禦計劃；第二，政制局與私隱公署在立法會諮詢中訂明強制通報的時限、嚴重程度門檻、資料處理者責任分界及中小企過渡支援；第三，持續整合警方「守網者」與私隱公署防騙熱線，定期公布外洩通報耗時及違規跟進數據作檢討。\n\n總括而言，本人支持以18項防禦支援配合修訂《私隱條例》雙軌推進，首要條件是按風險與規模分級落實，並先協助中小企及非政府機構補齊網絡安全防線。",
+      "sample_answer_en": "I support implementing the 18 cybersecurity measures alongside amending the Personal Data (Privacy) Ordinance (PDPO) to introduce mandatory breach notification, direct regulation of data processors and administrative fines—provided that legislative requirements are tiered by risk and organisational size, with free scanning and compliance support delivered first to SMEs and NGOs.\n\nFirst, pairing proactive technical defences with procurement accountability reduces intrusion risks at source. Announced on 30 November 2026, the Government will arrange AI-powered security scans for department systems from December, offer free one-off AI scans for high-risk SME and NGO systems, issue an AI Cybersecurity Quick Guide and a Code of Practice, and launch the Cybersecurity Defence Programme in H1 2027. Crucially, all government IT contractors must join the Hong Kong Cybersecurity Attack and Defence Drill, with performance factored into future tender selection and assessment. Tying tested defence capability to procurement while subsidising vulnerability discovery for resource-constrained organisations builds resilience more effectively than post-incident remediation alone.\n\nSecond, statutory reform is needed to close outsourcing accountability gaps and protect the public from follow-on scams. On 21 December 2026, the Constitutional and Mainland Affairs Bureau and the Privacy Commissioner will consult the LegCo Panel on Constitutional Affairs on proposed PDPO amendments: requiring personal data retention policies, directly regulating data processors with information-gathering powers, mandating breach notification within a specified timeframe to regulators and affected individuals, and introducing administrative fines. Direct processor accountability prevents third-party governance blind spots, while timely public notification helps citizens guard against targeted scams using tools such as Police's Scameter and hotline 18222.\n\nCritics may warn that mandatory reporting deadlines and administrative fines could burden SMEs and NGOs or trigger defensive over-reporting. That concern stems from uniform enforcement rather than regulation itself. With free AI scans, practical guidance and Hong Kong International Data Privacy Academy training already paired with the package, setting tiered thresholds and proportionate penalties during the December consultation can protect privacy without overwhelming smaller organisations.\n\nTo ensure delivery, three steps are recommended: first, the Digital Policy Office and ITIB should execute the December AI scans, enforce drill scoring in IT tenders and track high-risk vulnerability remediation ahead of the H1 2027 Cybersecurity Defence Programme; second, CMAB and the Privacy Commissioner should define clear reporting timeframes, severity thresholds, controller-processor responsibilities and SME transition support during the LegCo consultation; third, authorities should publish periodic metrics on breach notification timeliness and remediation alongside ongoing anti-scam education.\n\nIn short, I support a dual-track approach combining the 18 defence measures with PDPO reform, anchored by risk-based tiering and practical support for smaller organisations."
     }
   ],
   "pair_kits": [
@@ -5596,6 +5678,10 @@
     {
       "label": "網約車車輛駕駛許可證申請安排（2026-11-26）",
       "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600455.htm"
+    },
+    {
+      "label": "政府強化網絡安全 18 項措施及修訂《私隱條例》諮詢（2026-11-30）",
+      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm"
     }
   ]
 }

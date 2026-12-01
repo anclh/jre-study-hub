@@ -5,8 +5,8 @@
 (() => {
   "use strict";
 
-  const Q2_URL = "../q2/data/briefs.json";
-  const ENGLISH_URL = "data/q2-english.json?v=20261127q2sync";
+  const Q2_URL = "../q2/data/briefs.json?v=20261201cyber";
+  const ENGLISH_URL = "data/q2-english.json?v=20261201cyber";
   const OPEN_HASHES = ["flash", "bank-study", "flashcards"];
 
   const $ = (s, el = document) => el.querySelector(s);
