@@ -396,7 +396,23 @@
     const pack = getActivePack();
     if (!root) return;
     if (!pack) {
-      root.innerHTML = `<div class="empty">未能載入 Data File 練習（data/*.js）。</div>`;
+      const summaryZh = window.Q1_CASE_SUMMARIES_ZH?.[pack.id];
+    const summaryZhHtml = summaryZh ? `
+      <details class="card case-summary-zh" id="caseSummaryZh">
+        <summary><strong>中文案情拆解 / Chinese case summary</strong><span>背景與任務 · 兩大問題 · 方案比較 · 建議與落實</span></summary>
+        <div class="case-summary-body">
+          <h3>一、背景與任務</h3>
+          <p>${escapeHtml(summaryZh.roleTask)}</p>
+          <h3>二、兩大核心問題</h3>
+          <ul>${summaryZh.problems.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>
+          <h3>三、方案比較</h3>
+          <ul>${summaryZh.options.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}</ul>
+          <h3>四、建議與落實</h3>
+          <p>${escapeHtml(summaryZh.recommend)}</p>
+        </div>
+      </details>` : "";
+
+    root.innerHTML = `<div class="empty">未能載入 Data File 練習（data/*.js）。</div>`;
       return;
     }
 
@@ -453,6 +469,22 @@
         ${modelSections}
       </div>
     </div>`;
+
+    const summaryZh = window.Q1_CASE_SUMMARIES_ZH?.[pack.id];
+    const summaryZhHtml = summaryZh ? `
+      <details class="card case-summary-zh" id="caseSummaryZh">
+        <summary><strong>中文案情拆解 / Chinese case summary</strong><span>背景與任務 · 兩大問題 · 方案比較 · 建議與落實</span></summary>
+        <div class="case-summary-body">
+          <h3>一、背景與任務</h3>
+          <p>${escapeHtml(summaryZh.roleTask)}</p>
+          <h3>二、兩大核心問題</h3>
+          <ul>${summaryZh.problems.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>
+          <h3>三、方案比較</h3>
+          <ul>${summaryZh.options.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}</ul>
+          <h3>四、建議與落實</h3>
+          <p>${escapeHtml(summaryZh.recommend)}</p>
+        </div>
+      </details>` : "";
 
     root.innerHTML = `
       <div class="card case-hero">
@@ -524,6 +556,7 @@
           </div>
         </div>
       </div>
+      ${summaryZhHtml}
       ${modelHtml}
     `;
 

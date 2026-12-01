@@ -633,3 +633,10 @@
 .planning-quick-check { margin-top: var(--space-3); padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
 .planning-quick-check > summary { cursor: pointer; display: grid; gap: 4px; font-size: 1.02rem; }
 .planning-quick-check > summary span { color: var(--muted); font-size: .86rem; font-weight: 400; }
+.case-summary-zh > summary { cursor: pointer; display: grid; gap: 4px; font-size: 1.05rem; }
+.case-summary-zh > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
+.case-summary-body { padding-top: var(--space-3); border-top: 1px solid var(--line); margin-top: var(--space-3); line-height: 1.6; }
+.case-summary-body h3 { margin: var(--space-3) 0 var(--space-1); font-size: 1rem; }
+.case-summary-body h3:first-child { margin-top: 0; }
+.case-summary-body p, .case-summary-body ul { margin: 0 0 var(--space-2); }
+.case-summary-body ul { padding-left: 1.25rem; display: grid; gap: var(--space-1); }
