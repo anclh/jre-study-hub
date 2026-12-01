@@ -135,31 +135,38 @@
   function mount(root, id) {
     const entry = load(id);
     root.replaceChildren();
+    const drillChecks = globalThis.Q1_PLANNING_CHECKS?.[id];
+    const hasChecks = Boolean(drillChecks && fields.some(f => Array.isArray(drillChecks[f.id]) && drillChecks[f.id].length));
     const title = document.createElement('h2'); title.textContent = 'Data File planning'; root.append(title);
     const note = document.createElement('p'); note.className = 'muted';
-    note.textContent = '先填四欄筆記，再寫下方完整 memo。每題分開保存在這個瀏覽器；不會自動同步。 / Plan in four sections, then draft the full memo below. Notes are saved per drill in this browser, without automatic sync.';
+    note.textContent = hasChecks
+      ? '先按四步完成選擇題同填空題，再寫下方完整 memo。 / Complete the four-step Quick checks, then draft the full memo below.'
+      : '先填四欄筆記，再寫下方完整 memo。每題分開保存在這個瀏覽器；不會自動同步。 / Plan in four sections, then draft the full memo below. Notes are saved per drill in this browser, without automatic sync.';
     root.append(note);
     const status = document.createElement('p'); status.className = 'planning-status muted';
     status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
     status.textContent = entry.error;
-    const drillChecks = globalThis.Q1_PLANNING_CHECKS?.[id];
     fields.forEach((field, index) => {
       const section = document.createElement('section'); section.className = 'planning-section';
       const heading = document.createElement('h3');
-      const label = document.createElement('label'); label.htmlFor = `plan-${field.id}`;
-      label.textContent = `${index + 1}. ${field.title}`; heading.append(label);
-      const cue = document.createElement('p'); cue.id = `plan-${field.id}-cue`; cue.textContent = field.cue;
-      const input = document.createElement('textarea'); input.id = `plan-${field.id}`;
-      input.dataset.planField = field.id; input.rows = 4;
-      input.setAttribute('aria-describedby', cue.id); input.placeholder = 'Your planning notes…';
-      input.value = entry.notes[field.id];
-      input.addEventListener('input', () => { status.textContent = save(id, field.id, input.value); });
-      section.append(heading, cue, input);
       const checkEl = buildPlanningCheck(id, field.id, drillChecks?.[field.id]);
-      if (checkEl) section.append(checkEl);
+      const cue = document.createElement('p'); cue.id = `plan-${field.id}-cue`; cue.textContent = field.cue;
+      if (checkEl) {
+        heading.textContent = `${index + 1}. ${field.title}`;
+        section.append(heading, cue, checkEl);
+      } else {
+        const label = document.createElement('label'); label.htmlFor = `plan-${field.id}`;
+        label.textContent = `${index + 1}. ${field.title}`; heading.append(label);
+        const input = document.createElement('textarea'); input.id = `plan-${field.id}`;
+        input.dataset.planField = field.id; input.rows = 4;
+        input.setAttribute('aria-describedby', cue.id); input.placeholder = 'Your planning notes…';
+        input.value = entry.notes[field.id];
+        input.addEventListener('input', () => { status.textContent = save(id, field.id, input.value); });
+        section.append(heading, cue, input);
+      }
       root.append(section);
     });
-    root.append(status);
+    if (!hasChecks) root.append(status);
   }
   globalThis.Q1Planning = {fields, keyFor, load, save, activeDrill, selectDrill, mount};
 })();
