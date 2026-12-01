@@ -243,6 +243,40 @@
   ],
   "items": [
     {
+      "id": "20261201-gleneagles-ehealth-restored",
+      "date": "2026-12-01",
+      "title": "港怡醫院醫健通連接已於11月30日恢復",
+      "title_en": "Gleneagles eHealth connection restored on 30 November",
+      "departments": [
+        "hhb",
+        "ha"
+      ],
+      "themes": [
+        "healthcare",
+        "digital-gov",
+        "governance"
+      ],
+      "summary": "【12月1日公布；11月30日恢復】醫務衞生局審視港怡醫院調查報告並完成獨立保安風險評估後，恢復其醫健通登記及系統連接。局方表示，未有證據顯示醫療紀錄或醫健通資料外洩，並會持續監察；恢復連接不影響院方法律責任或其他調查。溫習重點：以風險評估、分層防護及持續監察兼顧資料安全與連貫護理。\nAnnounced on 1 December; restored on 30 November after report review and an independent security assessment. The bureau reported no evidence of medical-record or eHealth data leakage. Monitoring continues; restoration does not remove liability or affect other investigations. Study focus: balance data security and continuity of care.",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100237.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報"
+    },
+    {
+      "id": "20261201-toys-childrens-products-standards-consultation",
+      "date": "2026-12-01",
+      "title": "玩具及兒童產品安全標準更新建議：12月1至31日收集意見",
+      "title_en": "Consultation on updated toy and children's product safety standards runs from 1–31 December",
+      "departments": [
+        "cedb"
+      ],
+      "themes": [
+        "legislation",
+        "governance"
+      ],
+      "summary": "【諮詢中，並非已生效】政府建議更新《玩具及兒童產品安全條例》（第424章）附表1及2，採用玩具、家用兒童安全欄柵及家用嬰兒床的最新指明安全標準。公眾可於2026年12月1至31日向商務及經濟發展局提交意見。溫習重點：比較兒童安全、業界合規成本及過渡支援；過渡期屬可討論的建議，並非本公報已宣布安排。\nConsultation, not an implemented change: the Government proposes updating specified standards for toys, domestic child safety barriers and domestic cots under Cap. 424. Comments are invited from 1–31 December 2026. Study focus: child safety, compliance costs and transition support; a transition period is an analytical suggestion, not an announced arrangement.",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100180.htm",
+      "source_name": "info.gov.hk / 香港政府新聞公報"
+    },
+    {
       "id": "20261130-cybersecurity-18-measures-pdpo",
       "date": "2026-11-30",
       "title": "政府推出四方面18項強化網絡安全措施：擬修訂《私隱條例》引入強制通報與行政罰款",
@@ -258,9 +292,15 @@
         "governance",
         "legislation"
       ],
-      "summary": "因應近期接連發生黑客入侵引致個人資料外洩，政務司副司長卓永興於2026年11月28日及30日統籌保安局、創科局、政制局、數字辦及私隱公署，公布四方面共18項強化措施。防禦方面，12月起為政府系統安排AI保安掃描、為中小企及非政府機構高風險系統提供免費一次性AI保安掃描，並發布《網絡保安快速指南》及《實務指引》；涉事機構及所有政府IT承辦商須參加香港網絡安全攻防演練，表現納入日後甄選評審；明年上半年推出「網絡安全防禦計劃」提供認證、共享防禦工具及威脅情報共享。修例建議方面，政制局及私隱公署將於2026年12月21日諮詢立法會政制事務委員會，擬修訂《個人資料（私隱）條例》以規定訂立資料保留時限政策、直接規管資料處理者、引入強制性個人資料外洩通報機制及行政罰款。公眾教育方面，12月起為涉事機構提供培訓、透過香港國際數據私隱學院支援中小企，並持續透過防騙視伏器、18222熱線及守網者提醒公眾提防「精準詐騙」。",
+      "summary": "因應近期接連發生黑客入侵引致個人資料外洩，政務司副司長卓永興於2026年11月28日及30日統籌保安局、創科局、政制局、數字辦及私隱公署，公布四方面共18項強化措施。防禦方面，12月起為政府系統安排AI保安掃描、為中小企及非政府機構高風險系統提供免費一次性AI保安掃描，並發布《網絡保安快速指南》及《實務指引》；涉事機構及所有政府IT承辦商須參加香港網絡安全攻防演練，表現納入日後甄選評審；明年上半年推出「網絡安全防禦計劃」提供認證、共享防禦工具及威脅情報共享。修例建議方面，政制局及私隱公署將於2026年12月21日諮詢立法會政制事務委員會，擬修訂《個人資料（私隱）條例》以規定訂立資料保留時限政策、直接規管資料處理者、引入強制性個人資料外洩通報機制及行政罰款。公眾教育方面，12月起為涉事機構提供培訓、透過香港國際數據私隱學院支援中小企，並持續透過防騙視伏器、18222熱線及守網者提醒公眾提防「精準詐騙」。 補充：創科局局長11月30日宣布，免費一次性AI保安掃描計劃定於12月1日起接受申請；申請細節由香港網絡安全事故協調中心另行公布。強制通報及行政罰款仍屬修例建議，並非已生效規定。",
       "source_url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm",
-      "source_name": "info.gov.hk / 香港政府新聞公報"
+      "source_name": "info.gov.hk / 香港政府新聞公報",
+      "additional_sources": [
+        {
+          "title": "創科局局長11月30日記者會開場發言：AI掃描申請日期",
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000625p.htm"
+        }
+      ]
     },
     {
       "id": "20261127-adaptation-of-laws-completed",
@@ -385,8 +425,8 @@
     {
       "id": "20261124-gleneagles-ehealth-suspension",
       "date": "2026-11-24",
-      "title": "港怡醫院流動應用程式資料外洩，醫健通註冊暫停",
-      "title_en": "Gleneagles eHealth registration suspended after patient app data breach",
+      "title": "港怡醫院醫健通連接曾暫停（11月30日已恢復）",
+      "title_en": "Gleneagles eHealth connection suspension (restored on 30 November)",
       "departments": [
         "hhb",
         "dh"
@@ -396,9 +436,15 @@
         "digital-gov",
         "governance"
       ],
-      "summary": "港怡醫院的流動應用程式與醫健通沒有直接連接。醫務衞生局十一月二十三日接報後依法暫停該院醫健通註冊。暫停期間院方無法透過醫健通查閱或提供電子健康紀錄。醫務衞生局要求院方提交調查報告，當時未發現醫健通受入侵或資料外洩的證據。",
+      "summary": "港怡醫院的流動應用程式與醫健通沒有直接連接。醫務衞生局十一月二十三日接報後依法暫停該院醫健通註冊。暫停期間院方無法透過醫健通查閱或提供電子健康紀錄。醫務衞生局要求院方提交調查報告，當時未發現醫健通受入侵或資料外洩的證據。 【後續更新，12月1日公布】醫健通登記及連接已於11月30日恢復；本卡保留11月暫停事件的歷史背景，現況請參閱12月1日恢復連接公報。",
       "source_url": "https://www.info.gov.hk/gia/general/202611/24/P2026112400714.htm",
-      "source_name": "info.gov.hk / 香港政府新聞公報"
+      "source_name": "info.gov.hk / 香港政府新聞公報",
+      "additional_sources": [
+        {
+          "title": "12月1日恢復連接公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100237.htm"
+        }
+      ]
     },
     {
       "id": "20261124-fire-services-bills",
