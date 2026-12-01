@@ -482,7 +482,6 @@
           </div>
         </div>
         <div class="practice-pane practice-pane-write">
-          ${quickCheckHtml(pack)}
           <div class="card practice-planning" id="planningRoot"></div>
           <div class="card practice-write-card">
             <h2>作答</h2>
@@ -551,7 +550,6 @@
       };
     }
     Q1Planning.mount($("#planningRoot"), pack.id);
-    bindQuickChecks(pack);
     initPractice();
   }
 
