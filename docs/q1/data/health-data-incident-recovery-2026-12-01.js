@@ -4,7 +4,7 @@ window.Q1_CASE_PACKS.push({
   "id": "health-data-incident-recovery-2026-12-01",
   "title": "Health Data Incident: Safe Reconnection and Continuity of Care · City of Jade",
   "titleZh": "醫療資料事故／安全重連與持續護理",
-  "tip": "75 分鐘：15 分鐘分類及規劃、55 分鐘寫作、5 分鐘覆核。分清未發現入侵證據、已確認安全，以及恢復服務嘅條件。",
+  "tip": "70 分鐘：15 分鐘分類及規劃、50 分鐘寫作、5 分鐘覆核。分清未發現入侵證據、已確認安全，以及恢復服務嘅條件。",
   "task": {
     "role": "You are an Administrative Officer in the Health Bureau of the fictional City of Jade. Prepare a discussion paper for the Health Information Steering Committee on responding to a provider's data incident.",
     "bullets": [
@@ -12,7 +12,7 @@ window.Q1_CASE_PACKS.push({
       "Compare all three options using security assurance, continuity of care, resources and delivery time. Address the strongest objection to your preferred option.",
       "Recommend immediate arrangements and evidence-based reconnection conditions, naming responsibilities, safeguards and review indicators."
     ],
-    "note": "Original fictional Q1 practice, not a past paper or an official proposal. Write about 700 words in formal English, using only Documents A–D. Allow 75 minutes: 15 to plan, 55 to write and 5 to review. All City of Jade institutions, evidence, figures, views, budgets and options below are invented for this exercise. Real Hong Kong source notes outside the Data File explain the inspiration only."
+    "note": "Original fictional Q1 practice, not a past paper or an official proposal. Write about 700 words in formal English, using only Documents A–D. Allow 70 minutes: 15 to plan, 50 to write and 5 to review. All City of Jade institutions, evidence, figures, views, budgets and options below are invented for this exercise. Real Hong Kong source notes outside the Data File explain the inspiration only."
   },
   "docs": [
     {
