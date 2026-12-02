@@ -667,3 +667,90 @@
 }
 .key-term-en { font-weight: 700; color: var(--text); }
 .key-term-zh { display: block; margin-top: 2px; color: var(--muted); font-size: .88rem; }
+
+/* Q1 Tips (#panel-tips): scanability, bilingual hierarchy, and mobile jump nav */
+.tips-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 var(--space-3);
+}
+.tips-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.tips-jump a:hover { border-color: var(--accent); color: var(--accent); }
+#panel-tips .card[id],
+#panel-tips [id^="tips-"],
+#panel-tips #example-measure-pairs { scroll-margin-top: 12px; }
+#panel-tips .card h2 span[lang="en"],
+#panel-tips .card h3 span[lang="en"] {
+  font-size: .82em;
+  font-weight: 500;
+  color: var(--muted);
+}
+#panel-tips .card h3 { margin-top: var(--space-3); }
+#panel-tips .doc-table td { line-height: 1.45; }
+#panel-tips .doc-table td > span[lang="en"],
+#panel-tips .doc-table td > span[lang="zh-Hant"] {
+  display: inline-block;
+  margin-top: 3px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+#panel-tips .bullet-list li > span[lang="en"] {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+#panel-tips .tips-note {
+  margin: var(--space-3) 0 0;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.5;
+}
+#panel-tips .tips-note span[lang="en"] {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+#panel-tips .tips-subblock {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+#panel-tips details + details { margin-top: var(--space-2); }
+#panel-tips details > summary {
+  cursor: pointer;
+  padding: var(--space-2) 0;
+  font-weight: 600;
+}
+#panel-tips details > summary span[lang="en"] {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  #panel-tips .doc-table th,
+  #panel-tips .doc-table td {
+    padding: 8px 9px;
+    font-size: 12px;
+  }
+  #panel-tips .doc-table td > span[lang="en"],
+  #panel-tips .doc-table td > span[lang="zh-Hant"] {
+    font-size: 11px;
+  }
+}
