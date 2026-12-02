@@ -486,6 +486,15 @@
         </div>
       </details>` : "";
 
+    const keyTerms = window.Q1_IMPORTANT_TERMS?.[pack.id];
+    const keyTermsHtml = Array.isArray(keyTerms) && keyTerms.length ? `
+      <details class="card key-terms-card" id="keyTermsCard" open>
+        <summary><strong>核心政策詞彙（${keyTerms.length} 個）/ Key Policy Terms (${keyTerms.length})</strong><span>從本題 Data File 抽取・中英對照</span></summary>
+        <ol class="key-terms-grid">
+          ${keyTerms.map((t) => `<li><span class="key-term-en">${escapeHtml(t.en)}</span><span class="key-term-zh">${escapeHtml(t.zh)}</span></li>`).join("")}
+        </ol>
+      </details>` : "";
+
     root.innerHTML = `
       <div class="card case-hero">
         <div class="toolbar" style="margin-bottom:8px">
@@ -502,6 +511,7 @@
           <span class="chip">左 DF · 右作答</span>
         </div>
       </div>
+      ${keyTermsHtml}
       ${taskHtml}
       <div class="practice-split">
         <div class="practice-pane practice-pane-df">

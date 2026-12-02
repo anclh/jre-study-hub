@@ -640,3 +640,30 @@
 .case-summary-body h3:first-child { margin-top: 0; }
 .case-summary-body p, .case-summary-body ul { margin: 0 0 var(--space-2); }
 .case-summary-body ul { padding-left: 1.25rem; display: grid; gap: var(--space-1); }
+
+/* 10 high-value policy terms rendered directly above the Question / Task card. */
+.key-terms-card > summary { cursor: pointer; display: grid; gap: 4px; font-size: 1.05rem; }
+.key-terms-card > summary span { color: var(--muted); font-size: .85rem; font-weight: 400; }
+.key-terms-grid {
+  list-style-position: inside;
+  margin: var(--space-3) 0 0;
+  padding: var(--space-3) 0 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+@media (min-width: 640px) {
+  .key-terms-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.key-terms-grid li {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  font-size: .92rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.key-term-en { font-weight: 700; color: var(--text); }
+.key-term-zh { display: block; margin-top: 2px; color: var(--muted); font-size: .88rem; }
