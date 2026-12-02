@@ -7,7 +7,7 @@
     {id: 'sort', title: 'Sort the Data File (0–5 minutes)', cue: 'Role / audience / task; P1/P2 problems and evidence; Opt options, cost, time and benefits; Obj/Con objections and constraints; Rec delivery, pilot and KPIs.'},
     {id: 'problems', title: 'Identify Problems & Implications', cue: 'Two distinct, nonoverlapping problems. For each: Problem → Evidence → Interpretation → Implication. Impact on users, public funds or the system; why government action is needed.'},
     {id: 'options', title: 'Compare Options', cue: 'Use the prompt’s criteria; otherwise choose decisive effectiveness, fiscal cost, feasibility/manpower and acceptance/accessibility criteria. Compare tradeoffs, justify your choice and address objections inline.'},
-    {id: 'recommend', title: 'Recommend & Close', cue: 'Preferred option; Who; When / Pilot; Resources; Complementary measures; KPIs / Review. End with a brief memo-appropriate closing.'}
+    {id: 'recommend', title: 'Recommend & Close', cue: 'Preferred option; Who; When / Pilot; Resources; Complementary measures; KPIs / Review（P1 結果＋P2 結果＋執行／質素 → 基線 → 檢討 → 擴展條件｜P1 outcome + P2 outcome + delivery/quality → baseline → review → expansion conditions）. End with a brief memo-appropriate closing.'}
   ];
   const cache = new Map();
   const empty = () => Object.fromEntries(fields.map(f => [f.id, '']));
