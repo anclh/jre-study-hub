@@ -642,7 +642,24 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
 /* Compact recall cues shared by the guide and flash cards. */
 .memory-card { border-top: 1px solid var(--line); padding: var(--space-3) 0; }
 .memory-card summary { cursor: pointer; font-weight: 700; color: var(--accent); }
-.memory-rows { display: grid; gap: var(--space-2); margin: var(--space-3) 0; }
+.memory-structured { display: grid; gap: var(--space-3); margin: var(--space-3) 0; }
+.memory-block-label { display: block; margin: 0 0 var(--space-1); font-size: 0.86rem; font-weight: 700; color: var(--accent); }
+.memory-core { padding: var(--space-2) var(--space-3); border-left: 3px solid var(--accent); background: var(--surface-alt, rgba(0, 0, 0, 0.025)); border-radius: 6px; }
+.memory-core p { margin: 0; line-height: 1.55; overflow-wrap: anywhere; }
+.memory-facts-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.memory-facts-table th, .memory-facts-table td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.memory-facts-table th { font-weight: 700; background: var(--surface-alt, rgba(0, 0, 0, 0.025)); }
+.memory-terms { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.memory-term-chip { font-size: 0.85rem; padding: 4px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); overflow-wrap: anywhere; }
+.memory-term-chip span[lang] { color: var(--muted); }
+@media (max-width: 520px) {
+  .memory-facts-table thead { display: none; }
+  .memory-facts-table, .memory-facts-table tbody, .memory-facts-table tr, .memory-facts-table td { display: block; width: 100%; }
+  .memory-facts-table tr { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; margin-bottom: var(--space-2); }
+  .memory-facts-table td { border: 0; padding: 3px 0; }
+  .memory-facts-table td::before { content: attr(data-label) "："; font-weight: 700; color: var(--accent); display: block; font-size: 0.82rem; }
+}
+.memory-rows { display: grid; gap: var(--space-2); margin: 0; }
 .memory-rows > div { display: grid; grid-template-columns: 4em minmax(0, 1fr); gap: var(--space-2); }
 .memory-rows dt { font-weight: 700; color: var(--accent); }
 .memory-rows dd { margin: 0; overflow-wrap: anywhere; }

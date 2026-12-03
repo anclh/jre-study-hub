@@ -565,7 +565,7 @@
 
   async function loadBriefs() {
     try {
-      const res = await fetch("./data/briefs.json?v=20261203c", { cache: "no-store" });
+      const res = await fetch("./data/briefs.json?v=20261203d", { cache: "no-store" });
       if (!res.ok) throw new Error(String(res.status));
       const data = await res.json();
       if (!Array.isArray(data?.briefs)) throw new Error("Missing briefs");
@@ -596,17 +596,69 @@
     renderPairKits();
   }
 
+  function memoryFactsTableHtml(brief) {
+    const facts = (brief.facts || []).filter((f) => f && f.text).slice(0, 3);
+    if (!facts.length) return "";
+    const rows = facts
+      .map((f) => {
+        const src = f.url
+          ? ` <a class="fact-link" href="${escapeAttr(f.url)}" target="_blank" rel="noopener">來源</a>`
+          : "";
+        return `<tr>
+          <td data-label="必記 Fact">${escapeHtml(f.text)}${src}</td>
+          <td data-label="可用分析／用途">${escapeHtml(f.use || "對應題目理據／建議")}</td>
+        </tr>`;
+      })
+      .join("");
+    return `<div class="memory-section">
+      <p class="memory-block-label">2. 必記 Facts ＋ 可用分析／用途</p>
+      <table class="memory-facts-table">
+        <thead><tr><th scope="col">必記 Fact</th><th scope="col">可用分析／用途</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>`;
+  }
+
+  function memoryTermsHtml(brief) {
+    const terms = (brief.vocab_phrases?.terms || [])
+      .filter((t) => t && (t.zh || t.en))
+      .slice(0, 5);
+    if (!terms.length) return "";
+    const items = terms
+      .map(
+        (t) =>
+          `<li class="memory-term-chip"><span>${escapeHtml(t.zh || "")}</span> <span lang="en-HK">${escapeHtml(t.en || "")}</span></li>`
+      )
+      .join("");
+    return `<div class="memory-section">
+      <p class="memory-block-label">4. 實用 English Terms</p>
+      <ul class="memory-terms">${items}</ul>
+    </div>`;
+  }
+
   function memoryRows(brief) {
     const { stance, arguments: reasons, rebuttal, recommendation, closing } = brief.memory || {};
     if (!Array.isArray(reasons) || reasons.length !== 2) return "";
     if (![stance, ...reasons, rebuttal, recommendation, closing].every((text) => typeof text === "string" && text.trim())) return "";
-    return `<dl class="memory-rows">
-      <div><dt>立場</dt><dd>${escapeHtml(stance)}</dd></div>
-      <div><dt>兩項理據</dt><dd><ol>${reasons.map((reason) => `<li>${escapeHtml(reason)}</li>`).join("")}</ol></dd></div>
-      <div><dt>反駁</dt><dd>${escapeHtml(rebuttal)}</dd></div>
-      <div><dt>建議</dt><dd>${escapeHtml(recommendation)}</dd></div>
-      <div><dt>短結</dt><dd>${escapeHtml(closing)}</dd></div>
-    </dl>`;
+    return `<div class="memory-structured">
+      <div class="memory-core">
+        <span class="memory-block-label">1. 核心論點（最值得記）</span>
+        <p>${escapeHtml(stance)}</p>
+      </div>
+      ${memoryFactsTableHtml(brief)}
+      <div class="memory-section">
+        <p class="memory-block-label">3. 完整五步答題線</p>
+        <dl class="memory-rows">
+          <div><dt>立場</dt><dd>見上「核心論點」（支持／反對＋必要條件）</dd></div>
+          <div><dt>理據 1</dt><dd>${escapeHtml(reasons[0])}</dd></div>
+          <div><dt>理據 2</dt><dd>${escapeHtml(reasons[1])}</dd></div>
+          <div><dt>反駁</dt><dd>${escapeHtml(rebuttal)}</dd></div>
+          <div><dt>建議</dt><dd>${escapeHtml(recommendation)}</dd></div>
+          <div><dt>短結</dt><dd>${escapeHtml(closing)}</dd></div>
+        </dl>
+      </div>
+      ${memoryTermsHtml(brief)}
+    </div>`;
   }
 
   function renderMemoryGuide(briefs) {
@@ -767,8 +819,7 @@
     back.innerHTML = `
       <div class="flash-kicker">${brief.n} / ${deck.length} · 背面 ${markChip}</div>
       <h2>${escapeHtml(brief.title_zh || "")}</h2>
-      ${memory ? `<section class="flash-block"><h3>五步答題 · 記憶卡</h3>${memory}</section>` : ""}
-      ${flashFactsBlock(brief)}
+      ${memory ? `<section class="flash-block"><h3>五步答題 · 記憶卡</h3>${memory}</section>` : flashFactsBlock(brief)}
       ${brief.sample_answer ? `<details class="flash-sample"><summary>閱讀範文</summary>${brief.sample_note ? `<p class="muted">${escapeHtml(brief.sample_note)}</p>` : ""}<div class="flash-sample-text">${escapeHtml(brief.sample_answer)}</div>${englishSampleHtml(brief.sample_answer_en)}</details>` : ""}
       ${englishFactsHtml(brief)}`;
     card.classList.toggle("is-flipped", flashFlipped);

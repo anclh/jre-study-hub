@@ -65,17 +65,20 @@
               "url": "https://www.hb.gov.hk/eng/publications/housing/cwt/index.html"
             }
           ],
-          "text_en": "Composite waiting time for public rental housing was about 4.8 years. The target is about 4.5 years in 2027."
+          "text_en": "Composite waiting time for public rental housing was about 4.8 years. The target is about 4.5 years in 2027.",
+          "use": "理據 1｜說明輪候壓力仍高，加快供應可縮短低收入家庭捱貴租時間"
         },
         {
           "text": "未來五年公營房屋（連簡約公屋）約 196 000 伙；2027-28 起年均逾 35 000 伙（約升 73%）。2026 Policy Address",
           "url": "https://www.policyaddress.gov.hk/2026/en/",
-          "text_en": "The 2026 Policy Address projected about 196,000 public housing units, including Light Public Housing, over five years. Average annual supply from 2027/28 is projected to exceed 35,000 units, an increase of about 73%."
+          "text_en": "The 2026 Policy Address projected about 196,000 public housing units, including Light Public Housing, over five years. Average annual supply from 2027/28 is projected to exceed 35,000 units, an increase of about 73%.",
+          "use": "理據 1｜佐證未來五年供應量提升，具條件逐步縮短輪候時間"
         },
         {
           "text": "《基本住房單位條例》2026 年 3 月起實施，規管劏房。Policy Address / HB",
           "url": "https://www.policyaddress.gov.hk/2026/en/chapter7.html",
-          "text_en": "The Basic Housing Units Ordinance took effect in March 2026 and regulates subdivided flats."
+          "text_en": "The Basic Housing Units Ordinance took effect in March 2026 and regulates subdivided flats.",
+          "use": "理據 2｜扣連取締不適切劏房，說明公營與過渡屋須同步銜接安置"
         },
         {
           "text": "北部都會區估計可提供約 500 000 住宅單位。info.gov.hk LCQ",
@@ -191,17 +194,20 @@
         {
           "text": "據《南華早報》2026年10月28日報道，自2026年3月起共有75,070間分間單位（約21,000個整個住宅單位）登記36個月寬限期，約佔全港110,000間的70%；申請截止日期為2027年2月28日，寬限期為2027年3月至2030年2月。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3372442/kowloon-leads-70-hong-kongs-subdivided-flats-registered-grace-period",
-          "text_en": "The South China Morning Post reported on 28 October 2026 that 75,070 subdivided units in about 21,000 original flats had registered since March 2026, roughly 70% of an estimated 110,000 units. Registration closes on 28 February 2027. The 36-month grace period runs from March 2027 to February 2030."
+          "text_en": "The South China Morning Post reported on 28 October 2026 that 75,070 subdivided units in about 21,000 original flats had registered since March 2026, roughly 70% of an estimated 110,000 units. Registration closes on 28 February 2027. The 36-month grace period runs from March 2027 to February 2030.",
+          "use": "理據 1｜說明登記覆蓋約七成及時間表，為排查高危與未登記單位提供底冊"
         },
         {
           "text": "報道指已登記單位分佈為九龍49,100間（佔65%，當中油尖旺21,500間、深水埗16,300間）、港島13,400間（東區／灣仔）、新界12,570間（26%在荃灣）；認證方面約有250宗申請、53宗獲批及83間列於平台。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3372442/kowloon-leads-70-hong-kongs-subdivided-flats-registered-grace-period",
-          "text_en": "The report counted 49,100 registered units in Kowloon, or 65%, including 21,500 in Yau Tsim Mong and 16,300 in Sham Shui Po. Hong Kong Island had 13,400 and the New Territories 12,570, with 26% of the latter in Tsuen Wan. Around 250 recognition applications had been submitted, 53 approved and 83 units listed on the platform."
+          "text_en": "The report counted 49,100 registered units in Kowloon, or 65%, including 21,500 in Yau Tsim Mong and 16,300 in Sham Shui Po. Hong Kong Island had 13,400 and the New Territories 12,570, with 26% of the latter in Tsuen Wan. Around 250 recognition applications had been submitted, 53 approved and 83 units listed on the platform.",
+          "use": "理據 2｜對比登記量與認證宗數差距，論證需 36 個月寬限期分階段執法"
         },
         {
           "text": "房屋局局長何永賢表示，執法時會權衡安全風險、違規情況及公屋供應，並非即時全面執法。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3372442/kowloon-leads-70-hong-kongs-subdivided-flats-registered-grace-period",
-          "text_en": "Housing Secretary Winnie Ho said enforcement would take account of safety risks, breaches and the availability of public rental housing, with no immediate blanket action."
+          "text_en": "Housing Secretary Winnie Ho said enforcement would take account of safety risks, breaches and the availability of public rental housing, with no immediate blanket action.",
+          "use": "反駁／建議｜引用官方風險為本執法口徑，反駁「即時一刀切清場」憂慮"
         }
       ],
       "sampleOutline": {
@@ -307,17 +313,20 @@
         {
           "text": "公營醫療改革首階段已於2026年1月1日生效。這是已實施的階段，不是尚未生效的建議。",
           "url": "https://www.info.gov.hk/gia/general/202611/18/P2026111800418.htm",
-          "text_en": "Phase one of public healthcare fee reform took effect on 1 January 2026."
+          "text_en": "Phase one of public healthcare fee reform took effect on 1 January 2026.",
+          "use": "理據 1｜釐清首階段已生效（非未實施建議），可按實測檢討成效"
         },
         {
           "text": "首十個月費用豁免約9億港元。約數是政府公布的豁免規模，不是新的收費標準，也不能寫成求診下跌的原因。",
           "url": "https://www.info.gov.hk/gia/general/202611/18/P2026111800418.htm",
-          "text_en": "The Government reported about HK$900 million in fee waivers in the first ten months. The figure measures waivers granted and does not establish what caused changes in attendance."
+          "text_en": "The Government reported about HK$900 million in fee waivers in the first ten months. The figure measures waivers granted and does not establish what caused changes in attendance.",
+          "use": "理據 1｜說明豁免規模達 9 億元，證明安全網承接合資格病人負擔"
         },
         {
           "text": "非緊急急症室求診按年下跌17.5%。這是求診量的按年變化，不能單獨當成改革已經全面成功，亦不能排除延誤求醫。",
           "url": "https://www.info.gov.hk/gia/general/202611/18/P2026111800418.htm",
-          "text_en": "Non-urgent accident and emergency attendances fell by 17.5% year on year. The figure alone cannot establish the reform's overall success or rule out delays in seeking care."
+          "text_en": "Non-urgent accident and emergency attendances fell by 17.5% year on year. The figure alone cannot establish the reform's overall success or rule out delays in seeking care.",
+          "use": "理據 2｜指出急症室非緊急求診跌 17.5%，須配基層醫療分流數據免延誤求醫"
         }
       ],
       "sampleOutline": {
@@ -426,16 +435,19 @@
         {
           "text": "2025 年 65 歲+ 約 179 萬、佔 25%；2046 年約 36%。HKEC box",
           "url": "https://www.hkeconomy.gov.hk/en/pdf/box-25q4-6-1.pdf",
-          "text_en": "In 2025 about 1.79 million people, or 25% of the population, were aged 65 or above. The projected share for 2046 is about 36%."
+          "text_en": "In 2025 about 1.79 million people, or 25% of the population, were aged 65 or above. The projected share for 2046 is about 36%.",
+          "use": "理據 1｜點出高齡化結構趨勢，論證居家安老比單靠建院舍更能快速擴容"
         },
         {
           "text": "社區照顧服務券擬增 2 000 至 18 000；院舍券增 1 000 至 8 000（2027-28）。2026 PA Highlights",
           "url": "https://www.policyaddress.gov.hk/2026/public/pdf/highlight/highlight-full_en.pdf",
-          "text_en": "The 2026 Policy Address proposed adding 2,000 community care service vouchers to reach 18,000 and 1,000 residential care service vouchers to reach 8,000 in 2027/28."
+          "text_en": "The 2026 Policy Address proposed adding 2,000 community care service vouchers to reach 18,000 and 1,000 residential care service vouchers to reach 8,000 in 2027/28.",
+          "use": "理據 2｜扣連社區券與院舍券擴容，說明如何配對上門復康與陪診服務"
         },
         {
           "text": "長者醫療券可於大灣區指定點使用（服務點數目以最新公報為準）。",
-          "text_en": "Older people can use their Elderly Health Care Vouchers at designated Greater Bay Area providers. Check the latest official list for the number of service points."
+          "text_en": "Older people can use their Elderly Health Care Vouchers at designated Greater Bay Area providers. Check the latest official list for the number of service points.",
+          "use": "建議｜作跨境安老輔助選項，須同時補足病歷交接與指定點限制"
         },
         {
           "text": "石排灣邨社區照顧者飯堂試點派發逾 4 000 份飯餐，接觸近 400 名隱蔽及高風險人士；可追蹤轉介完成情況。政府公報 2026-11-08",
@@ -548,16 +560,19 @@
         {
           "text": "明年起每年約 220 000 個額外家庭醫學門診名額（含約 10 000 個夜診）；長者健康評估服務量逾倍增。2026 PA Ch.VII",
           "url": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html#health",
-          "text_en": "From 2027, the 2026 Policy Address envisages about 220,000 extra family medicine consultation places a year, including about 10,000 evening places, and more than double the capacity for health assessments for older people."
+          "text_en": "From 2027, the 2026 Policy Address envisages about 220,000 extra family medicine consultation places a year, including about 10,000 evening places, and more than double the capacity for health assessments for older people.",
+          "use": "理據 1｜說明家庭醫學與夜診擴容，論證早介入慢病可減輕急症及專科負荷"
         },
         {
           "text": "醫健通（eHealth）登記逾 650 萬人，約佔人口 87%。2026 PA Ch.VII",
           "url": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html#health",
-          "text_en": "More than 6.5 million people had registered for eHealth, about 87% of the population, according to the 2026 Policy Address."
+          "text_en": "More than 6.5 million people had registered for eHealth, about 87% of the population, according to the 2026 Policy Address.",
+          "use": "建議｜87% 登記率作數碼基建基礎，支撐跨院病歷互通與公私協作"
         },
         {
           "text": "精神健康十一項措施：校園三層應急機制、增設精神健康綜合社區中心、健心先導計劃伸延等。同上",
-          "text_en": "The 11 mental health measures include the school-based three-tier emergency mechanism, more Integrated Community Centres for Mental Wellness and extension of the Healthy Mind Pilot Project."
+          "text_en": "The 11 mental health measures include the school-based three-tier emergency mechanism, more Integrated Community Centres for Mental Wellness and extension of the Healthy Mind Pilot Project.",
+          "use": "理據 2｜扣連社區精神健康支援擴展，縮短青年及長者求助路徑"
         },
         {
           "text": "香港中醫醫院已投入服務；門診量擬逾倍增並推 24 小時住院。2026 PA",
@@ -680,12 +695,14 @@
         {
           "text": "綠色出行例子｜政府在 2025 年 7 月 30 日回覆立法會時表示，擬讓電動輔助單車在所有單車徑使用，其他合資格工具則限於合適路段。按工具類別、車徑闊度及與行人路交界的情況分級開放，可便利首尾程接駁鐵路站和巴士站，同時減低共用單車徑的碰撞風險。",
           "url": "https://www.info.gov.hk/gia/general/202507/30/P2025073000231.htm",
-          "text_en": "On 30 July 2025, the Government told the Legislative Council it planned to allow pedal-assist bicycles on all cycle tracks and restrict other eligible devices to suitable stretches. Rules based on device type, track width and pedestrian crossings can support first- and last-mile links to rail and bus stops and reduce collision risk."
+          "text_en": "On 30 July 2025, the Government told the Legislative Council it planned to allow pedal-assist bicycles on all cycle tracks and restrict other eligible devices to suitable stretches. Rules based on device type, track width and pedestrian crossings can support first- and last-mile links to rail and bus stops and reduce collision risk.",
+          "use": "理據 1｜以分級開放單車徑為例，說明首尾程綠色出行接駁兼顧安全"
         },
         {
           "text": "規管建議的後續報道（《香港01》，2026 年 11 月 30 日）：電動滑板車擬限於指定較闊的單車徑，電動單輪車暫未擬納入。報道指使用者擬須戴頭盔，滑板車上限為時速 25 公里，電動輔助單車則在超過該速度後停止助力。上述安排仍屬建議。",
           "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60415492/01%E7%8D%A8%E5%AE%B6-%E9%9B%BB%E5%8B%95%E8%BC%94%E5%8A%A9%E5%96%AE%E8%BB%8A%E6%93%AC%E5%87%86%E8%A1%8C%E6%89%80%E6%9C%89%E5%96%AE%E8%BB%8A%E5%BE%91-%E7%A6%81%E9%A2%A8%E7%81%AB%E8%BC%AA-%E6%BB%91%E6%9D%BF%E8%BB%8A%E8%A8%AD%E9%99%90",
-          "text_en": "On 30 November 2026, HK01 reported that e-scooters would be limited to designated wider cycle tracks and electric unicycles would remain outside the proposed scheme. It reported proposed helmet rules and a 25 km/h e-scooter limit. Pedal-assist bicycles would stop providing motor assistance above that speed. These arrangements were proposals."
+          "text_en": "On 30 November 2026, HK01 reported that e-scooters would be limited to designated wider cycle tracks and electric unicycles would remain outside the proposed scheme. It reported proposed helmet rules and a 25 km/h e-scooter limit. Pedal-assist bicycles would stop providing motor assistance above that speed. These arrangements were proposals.",
+          "use": "反駁／建議｜點出頭盔與時速 25 公里上限屬建議階段，示範安全規範配套"
         },
         {
           "text": "全民計碳／《氣候行動藍圖 2050》相關公布：都市固體廢物回收率 2021 約 31%→2024 約 34%；2024 年都市固體廢物總回收約 202 萬公噸，其中廚餘約 10.48 萬公噸；2025 年日均都市固體廢物棄置約 10 326 公噸。環保署 2024 年廢物統計及 2026 施政報告",
@@ -700,7 +717,8 @@
               "url": "https://www.policyaddress.gov.hk/2026/tc/chapter7.html"
             }
           ],
-          "text_en": "Municipal solid waste recovery rose from about 31% in 2021 to 34% in 2024. About 2.02 million tonnes were recovered in 2024, including about 104,800 tonnes of food waste. Municipal solid waste disposal averaged about 10,326 tonnes per day in 2025."
+          "text_en": "Municipal solid waste recovery rose from about 31% in 2021 to 34% in 2024. About 2.02 million tonnes were recovered in 2024, including about 104,800 tonnes of food waste. Municipal solid waste disposal averaged about 10,326 tonnes per day in 2025.",
+          "use": "理據 2｜對比回收率微升與日均棄置逾萬噸，論證配套先於收費的必要性"
         },
         {
           "text": "都市固體廢物收費：暫停，非擱置取消。傳媒引述 EEB／立法會，宜核對 eeb.gov.hk",
@@ -822,17 +840,20 @@
         {
           "text": "政府於 2026 年 3 月推出網購自提點即場回收試點，參與回收點由最初 8 個增至 22 個，涉及 6 間企業；截至 2026 年 10 月共收集約 49 公噸包裝物料（屬網購自提點專項實測）。",
           "text_en": "In March 2026, the Government launched on-site packaging recycling at online-shopping pick-up points, expanding from 8 to 22 points across 6 enterprises and collecting about 49 tonnes by October 2026.",
-          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm"
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm",
+          "use": "理據 2｜證明自提點即場回收能降低時間與空間摩擦，切實收集網購包裝"
         },
         {
           "text": "政府於 2025 年 3 月推出《減少使用包裝約章》，截至 2026 年 10 月已有 148 間企業、約 3,000 個服務／零售點參與，2025–26 年度減用約 13,000 噸包裝（須注意此為約章跨行業整體減量成果，並非純網購回收量）。",
           "text_en": "Launched in March 2025, the Charter on Reduction of Packaging attracted 148 enterprises and around 3,000 service/retail outlets by October 2026, reducing about 13,000 tonnes of packaging in 2025–26 (a cross-sector Charter figure, not e-commerce recycling volume alone).",
-          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm"
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm",
+          "use": "理據 1｜引用約章跨行業減量成果（非純網購回收），佐證源頭設計減廢潛力"
         },
         {
           "text": "政府表示將借鑑內地於 2026 年 7 月實施的快遞包裝國家標準，與業界研究在香港立法規管包裝的可行性（香港現階段尚未實施相關立法）。",
           "text_en": "The Government stated it will draw reference from the Mainland's national express packaging standards implemented in July 2026 and study with the trade the feasibility of legislation in Hong Kong (not yet legislated in HK).",
-          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200414.htm"
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200414.htm",
+          "use": "建議｜對接內地 2026 年 7 月國標，支持研究分階段立法可行性（香港未實施）"
         },
         {
           "text": "官方公報引述消費者委員會調查指出，少於半數受訪者對現時包裝回收成效有信心；另有觀察指青年親身回收較少可能涉及家務分工，並不等同環保意識低。",
@@ -914,17 +935,20 @@
         {
           "text": "網約車平台、司機及車輛須分別領有服務牌照、駕駛許可證及車輛許可證。",
           "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600455.htm",
-          "text_en": "Ride-hailing platforms, drivers and vehicles must each hold the applicable platform service licence, driver permit or vehicle permit."
+          "text_en": "Ride-hailing platforms, drivers and vehicles must each hold the applicable platform service licence, driver permit or vehicle permit.",
+          "use": "理據 2｜說明平台、司機、車輛分層領牌，建立監管問責與公平競爭基礎"
         },
         {
           "text": "車輛許可證法定上限為一萬個，駕駛許可證不設上限。若有效車輛申請超額，運輸署將以抽籤分配。",
           "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600455.htm",
-          "text_en": "The statutory vehicle permit cap is 10,000, while driver permits are uncapped. If eligible vehicle applications exceed the cap, the Transport Department will allocate permits by ballot."
+          "text_en": "The statutory vehicle permit cap is 10,000, while driver permits are uncapped. If eligible vehicle applications exceed the cap, the Transport Department will allocate permits by ballot.",
+          "use": "理據 1｜點出車輛設一萬上限而司機不設上限，平衡初期道路負荷與運力"
         },
         {
           "text": "運輸署於2026年11月26日公布，駕駛許可證由同年11月30日上午10時起接受申請，車輛許可證則計劃於2027年初另行公開接受申請。",
           "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600455.htm",
-          "text_en": "On 26 November 2026 the Transport Department said driver permit applications would open at 10 am on 30 November 2026. A separate public application round for vehicle permits was planned for early 2027."
+          "text_en": "On 26 November 2026 the Transport Department said driver permit applications would open at 10 am on 30 November 2026. A separate public application round for vehicle permits was planned for early 2027.",
+          "use": "建議｜交代 2026 年底至 2027 年初申請節點，支撐按數據分區檢討證量"
         }
       ],
       "memory": {
@@ -936,6 +960,31 @@
         "rebuttal": "上限或令繁忙時段或偏遠地區更難叫車；若道路可承受而持續供不應求，可據分區數據調整上限。",
         "recommendation": "運輸署定期公布分區候車、未能配對率、繁忙路段車流及的士候車時間，按服務缺口與承載力檢討證量。",
         "closing": "支持初期維持一萬上限，首要是依分區服務及道路數據檢討。"
+      },
+      "vocab_phrases": {
+        "terms": [
+          {
+            "zh": "網約車平台服務牌照",
+            "en": "ride-hailing platform service licence"
+          },
+          {
+            "zh": "車輛許可證一萬上限",
+            "en": "10,000 vehicle permit cap"
+          },
+          {
+            "zh": "分層問責",
+            "en": "tiered accountability"
+          },
+          {
+            "zh": "道路承載力",
+            "en": "road carrying capacity"
+          },
+          {
+            "zh": "公平競爭",
+            "en": "level playing field"
+          }
+        ],
+        "phrases": []
       }
     },
     {
@@ -985,17 +1034,20 @@
         {
           "text": "北都約 30 000 公頃；住宅約 50 萬、就業約 50–65 萬（不同文件口徑，考試寫「約數十萬」）。PA / LegCo Policy Pulse",
           "url": "https://www.info.gov.hk/gia/general/202505/28/P2025052800554.htm",
-          "text_en": "The Northern Metropolis covers about 30,000 hectares. Published estimates put housing at about 500,000 units and jobs at roughly 500,000–650,000, depending on the document."
+          "text_en": "The Northern Metropolis covers about 30,000 hectares. Published estimates put housing at about 500,000 units and jobs at roughly 500,000–650,000, depending on the document.",
+          "use": "理據 1｜說明北都空間與就業承載規模，扣連港深創科產業群協同"
         },
         {
           "text": "新田科技城約 210 公頃創科用地（不含河套）；定位原型／中試／集聚人才。LegCo pp2026",
           "url": "https://www.legco.gov.hk/yr2026/english/policy-pulse/pp2026-11-northern-metropolis-accelerating-development-e.pdf",
-          "text_en": "San Tin Technopole has about 210 hectares of innovation and technology land, excluding the Loop. Its role includes prototyping, pilot production and bringing talent together."
+          "text_en": "San Tin Technopole has about 210 hectares of innovation and technology land, excluding the Loop. Its role includes prototyping, pilot production and bringing talent together.",
+          "use": "理據 1｜點出新田 210 公頃定位原型與中試，補足本地科研轉化短板"
         },
         {
           "text": "AI 資助計劃注資約 10 億；設 AI 專員及風險治理七大範疇。2026 PA Highlights",
           "url": "https://www.policyaddress.gov.hk/2026/public/pdf/highlight/highlight-full_en.pdf",
-          "text_en": "The 2026 Policy Address outlined about HK$1 billion for the AI Subsidy Scheme, an AI Commissioner and seven areas of AI risk governance."
+          "text_en": "The 2026 Policy Address outlined about HK$1 billion for the AI Subsidy Scheme, an AI Commissioner and seven areas of AI risk governance.",
+          "use": "理據 2｜扣連 10 億元 AI 資助與治理框架，論證全港初創跨區受惠"
         },
         {
           "text": "新型工業化資助計劃：約138宗申請、83宗獲支持（近150條智能生產線），政府資助約5億、企業配對約12億、總投資約17億；加速計劃：20宗申請、9宗獲支持，資助約13億、總投資約43億（配對1:2）。ITIB LegCo 2026-10-28",
@@ -1123,17 +1175,20 @@
         {
           "text": "「AI效能提升組」至今促成及落實約 30 個項目：運輸署 AI 縮短網上預約輪候約一半；食環署 AI 處理垃圾投訴縮時最多約七成；環保署引入 AI 等技術將環評程序時間縮短約一半。2026 PA Ch.VIII",
           "url": "https://www.policyaddress.gov.hk/2026/tc/chapter8.html",
-          "text_en": "The 2026 Policy Address said the AI efficiency team had helped deliver about 30 projects. It reported roughly halved online appointment waits at the Transport Department, up to about 70% less time processing refuse complaints at the Food and Environmental Hygiene Department, and roughly halved environmental assessment processing time using AI and other technologies."
+          "text_en": "The 2026 Policy Address said the AI efficiency team had helped deliver about 30 projects. It reported roughly halved online appointment waits at the Transport Department, up to about 70% less time processing refuse complaints at the Food and Environmental Hygiene Department, and roughly halved environmental assessment processing time using AI and other technologies.",
+          "use": "理據 1｜以運輸署及食環署實測縮時為例，證明低風險行政流程具可量度效益"
         },
         {
           "text": "政府研究和建設「AI城市大腦」綜合城市管理系統；成立由政務司司長擔任組長的工作組；首階段保安局「緊急事故監察及支援中心」數碼基建接入系統。同上",
           "url": "https://www.policyaddress.gov.hk/2026/tc/chapter8.html",
-          "text_en": "The Government is studying and developing an AI City Brain for city management. A working group chaired by the Chief Secretary for Administration is overseeing the project. The Security Bureau's emergency monitoring and support centre is to be connected in phase one."
+          "text_en": "The Government is studying and developing an AI City Brain for city management. A working group chaired by the Chief Secretary for Administration is overseeing the project. The Security Bureau's emergency monitoring and support centre is to be connected in phase one.",
+          "use": "理據 2｜說明「AI 城市大腦」接入應急中心，示範跨部門預警而非取代人手決策"
         },
         {
           "text": "數字政策辦公室公布「智方便」推出「AI助手」，從官方渠道即時整理公共服務資訊；全新 5.0 版流動應用於 2026 年 10 月中下旬推送，年底擬推加強版個人化服務。",
           "url": "https://www.digitalpolicy.gov.hk/",
-          "text_en": "The Digital Policy Office announced an iAM Smart AI assistant that draws on official public service information. Version 5.0 of the app was scheduled for mid to late October 2026 and enhanced personalised services for year-end."
+          "text_en": "The Digital Policy Office announced an iAM Smart AI assistant that draws on official public service information. Version 5.0 of the app was scheduled for mid to late October 2026 and enhanced personalised services for year-end.",
+          "use": "理據 2｜以「智方便」AI 助手為例，說明官方資訊整理可追溯來源且風險可控"
         },
         {
           "text": "金管局公布「ART」框架（問責、韌性、信任）推動銀行業負責任採用 AI，並更新相關監管指引及強化沙盒測試——可作公共部門管治對照。2026-10",
@@ -1245,12 +1300,14 @@
         {
           "text": "《數碼平台工作者補償條例草案》於2026年11月27日刊憲，擬規定平台投購工傷補償保險、保存工作者紀錄及發出付款憑據。",
           "url": "https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm",
-          "text_en": "The Digital Platform Workers Compensation Bill was gazetted on 27 November 2026. It would require platforms to take out work injury compensation insurance, keep worker records and issue payment records."
+          "text_en": "The Digital Platform Workers Compensation Bill was gazetted on 27 November 2026. It would require platforms to take out work injury compensation insurance, keep worker records and issue payment records.",
+          "use": "理據 1｜引用草案強制投保與保存紀錄，說明工傷風險不再由送遞員獨力承擔"
         },
         {
           "text": "政府宣布擬於2026年12月9日把草案提交立法會首讀及開始二讀。",
           "url": "https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm",
-          "text_en": "The Government scheduled the bill for introduction and first and second readings in the Legislative Council on 9 December 2026, with the second reading to begin that day."
+          "text_en": "The Government scheduled the bill for introduction and first and second readings in the Legislative Council on 9 December 2026, with the second reading to begin that day.",
+          "use": "建議｜交代首二讀時間表，扣連按工時分級保障與實施後覆檢工時指標"
         }
       ],
       "sampleOutline": {
@@ -1356,17 +1413,20 @@
         {
           "text": "「共創明Teen」計劃第五期：約 4 000 人；對象為劏房等弱勢家庭中一至中四；內容含師友配對、個人發展計劃與財政支援；政務司長層級跨部門推動。info.gov.hk 2026-10-30",
           "url": "https://www.info.gov.hk/gia/general/202610/30/P2026103000235.htm",
-          "text_en": "The fifth Strive and Rise intake covers about 4,000 Secondary 1 to 4 students from disadvantaged households, including those in subdivided flats. It provides mentoring, personal development plans and financial support under cross-bureau coordination by the Chief Secretary for Administration."
+          "text_en": "The fifth Strive and Rise intake covers about 4,000 Secondary 1 to 4 students from disadvantaged households, including those in subdivided flats. It provides mentoring, personal development plans and financial support under cross-bureau coordination by the Chief Secretary for Administration.",
+          "use": "理據 2｜以「共創明 Teen」第五期為例，說明師友與上游支援補純津貼不足"
         },
         {
           "text": "勞福局在立法會交代，「三萬青年職位及實習計劃」下的畢業生就業措施擬自2027年首季起兩年內提供一萬個為期至少六個月的全職職位，供經驗有限的職場新鮮人申請。職位須超出參與企業的現有人手及常規招聘計劃，可核對原有招聘紀錄並追蹤期滿留任率。",
           "url": "https://www.info.gov.hk/gia/general/202611/11/P2026111100304.htm",
-          "text_en": "Under the 30,000 youth jobs and internships programme, the graduate employment initiative proposes 10,000 full-time roles lasting at least six months, over two years from the first quarter of 2027. Roles for newcomers with limited experience must be additional to existing staffing and routine recruitment."
+          "text_en": "Under the 30,000 youth jobs and internships programme, the graduate employment initiative proposes 10,000 full-time roles lasting at least six months, over two years from the first quarter of 2027. Roles for newcomers with limited experience must be additional to existing staffing and routine recruitment.",
+          "use": "理據 1｜扣連一萬個畢業生全職崗位，論證降低零經驗門檻及追蹤留任率"
         },
         {
           "text": "研究式研究生學額擬增約 30% 至約 9 600（2030/31）——教育側吸納人才。2026 PA Highlights",
           "url": "https://www.policyaddress.gov.hk/2026/public/pdf/highlight/highlight-full_en.pdf",
-          "text_en": "The 2026 Policy Address proposed increasing research postgraduate places by about 30% to around 9,600 by 2030/31."
+          "text_en": "The 2026 Policy Address proposed increasing research postgraduate places by about 30% to around 9,600 by 2030/31.",
+          "use": "建議｜配合研究式學額擴容，銜接創科等高增值產業人才需求"
         }
       ],
       "sampleOutline": {
@@ -1443,17 +1503,20 @@
         {
           "text": "消防修例建議包括引入消防裝置責任人制度，以及就責任清晰、容易核實的消防安全違例事項引入定額罰款。",
           "url": "https://www.info.gov.hk/gia/general/202611/24/P2026112400239.htm",
-          "text_en": "The proposed fire safety amendments would designate persons responsible for fire service installations and introduce fixed penalties for breaches that are straightforward to verify and attribute."
+          "text_en": "The proposed fire safety amendments would designate persons responsible for fire service installations and introduce fixed penalties for breaches that are straightforward to verify and attribute.",
+          "use": "理據 2｜以責任人與定額罰款為例，論證清楚追責可減業主與住戶承擔的風險"
         },
         {
           "text": "發展局建議把大型樓宇維修獨立列為新工程類別，並在開工前審批施工方案及臨時保護措施。",
           "url": "https://www.devb.gov.hk/tc/publications_and_press_releases/press/index_id_15623.html",
-          "text_en": "The Development Bureau proposed making large-scale building repairs a distinct category of works, with approval of work plans and temporary protective measures required before work starts."
+          "text_en": "The Development Bureau proposed making large-scale building repairs a distinct category of works, with approval of work plans and temporary protective measures required before work starts.",
+          "use": "理據 1｜說明開工前審批施工方案與臨時保護，及早攔截削弱舊樓防火的工序"
         },
         {
           "text": "擬設的樓宇維修支援及服務局將協助業主驗樓、招標、評標及監察施工服務。",
           "url": "https://www.info.gov.hk/gia/general/202611/24/P2026112400508.htm",
-          "text_en": "The proposed Building Maintenance Support and Services Council would help owners arrange building inspections, run and assess tenders and monitor work on site."
+          "text_en": "The proposed Building Maintenance Support and Services Council would help owners arrange building inspections, run and assess tenders and monitor work on site.",
+          "use": "理據 2｜扣連支援局協助招標評標，減少圍標及不透明工程帶來的安全隱患"
         }
       ],
       "memory": {
@@ -1465,6 +1528,31 @@
         "rebuttal": "增加審批或耽誤急修；按風險分流並讓高危個案限時覆核，能保住安全把關與修繕速度。",
         "recommendation": "發展局與消防處設急修快線，擬設支援局提供公開評標協助，量度急修審批時間及有公開評分的招標比例。",
         "closing": "支持大型維修事前審批，首要是高危急修可走快線且仍受覆核。"
+      },
+      "vocab_phrases": {
+        "terms": [
+          {
+            "zh": "消防裝置責任人",
+            "en": "responsible person for fire service installations"
+          },
+          {
+            "zh": "定額罰款",
+            "en": "fixed penalty"
+          },
+          {
+            "zh": "大型樓宇維修獨立工程類別",
+            "en": "standalone category for major building repairs"
+          },
+          {
+            "zh": "樓宇維修支援及服務局（擬設）",
+            "en": "proposed Building Maintenance Support and Services Authority"
+          },
+          {
+            "zh": "臨時防火保護措施",
+            "en": "temporary fire-protection measures"
+          }
+        ],
+        "phrases": []
       }
     },
     {
@@ -1509,12 +1597,14 @@
         {
           "text": "調整於2026年4月3日實施，受惠對象維持不變。",
           "url": "https://www.info.gov.hk/gia/general/202603/23/P2026032300131.htm",
-          "text_en": "The revised fare concession took effect on 3 April 2026. Eligibility stayed the same."
+          "text_en": "The revised fare concession took effect on 3 April 2026. Eligibility stayed the same.",
+          "use": "理據 1｜說明新制實施日期及受惠對象不變，釐清政策延續性"
         },
         {
           "text": "適用車程的成人票價在 10 港元或以下，合資格人士付 2 港元。票價超過 10 港元則付成人票價的兩成。",
           "url": "https://www.info.gov.hk/gia/general/202603/23/P2026032300131.htm",
-          "text_en": "On eligible journeys, beneficiaries pay HK$2 when the adult fare is HK$10 or less and 20% of the adult fare when it exceeds HK$10."
+          "text_en": "On eligible journeys, beneficiaries pay HK$2 when the adult fare is HK$10 or less and 20% of the adult fare when it exceeds HK$10.",
+          "use": "理據 2｜對比 10 元以下收 2 元與以上付兩成，論證保短途同時控長程補貼"
         }
       ],
       "sample_answer": "本人支持維持「兩蚊兩折」，並按檢討為覆診及復康提供針對支援。成人票價十元或以下仍付兩元；若把乘車量下降直接視為成功，必要出行受阻的人會被忽略。本文不自定補貼金額。\n\n首先，二元優惠於二○二六年四月三日改為「兩蚊兩折」，受惠對象維持不變。適用車程的成人票價在十元或以下，合資格人士仍付兩元；高於十元則付成人票價的兩成。這是因為分界改變了短途與較長車程的自付額，而不是受惠資格被收緊。所以較短車程仍是兩元，較高票價亦保留折扣。因此，維持現行安排可同時看補貼開支及使用情況。受惠對象沒有改變。本文不另定「必要車程」應值多少元，以免把政策寫成一項卡上沒有的車費補貼。\n\n其次，乘車量減少不一定是政策成功。題目要求同時衡量公帑、實際車費，以及覆診、復康等必要出行有否減少。這是因為優惠改變的是票價，不是跨區診所、復康服務或無障礙路線的供應。所以依賴這些車程的長者及合資格殘疾人士，可能沒有更便宜的替代路線，跨區覆診或復康一旦減少，生活會先受影響。因此，少乘車可以是必要出行受阻，不能單以乘客人次下跌判斷安排有效，亦不能把所有少乘車都寫成節省了公帑。\n\n誠然，依賴跨區覆診、復康或特定無障礙路線的人，自付會高於短途的兩元，必要出行可能減少，這部分人沒有另一條同樣便宜的路線可轉。若由勞工及福利局與運輸署比較調整前後的補貼、自付車費及車程，並由社福和復康機構解釋停止出行的原因，維持兩蚊兩折並另作針對支援的效益仍然值得爭取，故本人維持支持，而不是把優惠退回一個未說明的舊額。\n\n為達到兼顧補貼與必要出行，本人建議維持現行票價規則，並作以下安排。一、由勞工及福利局聯同運輸署，比較調整前後的補貼開支、受惠者自付車費及車程變化，以處理把少乘車誤當成成功。二、為避免覆診及復康被票價擋住，社福及復康機構應說明未能出行的原因；若這兩類出行下跌，先試行針對支援，再評估成效。三、於檢討時按群組及出行目的，同時看補貼金額與必要車程有否減少。若覆診或復康受阻，先試行針對支援再評估，然後才決定是否修改票價規則；支援須另有依據，本文不自定車費數字；少乘車而覆診受阻，不能算作節省成功。\n\n綜上，本人支持維持兩蚊兩折，並檢討必要出行。下一步先比較自付車費與車程變化，並以補貼開支及覆診復康是否減少，決定是否加支援。",
@@ -1609,17 +1699,20 @@
         {
           "text": "2025年本地粗結婚率為每千人5.6（2016年為6.8）；總和生育率為0.73。",
           "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500259.htm",
-          "text_en": "In 2025 the crude marriage rate was 5.6 per 1,000 people, down from 6.8 in 2016. The total fertility rate was 0.73."
+          "text_en": "In 2025 the crude marriage rate was 5.6 per 1,000 people, down from 6.8 in 2016. The total fertility rate was 0.73.",
+          "use": "理據 2｜以總和生育率跌至 0.73 為背景，說明單靠現金難抵住屋與育兒壓力"
         },
         {
           "text": "新生嬰兒獎勵金延長至2029年10月24日。2026年9月16日或以後在港出生的第二名或以後子女，獎金由2萬元提高至3萬元。截至2026年10月底：合資格申請82 160宗（其中3萬元申請753宗）；已向81 088人發放約16.22億元。立法會財務委員會於2026年10月23日批准撥款。目標為90%合資格申請在三個星期內獲發放。",
           "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500259.htm",
-          "text_en": "The Newborn Baby Bonus was extended to 24 October 2029. The payment rose from HK$20,000 to HK$30,000 for a second or subsequent child born in Hong Kong on or after 16 September 2026. By the end of October, there were 82,160 eligible applications, including 753 for the higher amount. About HK$1.622 billion had been paid to 81,088 recipients. LegCo's Finance Committee approved funding on 23 October 2026. The target is to pay 90% of eligible applications within three weeks."
+          "text_en": "The Newborn Baby Bonus was extended to 24 October 2029. The payment rose from HK$20,000 to HK$30,000 for a second or subsequent child born in Hong Kong on or after 16 September 2026. By the end of October, there were 82,160 eligible applications, including 753 for the higher amount. About HK$1.622 billion had been paid to 81,088 recipients. LegCo's Finance Committee approved funding on 23 October 2026. The target is to pay 90% of eligible applications within three weeks.",
+          "use": "理據 1｜引用獎勵金延長及加碼與發放效率，佐證現金支援行政簡單、即時紓困"
         },
         {
           "text": "2026《施政報告》提出：2026年9月16日或以後出生的第二名及其後子女，基本及額外子女免稅額由14萬元進一步提高至16萬元；同日或以後在港出生的子女，家庭若於出生前一年或後兩年內購置住宅，印花稅寬免上限2萬元。兩項均須待2027年提交修訂條例草案，尚未生效。2026 PA Highlights",
           "url": "https://www.policyaddress.gov.hk/2026/public/pdf/highlight/highlight-full_en.pdf",
-          "text_en": "The 2026 Policy Address proposed raising both the basic and additional child allowances from HK$140,000 to HK$160,000 for second and subsequent children born on or after 16 September 2026. It also proposed stamp duty relief of up to HK$20,000 on homes bought within one year before or two years after an eligible Hong Kong birth. Both proposals await amendment bills planned for 2027."
+          "text_en": "The 2026 Policy Address proposed raising both the basic and additional child allowances from HK$140,000 to HK$160,000 for second and subsequent children born on or after 16 September 2026. It also proposed stamp duty relief of up to HK$20,000 on homes bought within one year before or two years after an eligible Hong Kong birth. Both proposals await amendment bills planned for 2027.",
+          "use": "建議｜區分已提出但須待 2027 年立法的免稅與印花稅措施，勿當已生效"
         },
         {
           "text": "2024年4月1日起，有一歲或以下初生嬰兒的公屋家庭申請可縮減一年輪候時間。截至2026年10月底，約8 400宗申請獲縮減一年輪候，其中約2 000宗已獲安排入住公屋。",
@@ -1751,12 +1844,14 @@
         {
           "text": "據《南華早報》2026年11月11日報道，勞工及福利局局長孫玉菡表示本港勞動人口於2018年見頂，暫不大幅調整搶人才政策，亦不會為非本地畢業生求職設上限。",
           "url": "https://www.scmp.com/news/hong-kong/article/3374092/hong-kong-rules-out-talent-scheme-caps-despite-squeeze-jobs-local-graduates",
-          "text_en": "The South China Morning Post reported on 11 November 2026 that Labour and Welfare Secretary Chris Sun said Hong Kong's labour force peaked in 2018. He ruled out major immediate changes to talent admission and a cap on non-local graduates seeking work."
+          "text_en": "The South China Morning Post reported on 11 November 2026 that Labour and Welfare Secretary Chris Sun said Hong Kong's labour force peaked in 2018. He ruled out major immediate changes to talent admission and a cap on non-local graduates seeking work.",
+          "use": "理據 1｜以勞動人口 2018 年見頂為背景，論證不設機械上限有助補齊結構性缺口"
         },
         {
           "text": "報道指各項人才計劃已有逾32萬人抵港，另有約25,000名非本地畢業生透過IANG留港；IANG提供兩年求職期，並須獲聘方可續簽證，而大學正籌備2028-29至2030-31三年期規劃。",
           "url": "https://www.scmp.com/news/hong-kong/article/3374092/hong-kong-rules-out-talent-scheme-caps-despite-squeeze-jobs-local-graduates",
-          "text_en": "The report said more than 320,000 people had arrived through talent schemes and about 25,000 non-local graduates had stayed through the Immigration Arrangements for Non-local Graduates (IANG). IANG gives graduates two years to seek work and requires employment for a visa extension. Universities were planning for 2028/29 to 2030/31."
+          "text_en": "The report said more than 320,000 people had arrived through talent schemes and about 25,000 non-local graduates had stayed through the Immigration Arrangements for Non-local Graduates (IANG). IANG gives graduates two years to seek work and requires employment for a visa extension. Universities were planning for 2028/29 to 2030/31.",
+          "use": "理據 2｜引用逾 32 萬人抵港及 IANG 須獲聘續簽，說明以市場聘用把關而非硬封頂"
         }
       ],
       "sampleOutline": {
@@ -1864,16 +1959,19 @@
         {
           "text": "長者醫療券擴至大灣區；服務點及使用人數以衛生署／公報最新為準（例：截至某期已有數萬名合資格使用者——約數，考試寫「已有一定使用量」）。info.gov.hk",
           "url": "https://www.info.gov.hk/gia/general/202606/17/P2026061700586.htm",
-          "text_en": "Elderly Health Care Vouchers can be used at designated Greater Bay Area providers. Check the latest Department of Health or government release for provider and uptake figures."
+          "text_en": "Elderly Health Care Vouchers can be used at designated Greater Bay Area providers. Check the latest Department of Health or government release for provider and uptake figures.",
+          "use": "理據 1｜以醫療券擴至大灣區為例，說明可為跨境養老長者提供選擇並分流本港壓力"
         },
         {
           "text": "河套深港科技创新合作區「一河兩岸、一區兩園」；港方園區 2025 年起運作。LegCo / PA",
           "url": "https://www.info.gov.hk/gia/general/202505/28/P2025052800554.htm",
-          "text_en": "The Hetao Shenzhen–Hong Kong Science and Technology Innovation Co-operation Zone spans both banks of the river, with one park in each jurisdiction. The Hong Kong park began operating in 2025."
+          "text_en": "The Hetao Shenzhen–Hong Kong Science and Technology Innovation Co-operation Zone spans both banks of the river, with one park in each jurisdiction. The Hong Kong park began operating in 2025.",
+          "use": "理據 2｜扣連河套「一區兩園」運作，論證制度對接與人才／創科要素流動"
         },
         {
           "text": "北都定位為深度參與大灣區的主要空間載體。",
-          "text_en": "The Northern Metropolis is intended to give Hong Kong a major base for deeper Greater Bay Area integration."
+          "text_en": "The Northern Metropolis is intended to give Hong Kong a major base for deeper Greater Bay Area integration.",
+          "use": "建議｜以北都為空間載體，支撐跨境基建與服務標準銜接"
         }
       ],
       "sampleOutline": {
@@ -1980,12 +2078,14 @@
         {
           "text": "運輸及物流局聯同「發展低空經濟工作組」於 2025 年 3 月啟動低空經濟「監管沙盒」，首批共有 38 個試點項目獲選推展，涵蓋數碼港至長洲醫院醫療物資配送、緊急救援、鐵路隧道勘察及外牆清洗等（屬試點項目，並非全港全面開放）。",
           "text_en": "In March 2025 the Transport and Logistics Bureau and the low-altitude economy working group launched a regulatory sandbox with 38 projects in the first batch. Trials include medical deliveries from Cyberport to the hospital on Cheung Chau, emergency rescue, railway tunnel surveys and façade cleaning.",
-          "url": "https://www.info.gov.hk/gia/general/202503/20/P2025032000179.htm"
+          "url": "https://www.info.gov.hk/gia/general/202503/20/P2025032000179.htm",
+          "use": "理據 1｜以首批 38 個離島醫療及巡檢試點為例，說明受控場景可克服地形與高危作業"
         },
         {
           "text": "隨《1995 年飛航（香港）（修訂）令 2025》於 2025 年 7 月生效，政府推出進階版「監管沙盒 X」，涵蓋跨境低空飛行、可載人航空器（eVTOL）、重型無人機及無人機交通管理（UTM）演示；部分成熟場景正逐步邁向恆常化運作。",
           "text_en": "After the 2025 amendment to the Air Navigation (Hong Kong) Order took effect in July 2025, the Government launched Regulatory Sandbox X for cross-boundary flights, passenger-capable eVTOL aircraft, heavier drones and unmanned aircraft traffic management demonstrations. Some mature uses are moving towards regular operation.",
-          "url": "https://www.info.gov.hk/gia/general/202511/24/P2025112400912.htm"
+          "url": "https://www.info.gov.hk/gia/general/202511/24/P2025112400912.htm",
+          "use": "理據 2｜引用「監管沙盒 X」與 UTM 測試，論證先累積數據再評估市區擴展"
         }
       ],
       "sampleOutline": {
@@ -2091,17 +2191,20 @@
         {
           "text": "據《南華早報》2026年10月16日報道，醫務衞生局立法會文件建議在2026年底前訂立規例、守則其後制定，現時尚未成為已立法政策。建議分階段：14間私營醫院最快2027年8月、日間醫療中心2027年11月、診所2028年中。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3371134/hong-kong-private-healthcare-providers-face-new-rules-make-fees-more-transparent",
-          "text_en": "The South China Morning Post reported on 16 October 2026 that the Health Bureau proposed making regulations by the end of 2026, with a code to follow. The proposed earliest start dates were August 2027 for 14 private hospitals, November 2027 for day procedure centres and mid-2028 for clinics."
+          "text_en": "The South China Morning Post reported on 16 October 2026 that the Health Bureau proposed making regulations by the end of 2026, with a code to follow. The proposed earliest start dates were August 2027 for 14 private hospitals, November 2027 for day procedure centres and mid-2028 for clinics.",
+          "use": "理據 1｜交代分階段時間表（未立法），論證先涵蓋 14 間私院再擴至診所更務實"
         },
         {
           "text": "報道轉述該文件建議：中英收費表可以固定收費或收費範圍列出病房、手術室、程序及醫生額外費；私營醫院預算須包括醫院及醫生收費，預約距入院不超過12小時除外；帳單高出預算20%須書面解釋；標準病床單一程序的年度統計須於3月31日前提交並經會計師審計。文件未列罰則，此處不補充。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3371134/hong-kong-private-healthcare-providers-face-new-rules-make-fees-more-transparent",
-          "text_en": "The proposals include bilingual lists of fixed fees or fee ranges and private hospital estimates covering hospital and doctors' fees, with an exception for bookings made no more than 12 hours before admission. A bill 20% above the estimate would require a written explanation. Audited annual statistics for single procedures in standard beds would be due by 31 March. The paper did not specify penalties."
+          "text_en": "The proposals include bilingual lists of fixed fees or fee ranges and private hospital estimates covering hospital and doctors' fees, with an exception for bookings made no more than 12 hours before admission. A bill 20% above the estimate would require a written explanation. Audited annual statistics for single procedures in standard beds would be due by 31 March. The paper did not specify penalties.",
+          "use": "理據 2｜說明雙語收費表、超預算 20% 書面解釋及審計，收窄醫患資訊不對稱"
         },
         {
           "text": "仁安李繼堯醫生表示審計開支可達每年HK$100,000，屬個別業界估計，並非全行業定額。中大醫院及Virtus認為安排可行，同屬個別機構意見，不能代表整個私營醫療界。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3371134/hong-kong-private-healthcare-providers-face-new-rules-make-fees-more-transparent",
-          "text_en": "A Union Hospital doctor estimated that auditing could cost HK$100,000 a year. CUHK Medical Centre and Virtus said the approach was feasible. These views represent individual providers."
+          "text_en": "A Union Hospital doctor estimated that auditing could cost HK$100,000 a year. CUHK Medical Centre and Virtus said the approach was feasible. These views represent individual providers.",
+          "use": "反駁｜引用個別院方對審計成本估計與可行性意見，回應業界行政負擔爭議"
         }
       ],
       "sampleOutline": {
@@ -2208,17 +2311,20 @@
         {
           "text": "中學三層應急機制已經恆常化。小學四至六年級仍是試行，不是已經恆常化。",
           "url": "https://www.info.gov.hk/gia/general/202610/07/P2026100700450.htm",
-          "text_en": "The Three-Tier School-based Emergency Mechanism has become regular provision in secondary schools. Coverage for Primary 4 to 6 remains a pilot."
+          "text_en": "The Three-Tier School-based Emergency Mechanism has become regular provision in secondary schools. Coverage for Primary 4 to 6 remains a pilot.",
+          "use": "理據 1｜區分中學已恆常化與小學高年級仍在試行，避免把試行當全面落實"
         },
         {
           "text": "截至2026年7月底，校外支援隊接獲855宗轉介。這是支援隊接獲的轉介宗數，不是學生人數，亦不能與醫管局的轉介數相加。",
           "url": "https://www.info.gov.hk/gia/general/202610/07/P2026100700450.htm",
-          "text_en": "By the end of July 2026, off-campus support teams had received 855 referrals. This counts referrals and should be kept separate from the Hospital Authority total."
+          "text_en": "By the end of July 2026, off-campus support teams had received 855 referrals. This counts referrals and should be kept separate from the Hospital Authority total.",
+          "use": "理據 2｜引用校外支援隊 855 宗轉介，說明識別後須檢視跨系統銜接瓶頸"
         },
         {
           "text": "截至2026年7月底，醫管局精神科接獲547宗校長轉介。這是校長轉介至醫管局精神科的宗數，不是已完成治療的人數。",
           "url": "https://www.info.gov.hk/gia/general/202610/07/P2026100700450.htm",
-          "text_en": "By the end of July 2026, Hospital Authority psychiatric services had received 547 referrals from school principals. The figure counts referrals and does not measure completed treatment."
+          "text_en": "By the end of July 2026, Hospital Authority psychiatric services had received 547 referrals from school principals. The figure counts referrals and does not measure completed treatment.",
+          "use": "理據 2｜引用醫管局 547 宗校長轉介（不可與 855 相加），扣連專科分流與輪候指標"
         }
       ],
       "sampleOutline": {
@@ -2325,12 +2431,14 @@
         {
           "text": "2026年上半年，廚餘平均每日收集約400公噸，較2025年增加約14%。這是收集量及其按年升幅，不是公屋一座一桶已經全部完成。",
           "url": "https://www.info.gov.hk/gia/general/202610/21/P2026102100358.htm",
-          "text_en": "Hong Kong collected about 400 tonnes of food waste per day in the first half of 2026, about 14% more than in 2025. The figure measures collection volume."
+          "text_en": "Hong Kong collected about 400 tonnes of food waste per day in the first half of 2026, about 14% more than in 2025. The figure measures collection volume.",
+          "use": "理據 1｜以日均收集約 400 公噸及升幅 14% 佐證，有方便渠道時居民願意分流廚餘"
         },
         {
           "text": "公屋「一座一桶」以2026年年底達標為目標，不是已經全部完成。年底目標不是已生效的達標結論。",
           "url": "https://www.info.gov.hk/gia/general/202610/21/P2026102100358.htm",
-          "text_en": "The target is to have one food-waste bin per public housing block by the end of 2026. The collection figures do not establish that the rollout is complete."
+          "text_en": "The target is to have one food-waste bin per public housing block by the end of 2026. The collection figures do not establish that the rollout is complete.",
+          "use": "理據 2｜點出「一座一桶」屬 2026 年底目標（非已完成），論證逐幢設點便利長者"
         }
       ],
       "sampleOutline": {
@@ -2435,17 +2543,20 @@
         {
           "text": "發展局已邀請驗樓顧問、監督顧問及承建商申請加入三張預審名單。",
           "url": "https://www.info.gov.hk/gia/general/202609/29/P2026092900614.htm",
-          "text_en": "The Development Bureau invited building inspection consultants, supervision consultants and contractors to apply for three separate prequalification lists."
+          "text_en": "The Development Bureau invited building inspection consultants, supervision consultants and contractors to apply for three separate prequalification lists.",
+          "use": "理據 1｜以三張預審名單為例，說明核對技術與過往表現可減業主自行查核負擔"
         },
         {
           "text": "改革方案包括代辦招標和評標、覆核工程範圍及費用估算。",
           "url": "https://gia.info.gov.hk/general/202610/30/P2026103000682_557510_1_1793370668489.pdf",
-          "text_en": "The reform proposal includes tender management, bid evaluation and review of work scopes and cost estimates."
+          "text_en": "The reform proposal includes tender management, bid evaluation and review of work scopes and cost estimates.",
+          "use": "理據 2｜扣連代辦招標評標與覆核估算，防範圍標並減少事後大幅追加費用"
         },
         {
           "text": "據《南華早報》2026年11月16日報道，由政務司司長主持的督導委員會召開首次會議；調查報告提出120項建議，而擬議法例尚未通過。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3374619/tai-po-fire-reform-panel-holds-first-meeting-chan-urges-swift-action",
-          "text_en": "The South China Morning Post reported on 16 November 2026 that a steering committee chaired by the Chief Secretary for Administration had held its first meeting. The investigation report made 120 recommendations and the proposed legislation had yet to pass."
+          "text_en": "The South China Morning Post reported on 16 November 2026 that a steering committee chaired by the Chief Secretary for Administration had held its first meeting. The investigation report made 120 recommendations and the proposed legislation had yet to pass.",
+          "use": "建議｜點出督導委員會及擬議法例尚未通過，主張先推行行政預審再配合立法"
         }
       ],
       "sample_answer": "本人支持分階段使用樓宇維修預審名單及代辦招標，但須保留業主決定權及獨立覆核。預審先核技術及往績，代辦則統一工程範圍及報價口徑，令業主較易比較；若同一機構又評標又處理投訴，利益衝突會落在業主身上。\n\n首先，發展局已邀請驗樓顧問、監督顧問及承建商申請加入三張預審名單。這是因為預審改變了誰可進入投標的門檻，先看技術及過往表現，而不是申請名單的長短本身等於工程已經可靠。業主因而少做一次自行查核，報價亦較容易放在同一套工程範圍上比較。所以大型維修不必由業主獨自判斷承辦商是否勝任。因此，分階段使用預審，有助減輕查核負擔，但名單仍須保持有效競爭。\n\n其次，改革方案包括代辦招標和評標，以及覆核工程範圍及費用估算。據報道，政務司司長主持的督導委員會已召開首次會議，調查報告提出120項建議，擬議法例尚未通過。這是因為代辦把工程範圍和報價口徑收窄，減少事後各寫各的追加項目，而不是一次會議已經完成立法。所以追加費用的空間可以收窄，但未通過的法例不能當成已經強制實施。因此，宜分階段使用，而不是立刻規定所有工程必須交由代辦。\n\n誠然，門檻過高會排除有能力的新公司，有效標書過少時業主失去比較，大型維修價格未必下降，圍標風險亦未必降低。若由發展局公開預審門檻及更新週期，並按有效標書數目檢討名單是否過窄，預審減少業主自行查核的效益仍然值得爭取，故本人維持支持。同一機構兼辦評標與投訴的利益衝突，不能靠收窄名單解決，必須另行獨立覆核。\n\n為達到減少圍標及不合理加價，本人建議分階段使用預審和代辦，並作以下安排。一、由發展局聯同相關部門，先公開三張名單的門檻及更新週期，並在使用代辦的工程留意有效標書數目，以處理名單過窄、新公司進不了名單。二、為避免同一機構又評標又處理投訴，應公開評分準則、利益申報及工程變更理由，由業主按程序決定，爭議及變更交獨立人員覆核及抽查。三、於檢討時同時檢視有效標書數目及費用偏差。若競爭不足或追加費用持續，先調整門檻、評分公開程度及獨立覆核，再決定是否擴大使用；法例尚未通過前，不把代辦寫成已經強制，業主仍按程序自行決定。\n\n綜上，本人支持分階段使用預審和代辦服務。下一步先公開門檻並設獨立覆核，並以有效標書數目及費用偏差，決定是否擴大。",
@@ -2539,7 +2650,8 @@
         {
           "text": "康文署於2026年11月25日公布，外判商營運的城市售票網（URBTIX）遭入侵。初步調查顯示事件涉及約130萬名用戶的個人資料，包括姓名或用戶名稱、電話及電郵。公告未確認資料有否遭複製或取走。",
           "text_en": "On 25 November 2026, the LCSD reported unauthorised access to the contractor-operated URBTIX ticketing system. Preliminary findings indicated that the incident involved personal data of around 1.3 million users, including names or usernames, phone numbers and email addresses. The announcement did not confirm whether any data had been copied or taken.",
-          "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500565p.htm"
+          "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500565p.htm",
+          "use": "理據 1｜以 URBTIX 涉約 130 萬用戶事件為例，論證資料最少化與到期清理縮小暴露面"
         },
         {
           "text": "2026年11月30日，政務司副司長卓永興統籌跨局署公布四方面共18項強化網絡安全措施：12月起為政府系統安排AI保安掃描、為中小企及非政府機構高風險系統提供免費一次性AI掃描、發布《網絡保安快速指南》及企業《實務指引》；涉事機構及所有政府IT承辦商須參加香港網絡安全攻防演練並納入日後甄選評審；2027年上半年推出「網絡安全防禦計劃」（認證、共享防禦工具及威脅情報共享）。",
@@ -2554,7 +2666,8 @@
               "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm"
             }
           ],
-          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm"
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm",
+          "use": "理據 1｜引用 11 月 30 日 18 項保安與 AI 掃描措施，說明主動防禦與承辦商演練把關"
         },
         {
           "text": "政制及內地事務局及私隱專員公署將於2026年12月21日就修訂《個人資料（私隱）條例》諮詢立法會政制事務委員會，擬透過修例規定資料使用者訂立資料保留時限政策、直接規管資料處理者並賦權私隱專員索取資料、引入強制性個人資料外洩通報機制（限時通報並通知受影響市民）及行政罰款（屬修例建議，尚未立法）。",
@@ -2569,7 +2682,8 @@
               "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm"
             }
           ],
-          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm"
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm",
+          "use": "理據 2｜扣連 12 月 21 日修例諮詢方向（尚未立法），論證直接規管處理者與強制通報"
         },
         {
           "text": "現行《個人資料（私隱）條例》（第486章）下，企業遭黑客入侵或違反保障資料第4原則（資料保安）本身不自動構成刑事罪行；私隱專員可發執行通知要求整改，不遵從執行通知方構成罪行（第50及50A條：首次定罪最高罰款5萬港元及監禁2年；再犯最高罰款10萬港元及監禁2年，持續違規每日2,000元）；受損害市民可按第66條循民事索償。",
@@ -2694,15 +2808,18 @@
         {
           "text": "法律改革委員會電腦網絡罪行小組委員會正循「借助電腦網絡的罪行」檢視現有法律，研究涵蓋深偽相關網絡詐騙及欺詐行為（屬法律檢視階段，尚未完成專項立法）。",
           "text_en": "The Law Reform Commission's cybercrime subcommittee is reviewing cyber-enabled offences, including deepfake scams and fraud. This is a legal review.",
-          "url": "https://www.info.gov.hk/gia/general/202607/15/P2026071500328p.htm"
+          "url": "https://www.info.gov.hk/gia/general/202607/15/P2026071500328p.htm",
+          "use": "反駁／建議｜點出法改會仍處法律檢視階段，論證現行執法須與修例研究同步推進"
         },
         {
           "text": "政府提出研究立法賦權以更有效下架網上潛在金融詐騙及 AI 生成虛假詐騙內容，並由財經事務及庫務局籌備公眾諮詢（屬立法建議方向，尚未生效）。",
-          "text_en": "The Government proposed considering statutory powers to remove suspected online financial scams and AI-generated scam content more effectively. The Financial Services and the Treasury Bureau was preparing a public consultation."
+          "text_en": "The Government proposed considering statutory powers to remove suspected online financial scams and AI-generated scam content more effectively. The Financial Services and the Treasury Bureau was preparing a public consultation.",
+          "use": "理據 1｜引用財庫局籌備公眾諮詢方向，支持研究法定下架賦權縮短騙徒接觸窗口"
         },
         {
           "text": "現行執行方面，警務處已設立分項紀錄統計深偽騙案及假冒影片，並與網上平台聯繫要求迅速下架；數字辦與私隱公署亦已發布 AI 個人資料保障模範框架及推行 AI 沙盒。",
-          "text_en": "Police already keep separate records of deepfake scams and impersonation videos, and contact platforms to request rapid removal. The Digital Policy Office and Privacy Commissioner have also issued an AI personal data protection model framework and launched an AI sandbox."
+          "text_en": "Police already keep separate records of deepfake scams and impersonation videos, and contact platforms to request rapid removal. The Digital Policy Office and Privacy Commissioner have also issued an AI personal data protection model framework and launched an AI sandbox.",
+          "use": "理據 2｜以警方分項紀錄深偽騙案及聯繫平台下架為例，說明即時攔截高損失騙局"
         }
       ],
       "sampleOutline": {
@@ -2810,15 +2927,18 @@
         {
           "text": "2026-11-02：Ensemble 項目試行階段 EnsembleTX 進入新階段，以代幣化央行貨幣支持銀行間代幣化存款的 24x7 全天候結算；參與銀行增至 12 間、業界先行者增至 20 間。金管局",
           "url": "https://www.info.gov.hk/gia/general/202611/02/P2026110200541.htm",
-          "text_en": "On 2 November 2026 the HKMA announced a new phase of the EnsembleTX pilot. It supports round-the-clock interbank settlement of tokenised deposits in tokenised central bank money. Participation rose to 12 banks and 20 industry pioneers."
+          "text_en": "On 2 November 2026 the HKMA announced a new phase of the EnsembleTX pilot. It supports round-the-clock interbank settlement of tokenised deposits in tokenised central bank money. Participation rose to 12 banks and 20 industry pioneers.",
+          "use": "理據 1｜以 12 間銀行及 20 間先行者參與 24x7 結算，證明金融基建升級提升跨境效率"
         },
         {
           "text": "EnsembleTX 於 2025 年 11 月推出，初期利用港元即時支付結算系統結算銀行間代幣化存款；新功能讓參與者於傳統營運時間以外進行即時代幣化交易結算。同上",
-          "text_en": "EnsembleTX launched in November 2025 and initially used Hong Kong dollar real-time gross settlement (RTGS) for interbank settlement of tokenised deposits. The new functionality enables real-time settlement outside traditional operating hours."
+          "text_en": "EnsembleTX launched in November 2025 and initially used Hong Kong dollar real-time gross settlement (RTGS) for interbank settlement of tokenised deposits. The new functionality enables real-time settlement outside traditional operating hours.",
+          "use": "理據 1｜對比傳統營運時間限制，說明代幣化央行貨幣即時結算降低時間與對手方風險"
         },
         {
           "text": "可控試行中已實現涉及代幣化存款及數字資產的真實交易，包括企業財資管理及代幣化貨幣市場基金交易。同上",
-          "text_en": "The controlled pilot has supported live tokenised deposit and digital asset transactions, including corporate treasury and tokenised money market fund transactions."
+          "text_en": "The controlled pilot has supported live tokenised deposit and digital asset transactions, including corporate treasury and tokenised money market fund transactions.",
+          "use": "理據 2｜以企業財資管理與代幣化貨幣市場基金真實交易為例，論證可控試行兼顧風險"
         }
       ],
       "sampleOutline": {
@@ -2926,16 +3046,19 @@
         {
           "text": "2026 年首九個月訪港約 4 070 萬人次，按年升 12%；全年預測約 5 380 萬人次。旅遊策略委員會 2026-11-02",
           "url": "https://www.info.gov.hk/gia/general/202611/02/P2026110200588p.htm",
-          "text_en": "Hong Kong received about 40.7 million visitor arrivals in the first nine months of 2026, up 12% year on year. The full-year forecast was about 53.8 million arrivals, as reported by the Tourism Strategy Committee on 2 November 2026."
+          "text_en": "Hong Kong received about 40.7 million visitor arrivals in the first nine months of 2026, up 12% year on year. The full-year forecast was about 53.8 million arrivals, as reported by the Tourism Strategy Committee on 2 November 2026.",
+          "use": "理據 1｜以訪港人次增長為基礎，論證須聚焦過夜與高消費旅客而非純追人頭"
         },
         {
           "text": "西九表演藝術中心等新文化地標載於 2026 施政報告。PA Highlights",
           "url": "https://www.policyaddress.gov.hk/2026/public/pdf/highlight/highlight-full_en.pdf",
-          "text_en": "The 2026 Policy Address identified new cultural landmarks, including the West Kowloon Performing Arts Centre."
+          "text_en": "The 2026 Policy Address identified new cultural landmarks, including the West Kowloon Performing Arts Centre.",
+          "use": "理據 2｜扣連西九表演藝術中心等新地標，串連文化設施與社區小店延長停留"
         },
         {
           "text": "政策方向包括盛事經濟、多元客源（含穆斯林旅遊等——以文體旅局最新措施為準）。",
-          "text_en": "Policy priorities include major events and a broader mix of source markets, including Muslim travellers. Refer to the latest bureau announcements for specific measures."
+          "text_en": "Policy priorities include major events and a broader mix of source markets, including Muslim travellers. Refer to the latest bureau announcements for specific measures.",
+          "use": "建議｜以多元客源（如穆斯林旅遊友善配套）分散單一市場波動風險"
         }
       ],
       "sampleOutline": {
@@ -3044,17 +3167,20 @@
         {
           "text": "新型工業化資助計劃於 2020 年 7 月以「再工業化資助計劃」推出，2023 年 10 月改用現名，支援企業在香港設立新的智能生產線。",
           "url": "https://www.info.gov.hk/gia/general/202610/28/P2026102800363.htm",
-          "text_en": "The New Industrialisation Funding Scheme began in July 2020 as the Re-industrialisation Funding Scheme and took its current name in October 2023. It supports new smart production lines in Hong Kong."
+          "text_en": "The New Industrialisation Funding Scheme began in July 2020 as the Re-industrialisation Funding Scheme and took its current name in October 2023. It supports new smart production lines in Hong Kong.",
+          "use": "理據 1｜說明資助計劃歷史與定位，支持企業在本港設立智能生產線"
         },
         {
           "text": "新型工業加速計劃於 2024 年 9 月推出，支援策略產業在香港設立新的智能生產設施。政府與企業以 1 比 2 配對，每間企業資助上限為 2 億港元。",
           "url": "https://www.info.gov.hk/gia/general/202610/28/P2026102800365.htm",
-          "text_en": "The New Industrialisation Acceleration Scheme launched in September 2024 to help strategic industries set up smart production facilities in Hong Kong. Government and industry contribute on a 1:2 matching basis, with up to HK$200 million in funding per enterprise."
+          "text_en": "The New Industrialisation Acceleration Scheme launched in September 2024 to help strategic industries set up smart production facilities in Hong Kong. Government and industry contribute on a 1:2 matching basis, with up to HK$200 million in funding per enterprise.",
+          "use": "理據 2｜以加速計劃 1:2 配對及 2 億元上限，論證須與投產里程碑及技術職位掛鈎"
         },
         {
           "text": "新型工業化資助計劃每個項目以政府與企業 1 比 2 配對，資助上限為總成本三分之一或 1,500 萬港元，以較低者為準。",
           "url": "https://www.info.gov.hk/gia/general/202610/28/P2026102800363.htm",
-          "text_en": "The New Industrialisation Funding Scheme matches government and industry contributions at 1:2. Each project can receive up to one-third of total project cost or HK$15 million, whichever is lower."
+          "text_en": "The New Industrialisation Funding Scheme matches government and industry contributions at 1:2. Each project can receive up to one-third of total project cost or HK$15 million, whichever is lower.",
+          "use": "理據 1｜引用資助上限（1/3 或 1,500 萬元），說明分級資助兼顧中小企轉型"
         },
         {
           "text": "2025 年起，新型工業化資助計劃簡化申請資助額不超過 280 萬港元的文件及審批程序。280 萬港元是簡化程序的門檻。",
@@ -3169,15 +3295,18 @@
         {
           "text": "河套東面連接道路：收回私人土地 112 幅、約 5.7 公頃；另徵用墳墓／金塔佔用政府土地約 113 平方米；公告後 3 個月（2027-01-30）復歸政府。info.gov.hk 2026-10-29",
           "url": "https://www.info.gov.hk/gia/general/202610/29/P2026102900313.htm",
-          "text_en": "The Loop's Eastern Connection Road involves the resumption of 112 private lots covering about 5.7 hectares and separate clearance of about 113 square metres of government land occupied by graves or urns. The 29 October 2026 notice specified reversion to the Government three months later, on 30 January 2027."
+          "text_en": "The Loop's Eastern Connection Road involves the resumption of 112 private lots covering about 5.7 hectares and separate clearance of about 113 square metres of government land occupied by graves or urns. The 29 October 2026 notice specified reversion to the Government three months later, on 30 January 2027.",
+          "use": "理據 1｜引用 112 幅私人地及 2027 年 1 月復歸節點，論證收地與工程對齊縮減空窗"
         },
         {
           "text": "核心張力：收地進度能否對齊「熟地」供應，以及跨部門協調是否足以減少互等。",
-          "text_en": "Align land resumption with the supply of serviced sites and coordinate works so departments do not wait on one another."
+          "text_en": "Align land resumption with the supply of serviced sites and coordinate works so departments do not wait on one another.",
+          "use": "理據 2｜點出「熟地」供應與跨部門協調張力，支持設統一工程進度追蹤"
         },
         {
           "text": "成效衡量角度：受影響居民／企業補償與安置是否公開、可核實，而非僅以規劃圖則作交代。",
-          "text_en": "Assess delivery through transparent, verifiable compensation and rehousing or relocation for affected residents and firms."
+          "text_en": "Assess delivery through transparent, verifiable compensation and rehousing or relocation for affected residents and firms.",
+          "use": "建議｜強調公開安置與補償核實，回應受影響居民與企業程序公義訴求"
         }
       ],
       "sampleOutline": {
@@ -3283,17 +3412,20 @@
         {
           "text": "據《南華早報》2026年7月14日報道，關愛基金於2026年10月1日起推行為期3年的先導計劃：綜援家庭轉投職津可獲第1年HK$10,000、第2年HK$15,000、第3年HK$20,000，共最多HK$45,000。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3360468/new-hk45000-job-scheme-expected-benefit-single-parent-families-most",
-          "text_en": "The South China Morning Post reported on 14 July 2026 that a three-year Community Care Fund pilot starting on 1 October 2026 would pay households moving from Comprehensive Social Security Assistance (CSSA) to Working Family Allowance (WFA) up to HK$45,000. Payments are HK$10,000, HK$15,000 and HK$20,000 in years one, two and three."
+          "text_en": "The South China Morning Post reported on 14 July 2026 that a three-year Community Care Fund pilot starting on 1 October 2026 would pay households moving from Comprehensive Social Security Assistance (CSSA) to Working Family Allowance (WFA) up to HK$45,000. Payments are HK$10,000, HK$15,000 and HK$20,000 in years one, two and three.",
+          "use": "理據 1｜以三年遞增至 4.5 萬元先導為例，論證階段式獎勵紓緩「福利懸崖」顧慮"
         },
         {
           "text": "申請條件須離開綜援、在12個月內連續2次獲批職津且獲發至少10個月；單親家庭基本職津門檻為每月36小時，一般為144–192小時。另有議員倡議設1–2個月寬限期及加強託兒配套（屬倡議，尚未落實）。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3360468/new-hk45000-job-scheme-expected-benefit-single-parent-families-most",
-          "text_en": "Participants must leave CSSA, have two consecutive WFA applications approved within 12 months and receive WFA for at least 10 months. The basic monthly threshold cited is 36 work hours for single-parent households and generally 144–192 hours otherwise. A one- to two-month grace period and more childcare were lawmakers' proposals."
+          "text_en": "Participants must leave CSSA, have two consecutive WFA applications approved within 12 months and receive WFA for at least 10 months. The basic monthly threshold cited is 36 work hours for single-parent households and generally 144–192 hours otherwise. A one- to two-month grace period and more childcare were lawmakers' proposals.",
+          "use": "理據 2｜對比單親 36 小時與一般 144–192 小時門檻，扣連照顧者節奏及寬限期倡議"
         },
         {
           "text": "基準數據：2026年5月綜援有194,367宗（256,452人）；2026年2月職津涵蓋約47,000戶（約160,000人）。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3360468/new-hk45000-job-scheme-expected-benefit-single-parent-families-most",
-          "text_en": "CSSA recorded 194,367 cases covering 256,452 people in May 2026. WFA covered around 47,000 households, or about 160,000 people, in February 2026."
+          "text_en": "CSSA recorded 194,367 cases covering 256,452 people in May 2026. WFA covered around 47,000 households, or about 160,000 people, in February 2026.",
+          "use": "建議｜以綜援與職津基準規模定位政策過渡橋樑，監察留任率及託兒配套"
         }
       ],
       "sampleOutline": {
@@ -3399,17 +3531,20 @@
         {
           "text": "據《南華早報》2026年10月2日報道，2026年10月3日或以後簽訂的外籍家庭傭工合約，每月最低工資由HK$5,100上調2.35%至HK$5,220；前次由HK$4,990上調2.2%。膳食津貼自2023年起維持HK$1,236，今次沒有調整。",
           "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3369569/hong-kong-raise-helpers-monthly-minimum-wage-hk5220",
-          "text_en": "The South China Morning Post reported on 2 October 2026 that contracts signed from 3 October carry a HK$5,220 minimum monthly wage, up 2.35% from HK$5,100. The preceding rise was 2.2% from HK$4,990. The food allowance stays at HK$1,236, the level set in 2023."
+          "text_en": "The South China Morning Post reported on 2 October 2026 that contracts signed from 3 October carry a HK$5,220 minimum monthly wage, up 2.35% from HK$5,100. The preceding rise was 2.2% from HK$4,990. The food allowance stays at HK$1,236, the level set in 2023.",
+          "use": "理據 1｜引用 2.35% 調幅至 5,220 元，說明溫和漸進調整直接改善外傭收入"
         },
         {
           "text": "HKFADWU要求工資HK$6,670、膳食津貼HK$2,770，並要求設立透明指標。這是工會訴求，不是已採納的政策。報道沒有列出該指標的計算方法，此處不補充。",
           "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3369569/hong-kong-raise-helpers-monthly-minimum-wage-hk5220",
-          "text_en": "The Hong Kong Federation of Asian Domestic Workers Unions called for a HK$6,670 wage, a HK$2,770 food allowance and transparent criteria. These were union demands."
+          "text_en": "The Hong Kong Federation of Asian Domestic Workers Unions called for a HK$6,670 wage, a HK$2,770 food allowance and transparent criteria. These were union demands.",
+          "use": "反駁｜對比工會 6,670 元訴求（非已採納政策），論證一次過大幅加薪恐衝擊家庭負擔"
         },
         {
           "text": "僱主聯盟要求凍薪，並引述一項6,000名僱主的調查，稱加薪後最多70%或會放棄聘用外傭；該聯盟同時倡議稅務扣除及加強打擊「跳工」。70%是調查所述意向，不是已統計的退約或空缺人數；稅務扣除及打擊「跳工」亦非已實施政策。",
           "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3369569/hong-kong-raise-helpers-monthly-minimum-wage-hk5220",
-          "text_en": "An employer alliance called for a wage freeze and cited a survey of 6,000 employers, saying up to 70% might give up hiring a helper after a rise. This was reported intention. The alliance also proposed tax deductions and tougher action against alleged job-hopping."
+          "text_en": "An employer alliance called for a wage freeze and cited a survey of 6,000 employers, saying up to 70% might give up hiring a helper after a rise. This was reported intention. The alliance also proposed tax deductions and tougher action against alleged job-hopping.",
+          "use": "反駁｜釐清僱主調查 70% 屬意向而非實退約數，主張以數據檢討兼另研膳食與支援"
         }
       ],
       "sampleOutline": {
@@ -3516,17 +3651,20 @@
         {
           "text": "據《南華早報》2026年7月22日報道，《維持生命治療的預作決定條例》於2026年7月31日生效（通過逾20個月之後），為AMD及DNACPR提供法定支持；普通法上的承認自2010年已經存在。醫生由7月31日起把AMD影像上載至醫健通。電子簽署仍屬計劃，未有時間表。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3361489/end-life-directives-go-ehealth-new-law-takes-effect-hong-kong",
-          "text_en": "The South China Morning Post reported on 22 July 2026 that the Advance Decision on Life-sustaining Treatment Ordinance would take effect on 31 July 2026, more than 20 months after passage. It gives statutory backing to advance medical directives (AMDs) and do-not-attempt cardiopulmonary resuscitation (DNACPR) orders, which had common-law recognition dating back to 2010. Doctors were to upload AMD images to eHealth from 31 July. Electronic signing was planned without a timetable."
+          "text_en": "The South China Morning Post reported on 22 July 2026 that the Advance Decision on Life-sustaining Treatment Ordinance would take effect on 31 July 2026, more than 20 months after passage. It gives statutory backing to advance medical directives (AMDs) and do-not-attempt cardiopulmonary resuscitation (DNACPR) orders, which had common-law recognition dating back to 2010. Doctors were to upload AMD images to eHealth from 31 July. Electronic signing was planned without a timetable.",
+          "use": "理據 1｜點出條例 2026 年 7 月生效及醫健通上載影像，建立跨機構預先醫療指示依據"
         },
         {
           "text": "DNACPR維持紙本，使用醫管局黃袋及法定表格，已轉換逾4,800份；員工每兩年接受訓練。不得把AMD影像上載寫成DNACPR已經全面電子化。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3361489/end-life-directives-go-ehealth-new-law-takes-effect-hong-kong",
-          "text_en": "DNACPR remains paper-based, using the Hospital Authority's yellow envelopes and statutory forms. More than 4,800 forms had been converted and staff receive training every two years."
+          "text_en": "DNACPR remains paper-based, using the Hospital Authority's yellow envelopes and statutory forms. More than 4,800 forms had been converted and staff receive training every two years.",
+          "use": "理據 2｜強調 DNACPR 仍維持紙本黃袋與兩年一訓，反駁「全面電子化」誤解並控風險"
         },
         {
           "text": "醫管局AMD由2013年325份增至2025年2,070份，其中逾90%選擇不作心肺復甦；DNACPR由325份增至5,084份。三組數字（AMD、DNACPR、已轉換逾4,800份紙本法定表格）不可混為同一批個案或人數。逾90%是AMD紀錄中的選擇分布，不是對個別病人的醫療建議。OHKF倡議急救整合及家庭溝通，屬非政府倡議，不是政府承諾。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3361489/end-life-directives-go-ehealth-new-law-takes-effect-hong-kong",
-          "text_en": "Hospital Authority AMDs increased from 325 in 2013 to 2,070 in 2025, with over 90% recording a choice against CPR. DNACPR orders increased from 325 to 5,084. Keep AMD counts, order counts and the more than 4,800 converted forms separate. Our Hong Kong Foundation's proposals for emergency care coordination and family communication are advocacy."
+          "text_en": "Hospital Authority AMDs increased from 325 in 2013 to 2,070 in 2025, with over 90% recording a choice against CPR. DNACPR orders increased from 325 to 5,084. Keep AMD counts, order counts and the more than 4,800 converted forms separate. Our Hong Kong Foundation's proposals for emergency care coordination and family communication are advocacy.",
+          "use": "理據 1｜引用 AMD 逾九成選不作心肺復甦（非醫療建議），論證公眾對善終自主需求增"
         }
       ],
       "sampleOutline": {
@@ -3631,12 +3769,14 @@
         {
           "text": "政府擬預留1億港元。這是擬議的預留，不是已經全面推行，也不是已經用完的開支。見政府公布第398至400段。",
           "url": "https://www.info.gov.hk/gia/general/202609/16/P2026091600279.htm",
-          "text_en": "The Government proposed setting aside HK$100 million. This was a proposed earmark, with no territory-wide rollout or confirmed spending implied."
+          "text_en": "The Government proposed setting aside HK$100 million. This was a proposed earmark, with no territory-wide rollout or confirmed spending implied.",
+          "use": "理據 2｜說明 1 億元屬擬議預留（非已全面支出），支撐安裝、上門教學及維修配套"
         },
         {
           "text": "房屋委員會擬在選定公屋，為高齡獨居長者及全長者戶試用家居設備。這是擬議試用，不是全港公屋已經安裝。見同一公布第398至400段。",
           "url": "https://www.info.gov.hk/gia/general/202609/16/P2026091600279.htm",
-          "text_en": "The Housing Authority proposed a home-equipment trial at selected public housing estates for older people living alone and households made up entirely of older people."
+          "text_en": "The Housing Authority proposed a home-equipment trial at selected public housing estates for older people living alone and households made up entirely of older people.",
+          "use": "理據 1｜點出聚焦高齡獨居與全長者戶試用（非全港安裝），先驗證實用性再擴展"
         }
       ],
       "sampleOutline": {
@@ -3743,17 +3883,20 @@
         {
           "text": "據《南華早報》2026年9月12日報道，預繳合約冷靜期諮詢於2026年8月31日結束，商經局局長丘應樺目標於2027年上半年提交《商品說明條例》修訂法案。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3367280/hong-kong-table-cooling-period-bill-beauty-fitness-deals-mid-2027",
-          "text_en": "The South China Morning Post reported on 12 September 2026 that consultation on cooling-off periods for prepaid contracts closed on 31 August 2026. The Secretary for Commerce and Economic Development aimed to introduce Trade Descriptions Ordinance amendments in the first half of 2027."
+          "text_en": "The South China Morning Post reported on 12 September 2026 that consultation on cooling-off periods for prepaid contracts closed on 31 August 2026. The Secretary for Commerce and Economic Development aimed to introduce Trade Descriptions Ordinance amendments in the first half of 2027.",
+          "use": "建議｜交代諮詢結束及 2027 年上半年提交修例目標（尚未立法），設定合理推進節點"
         },
         {
           "text": "報道指擬議法案建議設7日冷靜期、14日退款期、合約最長2年、禁止拆分合約及海關執法權；門檻選項為HK$3,000至HK$15,000或以上（可能因行業而異），建議行政費上限為一次過信用卡付款2%、分期5%（以上均為建議／目標，尚未立法實施）。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3367280/hong-kong-table-cooling-period-bill-beauty-fitness-deals-mid-2027",
-          "text_en": "Reported proposals included a seven-day cooling-off period, 14 days for refunds, a two-year contract limit, a ban on splitting contracts and enforcement by Customs. Options for the minimum contract value ranged from HK$3,000 to HK$15,000 or more. Proposed administrative fee caps were 2% for a one-off credit card payment and 5% for instalments."
+          "text_en": "Reported proposals included a seven-day cooling-off period, 14 days for refunds, a two-year contract limit, a ban on splitting contracts and enforcement by Customs. Options for the minimum contract value ranged from HK$3,000 to HK$15,000 or more. Proposed administrative fee caps were 2% for a one-off credit card payment and 5% for instalments.",
+          "use": "理據 2｜引用 7 日冷靜期、合約上限 2 年及禁拆單，說明如何收窄高壓推銷與綁約漏洞"
         },
         {
           "text": "背景數據顯示，2024年消委會錄得2,929宗美容投訴，涉及金額HK$93m，當中近半與舒適堡（Physical Fitness）有關。",
           "url": "https://www.scmp.com/news/hong-kong/society/article/3367280/hong-kong-table-cooling-period-bill-beauty-fitness-deals-mid-2027",
-          "text_en": "In 2024 the Consumer Council received 2,929 beauty-sector complaints involving HK$93 million. Nearly half concerned Physical Fitness."
+          "text_en": "In 2024 the Consumer Council received 2,929 beauty-sector complaints involving HK$93 million. Nearly half concerned Physical Fitness.",
+          "use": "理據 1｜以 2024 年 2,929 宗美容投訴涉 9,300 萬元為證，論證立法保障消費者迫切性"
         }
       ],
       "sampleOutline": {
@@ -3860,12 +4003,14 @@
         {
           "text": "據《南華早報》2026年7月31日報道，2025年7月公布的政策規定2028年起人才計劃受養人須在港居住至少2年才符合資助大學學費資格（本地生每年HK$47,000，非本地生約3倍），2027–28學年設一年過渡期。",
           "url": "https://www.scmp.com/news/hong-kong/education/article/3362597/mainland-chinese-families-lose-legal-challenge-over-public-university-fees",
-          "text_en": "The South China Morning Post reported on 31 July 2026 that the policy announced in July 2025 requires dependants of talent scheme visa holders to live in Hong Kong for at least two years from 2028 to qualify for subsidised university fees. Local fees were HK$47,000 a year, with non-local fees about three times higher. The 2027/28 academic year is transitional."
+          "text_en": "The South China Morning Post reported on 31 July 2026 that the policy announced in July 2025 requires dependants of talent scheme visa holders to live in Hong Kong for at least two years from 2028 to qualify for subsidised university fees. Local fees were HK$47,000 a year, with non-local fees about three times higher. The 2027/28 academic year is transitional.",
+          "use": "理據 1｜對比本地與非本地生學費 3 倍差距，論證兩年居港門檻有助聚焦公帑予實質居民"
         },
         {
           "text": "報道指高等法院Russell Coleman（高浩文）法官駁回87個內地人才簽證家庭的司法覆核並判訟費，裁決認為政策屬行政機關職權、廣泛可行規則並非不合理或歧視，且已有過渡安排（屬該案司法裁決，不能泛化為所有政策均合法的結論）。",
           "url": "https://www.scmp.com/news/hong-kong/education/article/3362597/mainland-chinese-families-lose-legal-challenge-over-public-university-fees",
-          "text_en": "The report said the High Court dismissed a judicial review brought by 87 mainland talent-visa families and awarded costs. The judge found this rule within the executive's authority and neither unreasonable nor discriminatory, with a transition already in place. The finding concerns this case."
+          "text_en": "The report said the High Court dismissed a judicial review brought by 87 mainland talent-visa families and awarded costs. The judge found this rule within the executive's authority and neither unreasonable nor discriminatory, with a transition already in place. The finding concerns this case.",
+          "use": "理據 2｜引用高院駁回 87 宗覆核及 2027–28 過渡期，說明規則合理且已給預早適應時間"
         }
       ],
       "sampleOutline": {
@@ -3975,15 +4120,18 @@
         {
           "text": "皇崗及港珠澳大橋香港口岸提供 24 小時旅客清關；政府表示會按節假日需求與內地協商特別通關安排。立法會答覆 2026-11-11",
           "url": "https://www.info.gov.hk/gia/general/202611/11/P2026111100292p.htm",
-          "text_en": "Huanggang and the Hong Kong Port of the Hong Kong–Zhuhai–Macao Bridge provide 24-hour passenger clearance. In a reply on 11 November 2026 the Government said it would discuss special arrangements with mainland authorities to meet holiday demand."
+          "text_en": "Huanggang and the Hong Kong Port of the Hong Kong–Zhuhai–Macao Bridge provide 24-hour passenger clearance. In a reply on 11 November 2026 the Government said it would discuss special arrangements with mainland authorities to meet holiday demand.",
+          "use": "理據 1｜以皇崗及港珠澳大橋 24 小時清關為基礎，論證標準化應變應付日常跨境高峰"
         },
         {
           "text": "應變由政務司長層級統籌，保安局與運輸及物流局參與執行分工。",
-          "text_en": "The Chief Secretary for Administration coordinates contingency response, with the Security Bureau and Transport and Logistics Bureau taking operational roles."
+          "text_en": "The Chief Secretary for Administration coordinates contingency response, with the Security Bureau and Transport and Logistics Bureau taking operational roles.",
+          "use": "理據 2｜扣連政務司長統籌與保安／運物局分工，避免大型活動或節假日「誰拍板」不清"
         },
         {
           "text": "政策討論角度：口岸韌性如何對接北部都會區及跨境出行日常化，而非只作一次性動員。",
-          "text_en": "Plan peak-capacity arrangements around regular cross-boundary travel and the development of the Northern Metropolis."
+          "text_en": "Plan peak-capacity arrangements around regular cross-boundary travel and the development of the Northern Metropolis.",
+          "use": "建議｜主張把一次性動員升級為對接北都日常跨境出行的恆常指標"
         }
       ],
       "sampleOutline": {
@@ -4089,12 +4237,14 @@
         {
           "text": "據《南華早報》2026年11月14日報道，警務處處長表示「銳眼」AI人臉識別將於11月16日啟用，用於追查疑犯及尋找失蹤人士（此為報道所載安排，尚未獨立核實啟用完成情況）。",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3374436/hong-kong-police-activate-ai-facial-recognition-across-surveillance-network",
-          "text_en": "On 14 November 2026 the South China Morning Post reported that the Police Commissioner said SmartView facial recognition was scheduled to begin on 16 November for suspect investigations and missing-person searches. The report gave the planned start date."
+          "text_en": "On 14 November 2026 the South China Morning Post reported that the Police Commissioner said SmartView facial recognition was scheduled to begin on 16 November for suspect investigations and missing-person searches. The report gave the planned start date.",
+          "use": "理據 1｜說明系統用於追查疑犯與尋人（報道所載安排），論證可大幅縮短人手翻查時間"
         },
         {
           "text": "報道指搜尋須經督察或以上職級批准；影片保存不超過31日，人臉配對的時間及地點資料擬保存最多180日；長遠目標為2028年前安裝60,000部鏡頭。",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3374436/hong-kong-police-activate-ai-facial-recognition-across-surveillance-network",
-          "text_en": "The report said searches require inspector-level approval or above. Footage retention is capped at 31 days, and retention of facial-match time and location data is proposed at up to 180 days. The long-term target is 60,000 cameras before 2028."
+          "text_en": "The report said searches require inspector-level approval or above. Footage retention is capped at 31 days, and retention of facial-match time and location data is proposed at up to 180 days. The long-term target is 60,000 cameras before 2028.",
+          "use": "理據 2｜引用督察批准、31 日刪片與 180 日配對上限，建立權限及資料保留煞車機制"
         }
       ],
       "sampleOutline": {
@@ -4200,17 +4350,20 @@
         {
           "text": "據《南華早報》2026年9月10日報道，《吸煙（公眾衞生）條例》附屬法例規定棕色平裝、指定字體、無商標、無焦油或尼古丁標籤；2027年3月1日起實施，九個月過渡，2027年12月1日全面執法，最高罰款HK$50,000，並設實體及數碼防偽完稅標籤。過渡期內可售範圍報道未列，此處不補充。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3367037/hong-kong-roll-out-plain-cigarette-packs-march-full-enforcement-december",
-          "text_en": "The South China Morning Post reported on 10 September 2026 that subsidiary legislation requires plain brown packaging, specified typefaces and no logos or tar and nicotine labels. It is due to take effect on 1 March 2027, with nine months' transition and full enforcement from 1 December 2027. The maximum fine is HK$50,000, and physical and digital anti-counterfeit duty stamps are to be used."
+          "text_en": "The South China Morning Post reported on 10 September 2026 that subsidiary legislation requires plain brown packaging, specified typefaces and no logos or tar and nicotine labels. It is due to take effect on 1 March 2027, with nine months' transition and full enforcement from 1 December 2027. The maximum fine is HK$50,000, and physical and digital anti-counterfeit duty stamps are to be used.",
+          "use": "理據 1｜交代 2027 年 3 月實施及 12 月全面執法時間表，加上完稅標籤兼顧控煙與打擊私煙"
         },
         {
           "text": "自2018年起，12款圖像健康警告輪替使用，佔包裝至少85%。這是既有警告安排，與2027年平裝時間表不是同一項新措施。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3367037/hong-kong-roll-out-plain-cigarette-packs-march-full-enforcement-december",
-          "text_en": "Since 2018, 12 rotating pictorial health warnings have covered at least 85% of the pack under the existing warning requirements."
+          "text_en": "Since 2018, 12 rotating pictorial health warnings have covered at least 85% of the pack under the existing warning requirements.",
+          "use": "理據 1｜釐清 85% 圖像警告屬既有安排，與平裝疊加進一步削弱煙盒品牌識別"
         },
         {
           "text": "中大2023年研究指79.8%吸煙者認為平裝吸引力較低，屬觀感而非本港戒煙人數。澳洲一年內戒煙嘗試由20.2%升至26.6%，屬外地研究，不是香港成效。香港吸煙率由2023年9.1%降至2025年8.5%，未達7.8%目標；報道沒有把這項下降歸因於尚未實施的平裝。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3367037/hong-kong-roll-out-plain-cigarette-packs-march-full-enforcement-december",
-          "text_en": "A 2023 CUHK study found 79.8% of smokers considered plain packs less appealing. An Australian study found quit attempts rose from 20.2% to 26.6% within a year. Hong Kong smoking prevalence fell from 9.1% in 2023 to 8.5% in 2025, short of the 7.8% target. These are distinct findings and do not establish a local effect from rules due in 2027."
+          "text_en": "A 2023 CUHK study found 79.8% of smokers considered plain packs less appealing. An Australian study found quit attempts rose from 20.2% to 26.6% within a year. Hong Kong smoking prevalence fell from 9.1% in 2023 to 8.5% in 2025, short of the 7.8% target. These are distinct findings and do not establish a local effect from rules due in 2027.",
+          "use": "理據 2｜引用吸煙率 8.5% 未達 7.8% 目標及中大觀感研究，論證加推控煙措施必要"
         }
       ],
       "sampleOutline": {
@@ -4313,7 +4466,8 @@
         {
           "text": "截至2026年4月30日，醫管局已為逾1,500名在私家醫院出生的嬰兒提供篩查；截至同年5月，六間私家醫院已開展服務。香港兒童醫院設專線供私家醫院查詢及轉介確診個案。",
           "url": "https://www.info.gov.hk/gia/general/202606/03/P2026060300509.htm",
-          "text_en": "By 30 April 2026 the Hospital Authority had screened more than 1,500 babies born in private hospitals. By May, six private hospitals had started offering screening. Hong Kong Children's Hospital provides a hotline for enquiries and referrals of confirmed cases."
+          "text_en": "By 30 April 2026 the Hospital Authority had screened more than 1,500 babies born in private hospitals. By May, six private hospitals had started offering screening. Hong Kong Children's Hospital provides a hotline for enquiries and referrals of confirmed cases.",
+          "use": "理據 1｜以逾 1,500 名私院嬰兒受惠及六間私院開展佐證擴大可及性；理據 2｜以兒童醫院專線縮短確診轉介時間"
         }
       ],
       "sample_answer": "本人支持分階段把初生嬰兒罕見病篩查擴至更多私家醫院，但須以及時覆檢和家庭支援為條件。擴展可減少出生地點對檢測機會的影響；若專科跟進不足，家庭在收到異常結果後仍要長時間等候。\n\n首先，擴展計劃可減少出生地點對篩查機會的影響。醫務衞生局向立法會交代，截至二○二六年四月三十日，醫管局已為逾一千五百名在私家醫院出生的嬰兒提供篩查，當時未有篩查出確診個案。這個數字顯示跨院合作已可提供服務，但它只反映受檢人數，不能用來推算私院出生嬰兒的整體覆蓋率。若更多私家醫院能在產前或出院前向合資格家庭解說及安排採樣，家長便較少需要自行尋找服務，有需要的嬰兒也較有機會及早得到進一步評估。\n\n其次，篩查的價值取決於結果能否轉化為及時跟進。立法會答覆指出，香港兒童醫院設有指定熱線，供私家醫院查詢及轉介確診個案。這提供了跨院聯絡渠道，但發現異常至確診之間仍須有人負責通知、安排覆檢和追蹤結果。若出生醫院只通知家長自行求診，家長可能因不清楚異常的意義或下一步安排而延誤跟進。故擴展前應由各院確認交接責任，並讓家長知道由誰聯絡、何時應接獲通知，以及有疑問時可找誰。\n\n誠然，擴展服務會增加採樣、化驗和解說工作，部分家庭亦可能因初步異常結果而焦慮。單看受檢人數增加，無法判斷計劃是否值得加快。若化驗室和專科團隊能接收新增個案，並由受訓人員向家長解釋篩查結果仍須確認，這些風險便有機會減輕。相反，若覆檢延誤持續或轉介後欠缺跟進，政府應先補充人手或改善流程，再接納更多醫院加入。\n\n為使擴展惠及嬰兒及家庭，本人建議三項措施。一、由醫管局與參與私家醫院訂明採樣、送檢、異常結果通知及轉介的責任，指定聯絡人確認個案已獲接收。二、在篩查前以淺白語言交代檢測涵蓋哪些疾病、異常結果與確診的分別，以及後續安排。為等候覆檢的家庭提供聯絡渠道，並按需要為確診家庭安排輔導及社福轉介。三、定期檢視合資格嬰兒的篩查覆蓋率、從異常結果到通知及覆檢的時間、覆檢完成率和專科跟進時間。若某一環節反覆延誤，應先找出原因、調配資源，再決定下一階段的擴展規模。\n\n綜上，本人支持分階段加快擴展計劃。新增篩查名額應與及時覆檢、專科跟進及家庭支援同步，讓及早發現的機會真正轉化為及早獲得照顧。",
@@ -4407,17 +4561,20 @@
         {
           "text": "據《南華早報》2026年10月26日報道，自10月1日起廢紙轉交屯門環保園洲至紙業紙漿廠處理（最終年產能50萬至72萬公噸），10月起出口配額降至零，2020年底起發放的每月補貼亦結束。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3372130/how-will-hong-kongs-cardboard-scavengers-survive-prices-drop-after-new-policy",
-          "text_en": "The South China Morning Post reported on 26 October 2026 that waste paper went to the EcoPark pulp mill in Tuen Mun from 1 October. Eventual annual capacity was put at 500,000–720,000 tonnes. The export quota fell to zero in October, and monthly subsidies paid since late 2020 ended."
+          "text_en": "The South China Morning Post reported on 26 October 2026 that waste paper went to the EcoPark pulp mill in Tuen Mun from 1 October. Eventual annual capacity was put at 500,000–720,000 tonnes. The export quota fell to zero in October, and monthly subsidies paid since late 2020 ended.",
+          "use": "理據 1｜說明出口配額降零並轉交屯門紙漿廠處理，論證建立本地消納能力減少外銷依賴"
         },
         {
           "text": "報道指環保署規定前線最低價每公斤0.65元、廠方向回收商收購不少於每公噸1,295.51港元；有收集者稱僅收到每公斤0.5至0.6元（一人日賺約30港元），有打包廠稱本月收紙量跌最多四成、蝕約25萬港元並裁減5人。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3372130/how-will-hong-kongs-cardboard-scavengers-survive-prices-drop-after-new-policy",
-          "text_en": "The report said the Environmental Protection Department set a frontline minimum of HK$0.65 per kilogram and a mill purchase price of at least HK$1,295.51 per tonne from recyclers. Some collectors reported receiving HK$0.50–0.60 per kilogram, with one saying they earned about HK$30 a day. One baling plant reported up to 40% lower collection for the month, a loss of around HK$250,000 and five job cuts."
+          "text_en": "The report said the Environmental Protection Department set a frontline minimum of HK$0.65 per kilogram and a mill purchase price of at least HK$1,295.51 per tonne from recyclers. Some collectors reported receiving HK$0.50–0.60 per kilogram, with one saying they earned about HK$30 a day. One baling plant reported up to 40% lower collection for the month, a loss of around HK$250,000 and five job cuts.",
+          "use": "反駁｜對比環保署 0.65 元最低價與前線實收 0.5–0.6 元落差，論證價格傳導須防中間扣減"
         },
         {
           "text": "環保署指1月至9月回收逾41萬公噸，與去年相若，原有3億港元現用於支付紙漿廠服務費；報道圖表載述回收廢紙量為2014年947,900公噸、2020年450,000公噸及2024年586,100公噸。",
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3372130/how-will-hong-kongs-cardboard-scavengers-survive-prices-drop-after-new-policy",
-          "text_en": "The department said more than 410,000 tonnes were collected from January to September, similar to the previous year, and HK$300 million in existing funds was redirected to mill service fees. The report charted 947,900 tonnes in 2014, 450,000 in 2020 and 586,100 in 2024."
+          "text_en": "The department said more than 410,000 tonnes were collected from January to September, similar to the previous year, and HK$300 million in existing funds was redirected to mill service fees. The report charted 947,900 tonnes in 2014, 450,000 in 2020 and 586,100 in 2024.",
+          "use": "理據 2｜引用 3 億元轉作服務費及近年回收量變化，支持以實際回收量與底價執行檢討"
         }
       ],
       "sampleOutline": {
@@ -4521,7 +4678,8 @@
         {
           "text": "發展局調查發現施工、監督及驗收有不足。建築署已加強檢驗程序；紀律處分須經相關程序決定。",
           "url": "https://www.info.gov.hk/gia/general/202611/13/P2026111300247.htm",
-          "text_en": "The Development Bureau investigation identified shortcomings in construction, supervision and acceptance checks. The Architectural Services Department strengthened inspection procedures. Any disciplinary action is subject to the relevant procedures."
+          "text_en": "The Development Bureau investigation identified shortcomings in construction, supervision and acceptance checks. The Architectural Services Department strengthened inspection procedures. Any disciplinary action is subject to the relevant procedures.",
+          "use": "理據 1｜以瑪麗醫院升降機調查揭示監督及驗收不足，論證施工與獨立驗收必須分開留證"
         }
       ],
       "sample_answer": "本人支持醫院及同類公共工程的關鍵設備，在交付前作風險為本的獨立覆驗及限時通報，但只暫停有缺陷的設備，不重做所有測試。獨立核對可在啟用前發現遺漏；若每項測試都重做，病人及員工等候交付的時間會被拉長。\n\n首先，發展局調查瑪麗醫院新臨床大樓升降機，發現井道及導軌有偏差，施工監督及驗收亦有不足。這是因為驗收沒有把關鍵偏差擋在交付之前，而不是醫院啟用後才首次發現問題。所以病人及員工在使用該等升降機時面對安全風險。因此，對關鍵設備作獨立覆驗，有助在交付前發現遺漏。建築署已加強檢驗程序；紀律處分仍須經相關程序，本文不把調查寫成已經完成處分。調查亦沒有公布缺陷宗數，不能另作估算。\n\n其次，公共工程的責任分屬施工、監督及驗收，瑪麗醫院個案顯示三方面都有不足。這是因為若簽署紀錄沒有分開，日後無法辨認是哪一關放過井道或導軌偏差，而不是多開一次檢討會就能分清責任。留下測試及修復紀錄，使用機構才知道應向哪一方追查。所以獨立覆驗要連同分開簽署，而不是只增加一輪重複測試。因此，這是補上驗收缺口，不是取消原有的施工與監督責任，亦不能在沒有缺陷宗數時把個案寫成全港醫院設備失準。\n\n誠然，一律重做所有測試會拖延醫院交付並增加成本，病人及員工更遲使用新大樓；通報門檻不清，則會漏報或過度呈報。若由工程部門與使用機構在招標時訂明覆驗設備及安全門檻，只對影響安全或重要服務的缺陷限時通報，並暫停該設備交付直至獨立人員確認修復，及早發現重大缺陷的效益仍然值得爭取，故本人維持支持。\n\n為達到交付前發現重大缺陷，本人建議按風險覆驗，並作以下安排。一、由工程部門聯同醫院等使用機構，在招標時訂明關鍵設備及安全門檻，以處理通報門檻不清、漏報或過度呈報。二、為避免整項工程停擺，只暫停影響安全或重要服務的設備，由獨立人員確認修復後才交付該設備。三、於檢討時分開記錄施工、監督及驗收簽署，同時檢視重複缺陷、通報是否在時限內，以及修復時間。若漏報持續或交付被無關測試拖慢，先調整門檻及暫停範圍，再決定是否擴大覆驗；沒有公布缺陷宗數的項目，不作數量上的成敗判斷，只按安全門檻及修復時間檢討。\n\n綜上，本人支持對關鍵設備作風險為本的獨立覆驗及限時通報。下一步先訂明安全門檻並暫停有缺陷的設備，並以重複缺陷及修復時間，決定是否擴大。",
@@ -4612,7 +4770,8 @@
         {
           "text": "550是書面意見份數。加強抽查屬修訂建議，電子委任代表屬擬開發方案；電子投票及網上業主大會屬中長期研究。",
           "url": "https://www.info.gov.hk/gia/general/202611/09/P2026110900590.htm",
-          "text_en": "The figure of 550 counts written submissions. Stronger spot checks are proposed amendments, electronic proxy appointments are a system under consideration, and electronic voting and online owners' meetings are longer-term areas of study."
+          "text_en": "The figure of 550 counts written submissions. Stronger spot checks are proposed amendments, electronic proxy appointments are a system under consideration, and electronic voting and online owners' meetings are longer-term areas of study.",
+          "use": "理據 1｜區分電子委任（擬開發）與抽查（建議），論證數碼核實可防冒簽並便外地業主"
         }
       ],
       "sample_answer": "本人支持在大型維修表決試行電子委任代表，但須同時保留紙本、實體協助及外地核實。電子紀錄方便追查冒簽；不熟數碼工具的業主仍須有非電子渠道，以免失去參與。試行後按覆核結果決定是否擴展。\n\n首先，民青局就《建築物管理條例》修訂諮詢收到550份書面意見，並提出加強核查委任文書，以及開發電子委任代表。550是意見份數，不是業主參與率。這是因為電子紀錄改變了核對授權時間、重複提交及撤銷的門檻，而不是意見數量本身代表業主已經參與。所以法團在大型維修表決中可較早發現冒簽。因此，試行有助提高授權真確性。電子投票及網上業主大會仍屬中長期研究，今次只限擬開發的電子委任。\n\n其次，身處外地的業主往往不能親身出席業主大會。擬議電子委任改變的是提交及撤銷授權的渠道，讓他們不必只靠郵寄紙本或另找人代交。身分驗證及抽查是諮詢提出的修訂方向，用來核對授權是否由本人作出，兩種渠道都要通過，而不是只方便其中一種。所以外地業主較容易在大型維修表決前完成授權，亦可按同一規則撤銷。因此，試行有助他們參與，但範圍只是委任代表，不是改為網上業主大會或電子投票。\n\n誠然，欠缺設備或數碼能力的業主會難以使用電子渠道，表決時可能缺席；授權亦可能集中於少數代表，並有私隱外洩或帳戶被冒用的代價。若由民政總署協助法團保留紙本及實體協助，兩種渠道用同一套核查及撤銷規則，並限制資料存取，減少冒簽的效益仍然值得爭取，故本人維持支持。一人可持有的委任上限應另行評估，不宜在試行初段先定死。\n\n為達到減少冒簽並保持各類業主都能參與，本人建議只在大型維修表決分階段試行，並作以下安排。一、由民政總署聯同業主立案法團，先在大型維修工程表決試行電子委任，同時保留紙本、實體協助及外地核實，以處理不熟數碼工具及身處外地的業主。二、為避免授權集中、私隱外洩或帳戶冒用，兩種渠道須用同一核查及撤銷規則，限制個人資料存取，並設爭議覆核。三、於覆核時同時檢視有效參與、異常授權及處理時間，並分開點算兩種渠道。若紙本業主未能參與或異常授權上升，先調整協助及核查，再決定是否擴展；未見改善前，不把電子投票或網上業主大會提前實施。\n\n綜上，本人支持在保留紙本下試行電子委任代表。下一步先雙軌試行並統一核查，並以異常授權及紙本業主能否參與，決定是否擴展。",
@@ -4706,12 +4865,14 @@
         {
           "text": "據《南華早報》2026年11月10日報道，政府擬由2027年1月起給予公務員每年最多12小時家庭關顧假，每次1至4小時，涵蓋陪家人覆診、照顧患病親屬、子女學校活動及家庭突發事情。",
           "url": "https://www.scmp.com/news/hong-kong/politics/article/3373895/hong-kong-civil-servants-be-given-12-hours-family-care-leave-year",
-          "text_en": "The South China Morning Post reported on 10 November 2026 that the Government proposed up to 12 hours of annual family care leave for civil servants from January 2027, in blocks of one to four hours. Uses include accompanying a relative to a medical appointment, caring for an ill relative, attending a child's school activity and family emergencies."
+          "text_en": "The South China Morning Post reported on 10 November 2026 that the Government proposed up to 12 hours of annual family care leave for civil servants from January 2027, in blocks of one to four hours. Uses include accompanying a relative to a medical appointment, caring for an ill relative, attending a child's school activity and family emergencies.",
+          "use": "理據 1｜說明每年 12 小時、每次 1 至 4 小時安排，貼合覆診與突發照顧需求並助挽留人才"
         },
         {
           "text": "報道指申請一般提供理由即可，僅於合理懷疑濫用時要求證明文件；措施仍須諮詢職方，且並非私營機構僱員的法定假期。",
           "url": "https://www.scmp.com/news/hong-kong/politics/article/3373895/hong-kong-civil-servants-be-given-12-hours-family-care-leave-year",
-          "text_en": "Under the reported proposal, applicants would generally give a reason, with documentation required on reasonable suspicion of abuse. The proposal was subject to staff consultation and did not create statutory leave for private-sector staff."
+          "text_en": "Under the reported proposal, applicants would generally give a reason, with documentation required on reasonable suspicion of abuse. The proposal was subject to staff consultation and did not create statutory leave for private-sector staff.",
+          "use": "理據 2｜指出一般僅須說明理由（仍須諮詢且非私企法定假），論證如何減輕行政文書負擔"
         }
       ],
       "sampleOutline": {
@@ -4819,12 +4980,14 @@
         {
           "text": "海帆道公園（油尖旺）2026-09-30 起開放，約 16 000 平方米（約 1.6 公頃）；含足球／籃排／健體／社區園圃／共融兒童遊樂及寵物共享。康文署",
           "url": "https://www.info.gov.hk/gia/general/202609/29/P2026092800303.htm",
-          "text_en": "Hoi Fai Road Park in Yau Tsim Mong opened on 30 September 2026. It covers about 16,000 square metres, or 1.6 hectares, with sports facilities, a community garden, inclusive play facilities and an area shared with pets."
+          "text_en": "Hoi Fai Road Park in Yau Tsim Mong opened on 30 September 2026. It covers about 16,000 square metres, or 1.6 hectares, with sports facilities, a community garden, inclusive play facilities and an area shared with pets.",
+          "use": "理據 1｜以海帆道公園 1.6 公頃分區共融為例，論證動靜分區提升高密度市區宜居度"
         },
         {
           "text": "前紅磡鐵路貨運碼頭約 1.8 公頃以約三年短期租約活化；逾半面積沿海公眾休憩；招標技術 70%／價格 30%，中標租金約 133 萬元。發展局",
           "url": "https://www.info.gov.hk/gia/general/202602/23/P2026022300541.htm",
-          "text_en": "The 1.8-hectare former Hung Hom railway freight pier is being revitalised through a short-term tenancy of around three years. More than half of the site is public waterfront space. Tender weighting was 70% technical and 30% price, with winning rent of about HK$1.33 million."
+          "text_en": "The 1.8-hectare former Hung Hom railway freight pier is being revitalised through a short-term tenancy of around three years. More than half of the site is public waterfront space. Tender weighting was 70% technical and 30% price, with winning rent of about HK$1.33 million.",
+          "use": "理據 2｜以紅磡貨運碼頭短租活化逾半沿海休憩為例，說明善用過渡期填補長遠規劃空窗"
         }
       ],
       "sampleOutline": {
@@ -4932,17 +5095,20 @@
         {
           "text": "據《南華早報》2026年8月31日報道，上訴庭駁回政府上訴，維持原訟庭2024年底撤銷環境保護署對土木工程拓展署環評的有條件批准。方案擬以9.5公頃興建12,000個公營房屋單位（原訂2029年）。以下僅據該則報道，未另核對判詞原文。",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3365863/hong-kong-government-loses-appeal-over-fanling-golf-course-housing-plan",
-          "text_en": "The South China Morning Post reported on 31 August 2026 that the Court of Appeal dismissed the Government's appeal, leaving in place the lower court's late-2024 decision to quash conditional approval of the environmental impact assessment. The proposal was for 12,000 public housing units on 9.5 hectares, originally targeted for 2029. This summary follows the report."
+          "text_en": "The South China Morning Post reported on 31 August 2026 that the Court of Appeal dismissed the Government's appeal, leaving in place the lower court's late-2024 decision to quash conditional approval of the environmental impact assessment. The proposal was for 12,000 public housing units on 9.5 hectares, originally targeted for 2029. This summary follows the report.",
+          "use": "理據 1｜釐清 9.5 公頃原擬建 12,000 伙，論證保留研究選項對紓緩公屋輪候具公共價值"
         },
         {
           "text": "2023年9月收回32公頃；整個高球場172公頃，球會管理140公頃。9.5公頃、32公頃、172公頃及140公頃是報道分開列出的範圍，此處不把它們寫成同一幅土地。9.5公頃可能須重新諮詢，不是已完成的諮詢，也不是已確定的重新批核。報道沒有新的落成年份。",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3365863/hong-kong-government-loses-appeal-over-fanling-golf-course-housing-plan",
-          "text_en": "In September 2023, the Government took back 32 hectares. The full golf course covers 172 hectares, with 140 hectares managed by the club. The 9.5-hectare development site may require fresh consultation. The report gave no revised completion year."
+          "text_en": "In September 2023, the Government took back 32 hectares. The full golf course covers 172 hectares, with 140 hectares managed by the club. The 9.5-hectare development site may require fresh consultation. The report gave no revised completion year.",
+          "use": "理據 2｜說明上訴庭維持撤銷環評批准及範圍區分，論證先補齊評估再推進免批後再推翻"
         },
         {
           "text": "法院指出：補充生態及水文資料未再諮詢、條件不確定而需要大幅改動布局、古蹟與古樹名木評估不足。法院不接納2023年6月《環境影響評估條例》門檻由20公頃／10萬人口改至50公頃、因而令訴訟失去實際意義的論點。本案不應寫成適用於所有房屋項目的一般法律結論。",
           "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3365863/hong-kong-government-loses-appeal-over-fanling-golf-course-housing-plan",
-          "text_en": "The court identified lack of consultation on supplementary ecological and hydrological material, uncertain conditions requiring major layout changes, and inadequate assessment of heritage monuments and valuable trees. It rejected the argument that a June 2023 change to the environmental assessment threshold, from 20 hectares or 100,000 people to 50 hectares, made the case academic."
+          "text_en": "The court identified lack of consultation on supplementary ecological and hydrological material, uncertain conditions requiring major layout changes, and inadequate assessment of heritage monuments and valuable trees. It rejected the argument that a June 2023 change to the environmental assessment threshold, from 20 hectares or 100,000 people to 50 hectares, made the case academic.",
+          "use": "建議｜點出門檻改至 50 公頃未令本案完結，建議把生態水文及古蹟評估落實於設計布局"
         }
       ],
       "sampleOutline": {
@@ -5048,12 +5214,14 @@
         {
           "text": "據《南華早報》2026年10月29日報道，文體旅局與旅發局檢視縮減方案後認為無迫切需要推行山頂燈光計劃；局長羅淑佩表示現階段不會推行，因尚未啟用，開支有限。",
           "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3372608/hong-kong-scraps-lighting-attraction-peak-after-public-outcry",
-          "text_en": "The South China Morning Post reported on 29 October 2026 that the culture and tourism bureau and Tourism Board saw no pressing need to proceed with the scaled-back Peak lighting plan. The Secretary said the plan would be shelved at that stage, with limited spending because it had yet to start."
+          "text_en": "The South China Morning Post reported on 29 October 2026 that the culture and tourism bureau and Tourism Board saw no pressing need to proceed with the scaled-back Peak lighting plan. The Secretary said the plan would be shelved at that stage, with limited spending because it had yet to start.",
+          "use": "理據 1｜說明計劃未啟用即止損擱置，論證聽取地區反對後及時調整能避免浪費公帑"
         },
         {
           "text": "報道載述原計劃於盧吉道及夏力道試行12個月、每晚7時至10時亮燈；反對聲後曾縮減為地點由10個減至7個、樹上燈由52減至24、展期至2027年2月底。",
           "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3372608/hong-kong-scraps-lighting-attraction-peak-after-public-outcry",
-          "text_en": "The report said the original 12-month trial on Lugard Road and Harlech Road would run from 7 pm to 10 pm nightly. The revised plan reduced sites from 10 to seven and tree lights from 52 to 24, and would run to the end of February 2027."
+          "text_en": "The report said the original 12-month trial on Lugard Road and Harlech Road would run from 7 pm to 10 pm nightly. The revised plan reduced sites from 10 to seven and tree lights from 52 to 24, and would run to the end of February 2027.",
+          "use": "理據 2｜對比縮至 7 點 24 盞仍難解自然夜色衝突，論證旅遊項目須切合選址環境特質"
         }
       ],
       "sampleOutline": {
@@ -5158,12 +5326,14 @@
         {
           "text": "據《南華早報》2026年11月9日報道，由2027年起，立法會議員提出無立法效力議案時須提交研究結果及建議。",
           "url": "https://www.scmp.com/news/hong-kong/politics/article/3373777/evidence-based-legco-require-research-lawmakers-raising-non-binding-motions",
-          "text_en": "The South China Morning Post reported on 9 November 2026 that, from 2027, Legislative Council members moving non-binding motions would have to submit research findings and recommendations."
+          "text_en": "The South China Morning Post reported on 9 November 2026 that, from 2027, Legislative Council members moving non-binding motions would have to submit research findings and recommendations.",
+          "use": "理據 1｜引用 2027 年起須附研究及建議規定，論證可提升循證議政並減少空泛口號"
         },
         {
           "text": "無立法效力議案本身不會改變法律，而該項新規定亦不要求政府必須採納議員提出的建議。",
           "url": "https://www.scmp.com/news/hong-kong/politics/article/3373777/evidence-based-legco-require-research-lawmakers-raising-non-binding-motions",
-          "text_en": "Non-binding motions do not change the law, and the submission requirement does not oblige the Government to adopt members' recommendations."
+          "text_en": "Non-binding motions do not change the law, and the submission requirement does not oblige the Government to adopt members' recommendations.",
+          "use": "理據 2｜點出議案不改法律亦不強制採納，論證須配套公開追蹤政府採納與否及原因"
         }
       ],
       "sampleOutline": {
@@ -5268,12 +5438,14 @@
         {
           "text": "有獎營運一般須先有公眾娛樂場所牌照，再領有獎娛樂遊戲牌照。這是現行的一般牌照次序，不是二○二六年五月十一日才新增的法例。",
           "url": "https://www.info.gov.hk/gia/general/202604/29/P2026042900438.htm",
-          "text_en": "Prize-game operators generally need a Place of Public Entertainment Licence before applying for an Amusements with Prizes Licence."
+          "text_en": "Prize-game operators generally need a Place of Public Entertainment Licence before applying for an Amusements with Prizes Licence.",
+          "use": "理據 1｜釐清雙牌照屬現行一般次序（非新法），論證分開審批場地安全與有獎遊戲的合理性"
         },
         {
           "text": "加強規管列入2026年5月11日民政事務委員會會議議程，屬立法建議，不是已生效的新法例。",
           "url": "https://www.legco.gov.hk/yr2026/chinese/panels/ha/agenda/ha20260511.htm",
-          "text_en": "Tighter regulation appeared on the 11 May 2026 agenda of the Legislative Council Panel on Home Affairs as a legislative proposal."
+          "text_en": "Tighter regulation appeared on the 11 May 2026 agenda of the Legislative Council Panel on Home Affairs as a legislative proposal.",
+          "use": "理據 2｜以列入 2026 年 5 月委員會議程為證，說明當局已推進立法研究而非缺乏跟進"
         }
       ],
       "sampleOutline": {
