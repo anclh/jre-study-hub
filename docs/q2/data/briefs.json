@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-11-27",
-    "source": "Obsidian 04-Policy-Bank/Policy bank.md · + Policy Bank 2026-11-02 EnsembleTX / 華富邨 · + 2026-11-03 ai-governance · + Policy Bank 2026-11-17 SCMP Jun–Nov 7 themes & 北環綫／樓宇維修 · + Policy Bank 2026-11-18 SCMP Jul–Oct 5 themes（簡樸房寬限期／冷靜期／公院收費／大學居港規定／綜援轉職獎勵） · + Policy Bank 2026-11-18 SCMP Batch 2（私營醫療收費透明度／外傭最低工資／煙盒平裝／粉嶺高球環評上訴／預設醫療指示及醫健通） · + 2026-11-25 Q2：公營醫療改革／學童心理健康／送遞員工傷／彈珠機／樂齡科技／廚餘收集（只用指定政府事實） · + 2026-11-26 Q2：個人資料收集、保存期限與外判問責 · + 2026-11-26 Q2：AI 詐騙與網上內容監管／低空經濟與無人機物流 · + 2026-11-27 Q2：宏福苑火災後樓宇安全／送遞員工傷補償草案／網約車發牌",
+    "updated": "2026-12-03",
+    "source": "Obsidian 04-Policy-Bank/Policy bank.md · + Policy Bank 2026-11-02 EnsembleTX / 華富邨 · + 2026-11-03 ai-governance · + Policy Bank 2026-11-17 SCMP Jun–Nov 7 themes & 北環綫／樓宇維修 · + Policy Bank 2026-11-18 SCMP Jul–Oct 5 themes（簡樸房寬限期／冷靜期／公院收費／大學居港規定／綜援轉職獎勵） · + Policy Bank 2026-11-18 SCMP Batch 2（私營醫療收費透明度／外傭最低工資／煙盒平裝／粉嶺高球環評上訴／預設醫療指示及醫健通） · + 2026-11-25 Q2：公營醫療改革／學童心理健康／送遞員工傷／彈珠機／樂齡科技／廚餘收集（只用指定政府事實） · + 2026-11-26 Q2：個人資料收集、保存期限與外判問責 · + 2026-11-26 Q2：AI 詐騙與網上內容監管／低空經濟與無人機物流 · + 2026-11-27 Q2：宏福苑火災後樓宇安全／送遞員工傷補償草案／網約車發牌 · + 2026-12-03 Q2：網購過度包裝與便利回收（P2026120200412／P2026120200414）",
     "title_zh": "JRE 中文題政策題庫",
     "title_en": "JRE Chinese Q2 policy briefs",
-    "count": 46
+    "count": 47
   },
   "briefs": [
     {
@@ -5212,6 +5212,128 @@
         "rebuttal": "上限或令繁忙時段或偏遠地區更難叫車；若道路可承受而持續供不應求，可據分區數據調整上限。",
         "recommendation": "運輸署定期公布分區候車、未能配對率、繁忙路段車流及的士候車時間，按服務缺口與承載力檢討證量。",
         "closing": "支持初期維持一萬上限，首要是依分區服務及道路數據檢討。"
+      }
+    },
+    {
+      "id": "ecommerce-packaging-recycling",
+      "n": 47,
+      "title_zh": "網購過度包裝與便利回收",
+      "title": "網購過度包裝與便利回收",
+      "title_en": "E-commerce excessive packaging & convenient recycling",
+      "heading": "E-commerce excessive packaging & convenient recycling · 網購過度包裝與便利回收",
+      "theme_ids": [
+        "environment-climate",
+        "transport-logistics"
+      ],
+      "prompt": "政府應如何處理網購過度包裝及提升包裝物料回收成效？請分析源頭規管與便利回收的作用、實施限制，並提出建議。請用中文作答。",
+      "memory": {
+        "stance": "主張源頭減量、便利回收與下游出路三線並行，反對把立法規管與自願回收割裂為非此即彼。",
+        "arguments": [
+          "源頭包裝設計與適配尺寸可直接減少廢物及後續運輸處理成本（約章2025年3月推出，148企約3,000點，2025–26年度跨行業減用約13,000噸包裝）。",
+          "取件即場回收降低時間、空間與分類摩擦（2026年3月自提點回收8點增至22點、6企、截至10月約49公噸），回應消委會少於半數受訪者對回收成效有信心的痛點。"
+        ],
+        "rebuttal": "貨損保護、跨境賣家合規成本及小店儲存負擔屬實；應按易碎風險分類、設分階段試行／過渡期，並由物流定時清運及提供統一指引，避免一刀切。",
+        "recommendation": "環保署聯同平台物流商擴展高取件量自提點即場回收並定時清運；公開回收物料最終去向；借鑑內地2026年7月快遞包裝國標研香港分階段立法可行性；追蹤每包裹用量、實際重用／再造量、污染率、貨損率及每噸成本。",
+        "closing": "源頭減量、便利回收與下游出路須同步推進，方能務實減廢。"
+      },
+      "pros": [
+        "源頭包裝設計與適配尺寸（減空箱、減多層填充）能從根本減少包裝廢物產生，並降低物流體積與後續廢物處理成本。",
+        "在網購自提點推行即場拆箱回收，可消除市民帶回家存放、再出門分類的時間與空間摩擦，提升潔淨包裝物料回收率。"
+      ],
+      "cons": [
+        "過度壓縮包裝可能增加易碎或精密貨品的運輸損壞與退換風險，且跨境電商賣家及中小商戶面對不同地區標準時或承受額外合規與採購成本。",
+        "社區小店及自提點空間有限，若缺乏定時清運機制，即場回收容易造成堆積；同時若下游去向不透明，市民亦難以建立回收信心。"
+      ],
+      "stance": "本人主張以「源頭減量、便利回收與下游出路」三線並行處理網購過度包裝問題，既透過包裝優化與研究分階段規管從源頭減廢，亦藉擴展高流量取件點即場回收及公開物料去向提升實效，而非將源頭立法與便利回收視作互相取代的二選一。",
+      "stance_points": [
+        "源頭減量減少「產生量」，便利回收提高「回收率」，下游透明建立「公眾信心」，三者互為補位而非互相排斥。",
+        "規管與試行必須兼顧貨損保護、跨境賣家合規成本及前線自提點儲存容量，宜採風險分類與分階段過渡。"
+      ],
+      "measures": [
+        "擴展高流量即場回收及定時清運：環保署聯同主要網購平台及物流商擴大自提點即場回收網絡，優先覆蓋高取件量地點，並安排物流商定時清運，紓緩小店儲存空間壓力（研習建議，非政府承諾）。",
+        "公開回收最終去向提升信心：定期公布自提點回收物料的實際重用與再造去向，回應市民對「回收後是否真正再造」的疑慮（研習建議，非政府承諾）。",
+        "按風險分類研究對接國標：借鑑內地 2026 年 7 月實施的快遞包裝國家標準，與業界研究香港分階段立法或強制指引的可行性，按貨品易碎風險分類豁免並設過渡期，兼顧貨損保護與跨境賣家合規成本（研習建議，非政府承諾）。",
+        "五項實證指標檢討：以每包裹包裝用量、實際重用／再造量、回收物污染率、貨損率及每噸處理成本作定期檢視，避免以空洞目標取代實務評估（研習建議，非政府承諾）。"
+      ],
+      "facts": [
+        {
+          "text": "政府於 2026 年 3 月推出網購自提點即場回收試點，參與回收點由最初 8 個增至 22 個，涉及 6 間企業；截至 2026 年 10 月共收集約 49 公噸包裝物料（屬網購自提點專項實測）。",
+          "text_en": "In March 2026, the Government launched on-site packaging recycling at online-shopping pick-up points, expanding from 8 to 22 points across 6 enterprises and collecting about 49 tonnes by October 2026.",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm"
+        },
+        {
+          "text": "政府於 2025 年 3 月推出《減少使用包裝約章》，截至 2026 年 10 月已有 148 間企業、約 3,000 個服務／零售點參與，2025–26 年度減用約 13,000 噸包裝（須注意此為約章跨行業整體減量成果，並非純網購回收量）。",
+          "text_en": "Launched in March 2025, the Charter on Reduction of Packaging attracted 148 enterprises and around 3,000 service/retail outlets by October 2026, reducing about 13,000 tonnes of packaging in 2025–26 (a cross-sector Charter figure, not e-commerce recycling volume alone).",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm"
+        },
+        {
+          "text": "政府表示將借鑑內地於 2026 年 7 月實施的快遞包裝國家標準，與業界研究在香港立法規管包裝的可行性（香港現階段尚未實施相關立法）。",
+          "text_en": "The Government stated it will draw reference from the Mainland's national express packaging standards implemented in July 2026 and study with the trade the feasibility of legislation in Hong Kong (not yet legislated in HK).",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200414.htm"
+        },
+        {
+          "text": "官方公報引述消費者委員會調查指出，少於半數受訪者對現時包裝回收成效有信心；另有觀察指青年親身回收較少可能涉及家務分工，並不等同環保意識低。",
+          "text_en": "The press release notes a Consumer Council survey finding that fewer than half of respondents were confident in current packaging recycling effectiveness, and observes that lower direct youth participation may reflect household division of labour rather than low environmental awareness.",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm"
+        }
+      ],
+      "sampleOutline": {
+        "stance": "本人主張以「源頭減量、便利回收與下游出路」三線並行處理網購過度包裝問題，既透過包裝優化與研究分階段規管從源頭減廢，亦藉擴展自提點即場回收及公開物料去向提升實效。",
+        "arguments": [
+          "源頭包裝設計與適配尺寸能直接減少物料浪費及運輸處理成本；《減少使用包裝約章》2025年3月推出以來已有148間企業及約3,000個點參與，2025–26年度跨行業減用約13,000噸包裝，證明源頭減量具實質空間。",
+          "取件即場回收可大幅降低市民的時間、空間與分類摩擦；2026年3月自提點回收由8點增至22點並收集約49公噸，配合公開下游去向，正好回應消委會調查指少於半數受訪者對回收成效有信心的痛點。"
+        ],
+        "rebuttal": "誠然，反對全面規管者憂慮過度減包會增加貨損風險、推高跨境賣家合規成本及加重小店儲存負擔（而青年較少親身回收亦多涉家務分工而非意識低落）。然而透過按貨品易碎度風險分類、設分階段過渡期及由物流商定時清運，便可在保護貨品與控制成本下穩步減廢。",
+        "recommendations": [
+          "環保署聯同平台及物流商優先在高取件量自提點擴展即場回收並定時清運，減輕小店儲物負擔，同時公開回收物料最終去向與再造比例。",
+          "借鑑內地2026年7月實施的快遞包裝國標，按貨品風險分類與業界研究香港分階段立法可行性及統一指引，並以每包裹用量、實際重用／再造量、污染率、貨損率及每噸成本五項指標檢討。"
+        ],
+        "closing": "唯有源頭減量、便利回收與下游出路三線並行，方能在不增加無謂貨損與前線負擔下切實提升網購包裝減廢與回收成效。"
+      },
+      "sample_answer": "處理網購過度包裝與提升回收成效，不應把「源頭規管」與「便利回收」視作非此即彼的二選一；本人主張以「源頭減量、便利回收與下游出路」三線並行，方能務實減少廢物並建立公眾信心。\n\n首先，從源頭改善包裝設計與適配尺寸，是減少廢物產生及運輸處理成本的根本途徑。網購包裹常見「大箱裝細貨」及多層填充物，不僅消耗物料，亦增加倉儲與運輸體積。政府於二〇二五年三月推出的《減少使用包裝約章》至二〇二六年十月已獲一百四十八間企業、約三千個服務或零售點參與，在二〇二五至二六年度跨行業整體減用約一萬三千噸包裝。雖然該數字屬約章跨行業整體成果而非純網購回收量，但足以說明透過設計優化與減少冗餘包裝，源頭減量具可觀空間；政府進一步借鑑內地於二〇二六年七月實施的快遞包裝國家標準並與業界研究香港立法可行性，亦有助為尚未立法的本地市場提供長遠規範基礎。\n\n其次，在取件末端提供便利回收，能直接消除市民日常回收的時間、空間與分類摩擦。一般市民拆封網購包裹後，往往因家中缺乏儲物空間或嫌另行送往回收站費時而直接棄置；消費者委員會調查亦顯示，少於半數受訪者對現時包裝回收成效有信心。政府自二〇二六年三月起推行自提點即場回收，參與網點已由八個增至二十二個，涵蓋六間企業，截至同年十月收集約四十九公噸包裝物料，證明「取件即拆、即場回收」能把回收嵌入市民原有動線。值得補充的是，青年較少親身參與回收往往與家務分工有關，並不等同環保意識低，因此把回收點設於高頻率的網購自提點，反而更能接觸不同年齡層的消費者。\n\n誠然，業界與商戶對加強規管與擴展回收亦有實務顧慮，包括過度精簡包裝可能引致易碎品貨損、跨境賣家面對各地標準差異的合規成本，以及社區小店充當自提點時缺乏空間存放回收物料。然而，這些限制可透過制度設計有效緩解：其一，源頭規範應按貨品易碎風險分類並設分階段試行與過渡期，而非一刀切禁止保護物料；其二，透過物流商定時清運及提供統一分類指引，可避免回收箱長期佔用小店面積，把前線營運負擔降至可控水平。\n\n為落實三線並行，本人提出三項研習建議（非政府承諾）。第一，環境保護署聯同主要網購平台及物流商擴大自提點即場回收網絡，優先覆蓋高取件量地點，並由物流商安排定時清運，解決小店儲存樽頸。第二，定期公開回收物料的最終去向及實際重用或再造情況，提升透明度以扭轉市民信心不足的觀感。第三，在現行約章基礎上，借鑑內地二〇二六年七月實施的快遞包裝國標，與業界研究分階段訂立香港包裝減量標準或立法的可行性，同時透過統一指引協助跨境與本地中小賣家過渡。檢討方面，建議追蹤每包裹包裝用量、實際重用／再造量、回收物污染率、貨損率及每噸處理成本五項實證指標，按數據動態調整步伐。\n\n總括而言，源頭減量減少廢物產生，便利回收接住未能避免的包裝，加上下游透明建立公眾信任，三者同步推進才能真正解決網購包裝問題。",
+      "sample_answer_en": "Tackling excessive e-commerce packaging and improving recycling outcomes should not be framed as an either-or choice between source regulation and convenient recycling. I advocate a three-pronged approach combining source reduction, convenient on-site recycling, and transparent downstream outlets.\n\nFirst, improving packaging design and right-sizing parcels at the source directly reduces waste generation as well as transport and disposal costs. Oversized boxes and multi-layer fillers waste materials and inflate logistics volume. Under the Charter on Reduction of Packaging launched in March 2025, 148 enterprises and around 3,000 service or retail outlets had joined by October 2026, cutting about 13,000 tonnes of packaging in 2025–26. While this is a cross-sector Charter figure rather than e-commerce recycling volume alone, it shows substantial room for upstream reduction. Drawing reference from the Mainland's national express packaging standards implemented in July 2026 to study legislative feasibility in Hong Kong—where legislation is not yet in place—can further anchor long-term industry standards.\n\nSecond, convenient recycling at parcel pick-up points lowers time, space, and sorting friction for consumers. Many shoppers discard packaging because storing boxes at home or making a separate trip to a recycling station is inconvenient. A Consumer Council survey cited by the Government also found that fewer than half of respondents were confident in current packaging recycling effectiveness. Since March 2026, on-site recycling at pick-up points has grown from 8 to 22 locations across 6 enterprises, collecting about 49 tonnes by October 2026. Notably, lower direct youth participation in recycling often reflects household division of labour rather than low environmental awareness, so embedding bins into everyday pick-up routines is a practical way to reach all users.\n\nAdmittedly, stakeholders raise valid concerns over cargo damage to fragile goods, compliance costs for cross-border sellers, and storage constraints at small pick-up shops. These limits can be managed without abandoning reform: classify packaging rules by item fragility with phased trials and transition periods rather than blanket cuts, and pair clear sorting guidelines with scheduled collection by logistics operators so small shops do not become bottlenecks.\n\nThree study recommendations are proposed (not government commitments). First, the Environmental Protection Department should work with e-commerce platforms and logistics operators to expand on-site recycling at high-volume pick-up points with scheduled collection. Second, publish the final downstream destination and actual reuse or recycling outcomes of collected materials to rebuild public trust. Third, study phased standards or legislative feasibility with the trade by referencing the Mainland's July 2026 national standards while giving cross-border and small sellers practical guidance. Progress should be tracked using five empirical indicators—packaging used per parcel, actual reuse/recycling volume, contamination rate, cargo damage rate, and cost per tonne—without inventing arbitrary targets.\n\nIn conclusion, aligning source reduction, convenient on-site recycling, and transparent downstream outlets is the most practical way to curb e-commerce packaging waste without shifting undue costs onto businesses or consumers.",
+      "sample_note": "五步範文（2026-12-03）：立場、兩段理據、反駁、建議、短結。事實核對自 2026-12-02 政府新聞公報（P2026120200412／P2026120200414）：自提點即場回收（2026年3月、8→22點、6企、截至10月約49公噸）、減包裝約章（2025年3月、148企約3,000點、2025–26年度跨行業減用約13,000噸）、借鑑內地2026年7月國標研究香港立法可行性（香港未實施）及消委會少於半數有信心；建議標明為研習建議，非政府承諾。",
+      "vocab_phrases": {
+        "terms": [
+          {
+            "zh": "過度包裝",
+            "en": "excessive packaging"
+          },
+          {
+            "zh": "源頭減量",
+            "en": "source reduction"
+          },
+          {
+            "zh": "自提點即場回收",
+            "en": "on-site recycling"
+          },
+          {
+            "zh": "合規成本",
+            "en": "compliance costs"
+          },
+          {
+            "zh": "跨境協調",
+            "en": "cross-border coordination"
+          },
+          {
+            "zh": "適配尺寸／風險分類",
+            "en": "right-sizing & risk-based classification"
+          }
+        ],
+        "phrases": [
+          {
+            "zh": "處理網購過度包裝須以「源頭減量、便利回收與下游出路」三線並行，而非將源頭規管與便利回收視為互相取代的二選一。",
+            "en": "Addressing excessive e-commerce packaging requires source reduction, convenient recycling, and transparent downstream outlets in parallel rather than treating regulation and recycling as mutually exclusive."
+          },
+          {
+            "zh": "透過風險分類、分階段過渡期及物流定時清運，可在控制貨損與合規成本的同時，紓緩社區自提點的儲存負擔。",
+            "en": "Risk-based classification, phased transition periods, and scheduled logistics collection help contain cargo-damage and compliance costs while easing storage pressure on small pick-up shops."
+          }
+        ]
+      },
+      "key_measure": {
+        "index": 0,
+        "text_en": "Work with e-commerce platforms and logistics operators to expand on-site recycling at high-volume pick-up points with scheduled collection, publish downstream recycling outcomes, and study phased standards referencing the Mainland's July 2026 express packaging standards."
       }
     }
   ],
