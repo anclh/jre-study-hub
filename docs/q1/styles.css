@@ -732,6 +732,11 @@
   padding-top: var(--space-3);
   border-top: 1px solid var(--line);
 }
+#panel-tips .tips-details {
+  margin-top: var(--space-3);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--line);
+}
 #panel-tips details + details { margin-top: var(--space-2); }
 #panel-tips details > summary {
   cursor: pointer;
