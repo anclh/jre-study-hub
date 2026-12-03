@@ -653,21 +653,20 @@
       "memory": {
         "stance": "反對立即全面恢復垃圾收費，支持以收費作後備工具，先完善回收基建與減廢習慣再分階段重啟。",
         "arguments": [
-          "都市固體廢物回收率由2021年約31%升至2024年約34%（總回收約202萬公噸，含廚餘約10.48萬公噸），增設近民居分類設施可降低回收門檻，邁向藍圖中期約55%回收率及人均棄置降40–45%目標。",
-          "2025年日均棄置仍約10,326公噸，在配套成熟處先行試點並保留收費作後備，能發揮「污染者自付」誘因同時減輕堆填壓力。"
+          "都市固體廢物回收率由2021年約31%升至2024年約34%（總回收約202萬公噸，含廚餘約10.48萬公噸），增設近民居分類設施可降低回收門檻，邁向《廢物藍圖2035》中期約55%回收率及人均棄置降40–45%目標。",
+          "2025年日均棄置仍約10,326公噸，反映現有網絡仍未足以大幅減堆填；由於收費屬暫停而非取消，在配套成熟處先行試點並保留收費作後備，能發揮「污染者自付」誘因。"
         ],
-        "rebuttal": "全面收費訊號雖強，但回收及執法未齊時硬推會加重基層及劏房壓力並誘發非法棄置；分區分段試行（類近11月30日報道電動滑板車先限指定單車徑）可先驗證成效。",
-        "recommendation": "環保署與房署先落實「一屋邨一廚餘桶」、智能回收箱約3,000套及廚餘智能桶約2,500個，由工商處先行試點配回收積分並對齊全民計碳；交通側配合《運輸策略藍圖》五年增約5,000個電動車快充，按區量度棄置量及非法棄置再定重啟次序。",
+        "rebuttal": "全面收費訊號雖強，但回收及執法未齊時硬推會加重基層及劏房壓力並誘發非法棄置；先在工商業及配套成熟屋邨分段試行，遠比一刀切強制穩妥可行。",
+        "recommendation": "環保署與房署先落實「一屋邨一廚餘桶」、智能回收箱約3,000套及廚餘智能桶約2,500個，由工商處先行試點配回收積分並對齊全民計碳；按區定期量度棄置量及非法棄置投訴再定分階段重啟次序。",
         "closing": "反對立即全面收費，先達回收基建覆蓋再分階段重啟。"
       },
       "n": 6,
-      "title_zh": "交通與環保（垃圾收費／綠色出行）",
-      "title": "交通與環保（垃圾收費／綠色出行）",
-      "title_en": "Transport / Environment",
-      "heading": "Transport / Environment · 交通與環保（垃圾收費／綠色出行）",
+      "title_zh": "減廢與回收（垃圾收費／資源循環）",
+      "title": "減廢與回收（垃圾收費／資源循環）",
+      "title_en": "Waste Reduction & Recycling",
+      "heading": "Waste Reduction & Recycling · 減廢與回收（垃圾收費／資源循環）",
       "theme_ids": [
-        "environment-climate",
-        "transport-logistics"
+        "environment-climate"
       ],
       "prompt": "有意見認為，政府應盡快全面恢復並強制實施都市固體廢物收費，以達致減廢目標。請分析利弊，表明立場，並提出建議。",
       "pros": [
@@ -688,24 +687,11 @@
       ],
       "measures": [
         "先達「一屋邨一廚餘桶」、智能回收箱約 3 000 套、廚餘智能桶約 2 500 等網絡；對齊全民計碳／《氣候行動藍圖 2050》宣傳口徑。",
-        "工商處先行收費試點，住宅後行；輔以回收積分。",
-        "交通側配合《運輸策略藍圖》：公交為本、綠化出行、電動車充電（五年快充約 5 000 個）。"
+        "工商處先行收費試點，住宅後行；輔以回收積分。"
       ],
       "facts": [
         {
-          "text": "綠色出行例子｜政府在 2025 年 7 月 30 日回覆立法會時表示，擬讓電動輔助單車在所有單車徑使用，其他合資格工具則限於合適路段。按工具類別、車徑闊度及與行人路交界的情況分級開放，可便利首尾程接駁鐵路站和巴士站，同時減低共用單車徑的碰撞風險。",
-          "url": "https://www.info.gov.hk/gia/general/202507/30/P2025073000231.htm",
-          "text_en": "On 30 July 2025, the Government told the Legislative Council it planned to allow pedal-assist bicycles on all cycle tracks and restrict other eligible devices to suitable stretches. Rules based on device type, track width and pedestrian crossings can support first- and last-mile links to rail and bus stops and reduce collision risk.",
-          "use": "理據 1｜以分級開放單車徑為例，說明首尾程綠色出行接駁兼顧安全"
-        },
-        {
-          "text": "規管建議的後續報道（《香港01》，2026 年 11 月 30 日）：電動滑板車擬限於指定較闊的單車徑，電動單輪車暫未擬納入。報道指使用者擬須戴頭盔，滑板車上限為時速 25 公里，電動輔助單車則在超過該速度後停止助力。上述安排仍屬建議。",
-          "url": "https://www.hk01.com/%E6%94%BF%E6%83%85/60415492/01%E7%8D%A8%E5%AE%B6-%E9%9B%BB%E5%8B%95%E8%BC%94%E5%8A%A9%E5%96%AE%E8%BB%8A%E6%93%AC%E5%87%86%E8%A1%8C%E6%89%80%E6%9C%89%E5%96%AE%E8%BB%8A%E5%BE%91-%E7%A6%81%E9%A2%A8%E7%81%AB%E8%BC%AA-%E6%BB%91%E6%9D%BF%E8%BB%8A%E8%A8%AD%E9%99%90",
-          "text_en": "On 30 November 2026, HK01 reported that e-scooters would be limited to designated wider cycle tracks and electric unicycles would remain outside the proposed scheme. It reported proposed helmet rules and a 25 km/h e-scooter limit. Pedal-assist bicycles would stop providing motor assistance above that speed. These arrangements were proposals.",
-          "use": "反駁／建議｜點出頭盔與時速 25 公里上限屬建議階段，示範安全規範配套"
-        },
-        {
-          "text": "全民計碳／《氣候行動藍圖 2050》相關公布：都市固體廢物回收率 2021 約 31%→2024 約 34%；2024 年都市固體廢物總回收約 202 萬公噸，其中廚餘約 10.48 萬公噸；2025 年日均都市固體廢物棄置約 10 326 公噸。環保署 2024 年廢物統計及 2026 施政報告",
+          "text": "都市固體廢物回收率由 2021 年約 31% 升至 2024 年約 34%（2024 年總回收約 202 萬公噸，含廚餘約 10.48 萬公噸）；2025 年日均棄置約 10,326 公噸。環保署 2024 統計 / 2026 PA",
           "url": "https://www.wastereduction.gov.hk/sites/default/files/resources_centre/waste_statistics/msw2024_eng.pdf",
           "urls": [
             {
@@ -718,22 +704,19 @@
             }
           ],
           "text_en": "Municipal solid waste recovery rose from about 31% in 2021 to 34% in 2024. About 2.02 million tonnes were recovered in 2024, including about 104,800 tonnes of food waste. Municipal solid waste disposal averaged about 10,326 tonnes per day in 2025.",
-          "use": "理據 2｜對比回收率微升與日均棄置逾萬噸，論證配套先於收費的必要性"
+          "use": "理據 1｜說明回收率升至 34%、近民居設施見效；理據 2｜對比日均棄置逾萬噸，論證配套先於收費"
         },
         {
-          "text": "都市固體廢物收費：暫停，非擱置取消。傳媒引述 EEB／立法會，宜核對 eeb.gov.hk",
-          "url": "https://www.eeb.gov.hk/",
-          "text_en": "Municipal solid waste charging is on hold and remains available as a policy option."
-        },
-        {
-          "text": "《廢物藍圖 2035》中期：人均減 40–45%、回收約 55%。wastereduction.gov.hk",
+          "text": "《廢物藍圖 2035》中期目標：人均都市固體廢物棄置量減 40–45%、回收率升至約 55%。wastereduction.gov.hk",
           "url": "https://www.wastereduction.gov.hk/sites/default/files/2021-07/waste_blueprint_2035_eng.pdf",
-          "text_en": "The Waste Blueprint for Hong Kong 2035 set medium-term targets of cutting per-capita municipal solid waste disposal by 40–45% and raising the recovery rate to about 55%."
+          "text_en": "The Waste Blueprint for Hong Kong 2035 set medium-term targets of cutting per-capita municipal solid waste disposal by 40–45% and raising the recovery rate to about 55%.",
+          "use": "理據 1／建議｜對照 34% 現況與 55% 中期目標，論證需靠回收與減廢組合拳達標"
         },
         {
-          "text": "《運輸策略藍圖》（2026-02）：三大主題——愉悅旅程、四通八達、健康出行。info.gov.hk",
-          "url": "https://www.info.gov.hk/gia/general/202602/06/P2026020600696.htm",
-          "text_en": "The February 2026 Transport Strategy Blueprint focuses on enjoyable journeys, connectivity and healthy travel."
+          "text": "都市固體廢物收費：現屬暫停而非擱置取消，保留作為必要時啟用的後備工具。EEB／立法會（eeb.gov.hk）",
+          "url": "https://www.eeb.gov.hk/",
+          "text_en": "Municipal solid waste charging is on hold and remains available as a policy option.",
+          "use": "立場／反駁｜說明收費屬後備工具，須先達基建覆蓋再分階段重啟"
         }
       ],
       "sampleOutline": {
@@ -749,9 +732,9 @@
         ],
         "closing": "贊成收費作必要時啟用的後備工具，必須先備基建再分階段重啟。"
       },
-      "sample_answer": "對於政府應否盡快全面恢復並強制實施都市固體廢物收費以達致減廢目標，立場應是反對立即全面恢復收費，而支持把收費保留作為政策後備工具，先完善回收基建配套與培養市民減廢習慣，再按客觀數據分階段重啟。\n\n首先，擴展近民居的回收與綠色配套，已證明能有效降低市民參與門檻，應先乘勢鞏固。根據環境保護署2024年廢物統計及2026年施政報告，本港都市固體廢物回收率已由2021年約31%微升至2024年約34%，總回收量約202萬公噸，當中廚餘回收約10.48萬公噸。這類增量說明社區回收網絡發揮作用；同樣地，政府於2025年7月30日回覆立法會時提出按工具類別、車徑闊度及行人路交界情況分級開放單車徑予電動輔助單車等綠色出行工具，亦展現了以便利接駁鐵路站及巴士站、兼顧安全來引導行為轉變的務實思路，有助逐步邁向《香港氣候行動藍圖2050》中期約55%回收率及人均棄置量降40%至45%的目標。\n\n其次，對比回收率微升與每日龐大的棄置量，正顯示配套必須先於強制收費。2025年本港日均都市固體廢物棄置量仍達約10,326公噸，反映單靠目前設施尚不足以大幅壓低堆填壓力。由於廢物收費屬暫停而非擱置取消，在回收點未全面覆蓋屋邨與舊樓前，先在配套成熟處推行試點並保留收費作後備，才能在時機成熟時真正發揮「污染者自付」的經濟誘因。\n\n誠然，有意見認為全面收費能發出最強烈的減廢訊號。然而，在廚餘桶、智能回收箱及執法巡查未齊備時硬推全面收費，只會加重基層及劏房住戶的經濟負擔，更可能誘發非法棄置與後巷垃圾堆積。反觀分區分段、先立規後擴展的試點模式——正如《香港01》於2026年11月30日報道電動滑板車擬限於指定較闊單車徑、須戴頭盔及設時速25公里上限，電動單輪車暫未納入（有關安排仍屬建議）——先以清晰規範驗證成效與安全，遠比一刀切強制更具可行性。\n\n為此，環境及生態局、環保署及房屋署應先落實「一屋邨一廚餘桶」，並推進約3,000套智能回收箱及約2,500個廚餘智能桶的佈局，由工商處先行試點並配合回收積分計劃對齊全民計碳；同時在交通減碳方面配合《運輸策略藍圖》，於五年內增設約5,000個電動車快速充電器。當局應按區定期量度棄置量與非法棄置投訴宗數，達標後才訂定分階段重啟收費的時間表。\n\n綜上所述，當局應反對立即全面恢復垃圾收費，而應先實現回收基建與配套廣泛覆蓋，再分階段穩妥重啟。",
-      "sample_answer_en": "On whether the Government should swiftly reinstate and mandate municipal solid waste (MSW) charging in full to meet waste-reduction targets, the sounder stance is to oppose immediate full implementation while retaining charging as a policy backstop, prioritising recycling infrastructure and habit-building before a phased relaunch.\n\nFirst, expanding convenient neighbourhood infrastructure has already begun to lower barriers to participation and should be consolidated first. According to Environmental Protection Department 2024 waste statistics and the 2026 Policy Address, Hong Kong's MSW recovery rate rose from about 31% in 2021 to around 34% in 2024, with roughly 2.02 million tonnes recovered, including about 104,800 tonnes of food waste. Just as the Government's 30 July 2025 Legislative Council reply outlined a graded approach to opening cycle tracks for pedal-assist bicycles and eligible mobility devices based on track width and pedestrian crossings to improve first- and last-mile green transport safely, practical infrastructure must underpin behavioural change towards the Climate Action Plan 2050 interim goals of a 55% recovery rate and a 40%–45% cut in per capita disposal.\n\nSecond, the gap between modest recovery gains and daily landfill pressure demonstrates why supporting facilities must precede mandatory charging. In 2025, average daily MSW disposal remained high at about 10,326 tonnes. Since waste charging is on hold rather than permanently shelved, piloting measures where facilities are mature while keeping charging available as a backstop ensures the polluter-pays principle can work effectively once conditions are ready.\n\nAdmittedly, full charging sends a strong price signal. Yet forcing it through before food-waste bins, smart recycling stations, and enforcement capacity are in place would disproportionately burden grassroots and subdivided-flat households and risk illegal dumping. A phased, rule-based rollout—similar to the proposed regulatory approach reported by HK01 on 30 November 2026 restricting e-scooters to designated wider cycle tracks with mandatory helmets and a 25 km/h limit while keeping electric unicycles outside the scheme—allows safety and operational effectiveness to be tested before wider expansion.\n\nAccordingly, the Environmental Protection Department and the Housing Department should first deliver one food-waste bin per public housing estate, deploy about 3,000 smart recycling bin sets and 2,500 smart food-waste bins, and launch commercial and industrial pilots linked with recycling reward points. On the transport side, the authorities should add about 5,000 electric vehicle fast chargers over five years under the Transport Strategy Blueprint, and determine the phased relaunch sequence using district-level disposal and illegal-dumping metrics.\n\nIn conclusion, immediate full reinstatement of waste charging should be opposed in favour of achieving full recycling infrastructure coverage first and relaunching in phases.",
-      "sample_note": "五步範文：立場、兩段理據、反駁、建議、短結；對齊記憶卡必記 Facts 與五步答題線（更新至 2026-12-03）。",
+      "sample_answer": "對於政府應否盡快全面恢復並強制實施都市固體廢物收費以達致減廢目標，立場應是反對立即全面恢復收費，而支持把收費保留作為政策後備工具，先完善回收基建配套與培養市民減廢習慣，再按客觀數據分階段重啟。\n\n首先，擴展近民居的回收與分類設施，已證明能有效降低市民參與門檻，應先乘勢鞏固。根據環境保護署2024年廢物統計及2026年施政報告，本港都市固體廢物回收率已由2021年約31%升至2024年約34%，2024年總回收量約202萬公噸，當中廚餘回收約10.48萬公噸。這類增量說明社區回收網絡正在發揮作用；透過持續增加屋邨及舊區回收點與減廢教育，可逐步邁向《香港資源循環藍圖2035》中期約55%回收率及人均棄置量降低40%至45%的目標。\n\n其次，對比回收率微升與每日龐大的棄置量，正顯示配套必須先於強制收費。2025年本港日均都市固體廢物棄置量仍達約10,326公噸，反映單靠目前設施尚不足以大幅壓低堆填壓力。由於廢物收費現屬暫停而非擱置取消，在回收點未全面覆蓋屋邨與舊樓前，先在配套成熟處推行試點並保留收費作後備工具，方能在條件成熟時真正發揮「污染者自付」的經濟誘因。\n\n誠然，有意見認為全面收費能發出最強烈的減廢訊號。然而，在廚餘桶、智能回收箱及執法巡查未齊備時硬推全面收費，只會加重基層及劏房住戶的經濟負擔，更可能誘發非法棄置與後巷垃圾堆積。反觀由工商業及配套成熟屋邨先行、分階段擴展的試點模式，既能驗證回收銜接與執法成效，亦能避免一刀切強制帶來的社會反彈。\n\n為此，環境及生態局、環保署及房屋署應先落實「一屋邨一廚餘桶」，並推進約3,000套智能回收箱及約2,500個廚餘智能桶的佈局，由工商處先行試點並配合回收積分計劃對齊全民計碳。同時，當局應按區定期公布棄置量、回收率及非法棄置投訴宗數，待回收網絡覆蓋達標後，再訂定分階段重啟住宅收費的時間表。\n\n綜上所述，當局應反對立即全面恢復垃圾收費，而應先實現回收基建與配套廣泛覆蓋，再分階段穩妥重啟。",
+      "sample_answer_en": "On whether the Government should swiftly reinstate and mandate municipal solid waste (MSW) charging in full to meet waste-reduction targets, the sounder stance is to oppose immediate full implementation while retaining charging as a policy backstop, prioritising recycling infrastructure and habit-building before a phased relaunch.\n\nFirst, expanding convenient neighbourhood recycling and separation facilities has already begun to lower barriers to participation and should be consolidated first. According to Environmental Protection Department 2024 waste statistics and the 2026 Policy Address, Hong Kong's MSW recovery rate rose from about 31% in 2021 to around 34% in 2024, with roughly 2.02 million tonnes recovered, including about 104,800 tonnes of food waste. These gains show that community collection networks work; expanding estate and old-district drop-off points alongside public education provides a practical path towards the Waste Blueprint for Hong Kong 2035 interim targets of a 55% recovery rate and a 40%–45% cut in per capita disposal.\n\nSecond, the gap between modest recovery gains and daily landfill pressure demonstrates why supporting facilities must precede mandatory charging. In 2025, average daily MSW disposal remained high at about 10,326 tonnes, showing that current facilities alone are not yet enough to sharply reduce landfill reliance. Since waste charging is on hold rather than permanently shelved, piloting measures where facilities are mature while keeping charging available as a backstop ensures the polluter-pays principle can work effectively once conditions are ready.\n\nAdmittedly, full charging sends a strong price signal. Yet forcing it through before food-waste bins, smart recycling stations, and enforcement capacity are in place would disproportionately burden grassroots and subdivided-flat households and risk fly-tipping. By contrast, starting with commercial and industrial premises and well-equipped estates in phases allows operational handovers and enforcement to be tested without triggering widespread backlash.\n\nAccordingly, the Environment and Ecology Bureau, the Environmental Protection Department, and the Housing Department should first deliver one food-waste bin per public housing estate, deploy about 3,000 smart recycling bin sets and 2,500 smart food-waste bins, and launch commercial and industrial pilots linked with recycling reward points aligned with territory-wide carbon-reduction outreach. The authorities should also publish district-level disposal, recovery, and illegal-dumping figures regularly, using objective coverage benchmarks to set the timeline for any phased residential relaunch.\n\nIn conclusion, immediate full reinstatement of waste charging should be opposed in favour of achieving full recycling infrastructure coverage first and relaunching in phases.",
+      "sample_note": "五步範文：立場、兩段理據、反駁、建議、短結；只保留減廢、回收及資源循環內容（更新至 2026-12-03）。",
       "vocab_phrases": {
         "terms": [
           {
@@ -775,8 +758,8 @@
             "en": "commercial-and-industrial (C&I) first pilot"
           },
           {
-            "zh": "公交為本與電動車快充網絡",
-            "en": "public-transport-oriented mobility & EV fast-charging network"
+            "zh": "非法棄置與執法巡查",
+            "en": "fly-tipping & enforcement inspection"
           }
         ],
         "phrases": [
@@ -785,8 +768,8 @@
             "en": "Forcing universal waste charging before recycling infrastructure and enforcement mature risks fly-tipping and backlash; authorities should expand smart collection first and pilot with C&I premises."
           },
           {
-            "zh": "推動減廢與綠色出行須結合回收積分誘因及公共交通配套，方能促成長遠行為改變。",
-            "en": "Sustained behavioural change in waste reduction and green mobility requires pairing recycling incentives with reliable public-transport and charging infrastructure."
+            "zh": "推動減廢與資源循環須結合回收積分誘因及便利社區回收設施，方能促成長遠行為改變。",
+            "en": "Sustained behavioural change in waste reduction and resource recovery requires pairing recycling incentives with convenient neighbourhood collection facilities."
           }
         ]
       },
