@@ -391,125 +391,11 @@
   }
 
   function renderBriefs() {
-    const list = $("#briefsList");
     const countEl = $("#bankCount");
-    const sourcesEl = $("#briefsSources");
-    if (!list) return;
-
     const briefs = filteredBriefs();
     renderMemoryGuide(briefs);
-    if (!briefsData) {
-      countEl.textContent = "題庫: —";
-      list.innerHTML = `<div class="empty">無法載入 data/briefs.json</div>`;
-      sourcesEl.hidden = true;
-      return;
-    }
-
-    countEl.textContent = `題庫: ${briefs.length}`;
-    list.innerHTML = "";
-    if (!briefs.length) {
-      list.innerHTML = `<div class="empty">沒有符合條件的項目。試試清空搜尋。</div>`;
-      sourcesEl.hidden = true;
-      return;
-    }
-
-    const frag = document.createDocumentFragment();
-    briefs.forEach((brief) => {
-      const open = openBriefs.has(brief.id);
-      const card = document.createElement("article");
-      card.className = "brief-card" + (open ? " open" : "");
-      card.dataset.id = brief.id;
-
-      const tags = (brief.theme_ids || [])
-        .map((th) => `<span class="chip">${escapeHtml(themeLabel(th))}</span>`)
-        .join("") + (brief.sample_answer
-          ? `<span class="chip chip-sample">有範文</span>`
-          : "");
-
-      const factPreview = scanFacts(brief.facts);
-      const statusLine = factStatusHtml(brief);
-      const measurePreview = scanMeasures(brief.measures);
-      const scanCols = [
-        factPreview.length || statusLine
-          ? `<div><h4>例子</h4>${statusLine}${
-              factPreview.length
-                ? `<ul>${factPreview.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul>`
-                : ""
-            }</div>`
-          : "",
-        measurePreview.length
-          ? `<div><h4>建議</h4><ul>${measurePreview.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul></div>`
-          : "",
-      ].join("");
-
-      card.innerHTML = `
-        <button type="button" class="brief-summary" aria-expanded="${open ? "true" : "false"}">
-          <span class="brief-num">${brief.n}</span>
-          <span class="brief-summary-text">
-            <h3>${escapeHtml(brief.title_zh)}</h3>
-            <div class="brief-en">${escapeHtml(brief.title_en || "")}</div>
-          </span>
-          <span class="brief-chev" aria-hidden="true">${open ? "收起" : "全文"} ▾</span>
-        </button>
-        <div class="brief-scan-wrap">
-          <p class="scan-kicker">考試式題目</p>
-          <p class="brief-prompt-preview">${escapeHtml(brief.prompt || "")}</p>
-          <p class="scan-kicker">立場</p>
-          <p class="brief-stance-one">${escapeHtml(brief.stance || "")}</p>
-          ${scanCols ? `<div class="brief-scan">${scanCols}</div>` : ""}
-          <div class="brief-tags">${tags}</div>
-        </div>
-        <div class="brief-body">
-          ${briefStagesHtml(brief)}
-          ${vocabPhrasesHtml(brief)}
-          ${sampleHtml(brief)}
-          <div class="brief-actions">
-            <button type="button" class="btn primary btn-use-drill" data-id="${escapeAttr(brief.id)}">用呢題計時</button>
-          </div>
-        </div>`;
-
-      card.querySelector(".brief-summary").addEventListener("click", () => {
-        if (openBriefs.has(brief.id)) openBriefs.delete(brief.id);
-        else openBriefs.add(brief.id);
-        renderBriefs();
-      });
-      const copyBtn = card.querySelector(".btn-copy-sample");
-      if (copyBtn) {
-        copyBtn.addEventListener("click", (e) => {
-          e.stopPropagation();
-          copyText(brief.sample_answer || "", "已複製範文");
-        });
-      }
-      card.querySelector(".btn-use-drill").addEventListener("click", (e) => {
-        e.stopPropagation();
-        const d = drills.find((x) => x.id === brief.id);
-        if (d) {
-          renderDrill(d);
-          showPanel("drill");
-          toast("已載入呢題 — 可以開始計時");
-        }
-      });
-      frag.appendChild(card);
-    });
-    list.appendChild(frag);
-
-    const sources = briefsData.sources || [];
-    if (sources.length && !bankQuery.trim()) {
-      sourcesEl.hidden = false;
-      sourcesEl.innerHTML = `
-        <h3>主要來源</h3>
-        <ul class="link-list">
-          ${sources
-            .map(
-              (s) =>
-                `<li><a href="${escapeAttr(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.label)}</a></li>`
-            )
-            .join("")}
-        </ul>`;
-    } else {
-      sourcesEl.hidden = true;
-      sourcesEl.innerHTML = "";
-    }
+    if (!countEl) return;
+    countEl.textContent = briefsData ? `題庫: ${briefs.length}` : "題庫: —";
   }
 
   function renderDrill(d) {
@@ -670,12 +556,20 @@
       const rows = memoryRows(brief);
       if (!rows) continue;
       const label = `${brief.n}. ${brief.title_zh || brief.title || ""}`;
-      cards.set(brief.id, `<details class="memory-card" data-id="${escapeAttr(brief.id)}"><summary>${escapeHtml(label)}</summary>${rows}</details>`);
+      cards.set(brief.id, `<details class="memory-card" data-id="${escapeAttr(brief.id)}"><summary>${escapeHtml(label)}</summary>${rows}${sampleHtml(brief)}</details>`);
     }
 
     list.innerHTML = cards.size
       ? Array.from(cards.values()).join("")
       : "<p>沒有符合條件的記憶卡。</p>";
+    list.querySelectorAll(".btn-copy-sample").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const id = btn.dataset.id;
+        const b = briefs.find((x) => x.id === id);
+        if (b && b.sample_answer) copyText(b.sample_answer, "已複製範文");
+      });
+    });
     const heading = $("#memory-guide-title");
     if (heading) {
       heading.textContent = briefsData
