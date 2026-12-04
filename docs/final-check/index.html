@@ -314,12 +314,12 @@
       border-radius: 6px;
       overflow-wrap: anywhere;
     }
-    /* Deep Links Footer inside Cards */
+    /* Deep Links Bar (Top Only) */
     .fc-card-links {
       display: flex;
       flex-wrap: wrap;
-      gap: .5rem;
-      margin-top: var(--space-4);
+      gap: .45rem;
+      margin-top: var(--space-3);
       padding-top: var(--space-3);
       border-top: var(--rule);
     }
@@ -335,6 +335,8 @@
       font-size: var(--text-small);
       font-weight: 600;
       text-decoration: none;
+      line-height: 1.3;
+      max-width: 100%;
     }
     .fc-card-links a:hover,
     .fc-card-links a:active {
@@ -454,7 +456,14 @@
         <a href="#q1">Q1 英文</a>
         <a href="#q2">Q2 中文</a>
         <a href="#checklist">交卷掃描</a>
-        <a class="fc-jump-accent" href="q2-facts/?v=20261204qf3">Q2 必記政策事實 ↗</a>
+      </nav>
+      <nav class="fc-card-links" aria-label="Q1／Q2 延伸閱讀">
+        <a href="../q1/?v=20261204a#structure">Q1 結構詳解 ↗</a>
+        <a href="../q1/?v=20261204a#tips">Q1 寫作貼士 ↗</a>
+        <a class="fc-link-primary" href="q2-facts/?v=20261204qf3">Q2 47 題必記政策事實 ↗</a>
+        <a href="../q2/?v=20261204f#structure">Q2 五步結構 ↗</a>
+        <a href="../q2/?v=20261204f#policy-problems-impacts">Q2 六類問題／七類影響詳表 ↗</a>
+        <a href="../q2/?v=20261204f#tips">Q2 寫作貼士 ↗</a>
       </nav>
     </header>
 
@@ -592,11 +601,6 @@
             <li><span class="fc-rescue-tag">5. 呈批收尾（Approval）</span><span lang="en">[Members / Addressee] are invited to endorse the recommended option and implementation plan above.</span></li>
           </ol>
         </div>
-
-        <div class="fc-card-links" aria-label="Q1 延伸閱讀">
-          <a href="../q1/?v=20261204a#structure">Q1 結構詳解 ↗</a>
-          <a href="../q1/?v=20261204a#tips">Q1 寫作貼士 ↗</a>
-        </div>
       </section>
 
       <!-- 3. Q2 Chinese Quick Reference -->
@@ -680,13 +684,6 @@
             <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">好似</span><span>→</span><span class="fc-swap-good">譬如／例如</span></div>
           </div>
           <p class="fc-warn-note">提醒：Q2 全程以繁體中文書面語作答，切勿寫簡體字或廣東話口語。</p>
-        </div>
-
-        <div class="fc-card-links" aria-label="Q2 延伸閱讀">
-          <a class="fc-link-primary" href="q2-facts/?v=20261204qf3">Q2 47 題必記政策事實 ↗</a>
-          <a href="../q2/?v=20261204f#structure">Q2 五步結構 ↗</a>
-          <a href="../q2/?v=20261204f#policy-problems-impacts">Q2 六類問題／七類影響詳表 ↗</a>
-          <a href="../q2/?v=20261204f#tips">Q2 寫作貼士 ↗</a>
         </div>
       </section>
 
