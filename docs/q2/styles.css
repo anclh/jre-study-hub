@@ -692,30 +692,37 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
 /* Q2 tips: spot-check table scrolls; pattern rows stay readable on a phone. */
 #panel-tips > p { margin: 0 0 var(--space-2); font-size: 13px; line-height: 1.55; }
 #panel-tips .table-wrap,
-#recommend-builder .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: var(--space-2) 0; }
+#recommend-builder .table-wrap,
+#policy-problems-impacts .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: var(--space-2) 0; }
 #panel-tips .doc-table,
-#recommend-builder .doc-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.55; }
+#recommend-builder .doc-table,
+#policy-problems-impacts .doc-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.55; }
 #panel-tips .spot-table { min-width: 44rem; }
 #panel-tips .doc-table th,
 #panel-tips .doc-table td,
 #recommend-builder .doc-table th,
-#recommend-builder .doc-table td {
+#recommend-builder .doc-table td,
+#policy-problems-impacts .doc-table th,
+#policy-problems-impacts .doc-table td {
   border: 1px solid var(--line);
   padding: var(--space-2);
   text-align: left;
   vertical-align: top;
 }
 #panel-tips .doc-table thead th,
-#recommend-builder .doc-table thead th {
+#recommend-builder .doc-table thead th,
+#policy-problems-impacts .doc-table thead th {
   background: var(--card2);
   color: var(--accent);
   font-weight: 700;
 }
-#recommend-builder {
+#recommend-builder,
+#policy-problems-impacts {
   scroll-margin-top: calc(var(--hub-tab-h, 56px) + var(--hub-safe-top, 0px) + 1rem);
 }
-#recommend-builder .doc-table tbody th[scope="row"] {
-  width: 12rem;
+#recommend-builder .doc-table tbody th[scope="row"],
+#policy-problems-impacts .doc-table tbody th[scope="row"] {
+  width: 11rem;
   color: var(--accent);
   background: var(--card2);
   font-weight: 700;

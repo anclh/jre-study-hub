@@ -119,7 +119,7 @@
       scrollToId(h);
       return;
     }
-    if (h === "recommend-builder") {
+    if (h === "recommend-builder" || h === "policy-problems-impacts") {
       showPanel("tips");
       scrollToId(h);
       return;
