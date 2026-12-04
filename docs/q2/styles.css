@@ -691,19 +691,30 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
 
 /* Q2 tips: spot-check table scrolls; pattern rows stay readable on a phone. */
 #panel-tips > p { margin: 0 0 var(--space-2); font-size: 13px; line-height: 1.55; }
-#panel-tips .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: var(--space-2) 0; }
-#panel-tips .doc-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.55; }
+#panel-tips .table-wrap,
+#recommend-builder .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: var(--space-2) 0; }
+#panel-tips .doc-table,
+#recommend-builder .doc-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.55; }
 #panel-tips .spot-table { min-width: 44rem; }
 #panel-tips .doc-table th,
-#panel-tips .doc-table td {
+#panel-tips .doc-table td,
+#recommend-builder .doc-table th,
+#recommend-builder .doc-table td {
   border: 1px solid var(--line);
   padding: var(--space-2);
   text-align: left;
   vertical-align: top;
 }
-#panel-tips .doc-table thead th {
+#panel-tips .doc-table thead th,
+#recommend-builder .doc-table thead th {
   background: var(--card2);
   color: var(--accent);
+  font-weight: 700;
+}
+#recommend-builder .doc-table tbody th[scope="row"] {
+  width: 12rem;
+  color: var(--accent);
+  background: var(--card2);
   font-weight: 700;
 }
 #panel-tips .pattern-block + .pattern-block { margin-top: var(--space-4); }
@@ -716,7 +727,8 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
   background: var(--card2);
   font-weight: 700;
 }
-#panel-tips .tip-sentence {
+#panel-tips .tip-sentence,
+#recommend-builder .tip-sentence {
   display: block;
   font: inherit;
   font-size: .9375rem;
@@ -727,7 +739,8 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
   padding: var(--space-2) var(--space-3);
   overflow-wrap: anywhere;
 }
-#panel-tips .tip-sentence:last-child { margin-bottom: 0; }
+#panel-tips .tip-sentence:last-child,
+#recommend-builder .tip-sentence:last-child { margin-bottom: 0; }
 
 /* Bilingual must-know vocab & phrases drawer inside Q2 brief cards. */
 .brief-vocab .brief-sub {

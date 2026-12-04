@@ -347,6 +347,15 @@
       "zh": "針對［具體執行阻礙］，［主責部門］可引入［具體科技工具］，憑藉其［即時核對／自動化追蹤／風險預警特性］收窄漏洞，並輔以人工覆核。",
       "note": "科技建議落地：阻礙 → 科技 → 特性如何克服",
       "example": "針對跨區違規傾倒難以即時蒐證的阻礙，環保署可於黑點引入具備車牌識別與實時異常預警的流動監察系統，收窄執法漏洞，並輔以人員覆核。"
+    },
+    {
+      "id": "rec-09",
+      "category": "recommend",
+      "paper": "q2",
+      "en": "To balance effectiveness with affordability, [Bureau] should pilot/phase in [core measure] by risk tier, provide [transition period / technical support / appeal mechanism] as a buffer for [affected groups], and review both [effectiveness KPI] and [side-effect KPI] before full rollout.",
+      "zh": "為兼顧政策成效與各方承受能力，建議由［負責部門］牽頭，以［先試點／分級規管］方式推行［核心措施］；同時為［中小企／基層／受影響者］提供［過渡期／技術支援／上訴機制］作緩衝，並以［成效指標］及［副作用指標］作雙軌檢討，確保達標後才全面擴展。",
+      "note": "4格砌建議急救句式（誰做＋機制＋緩衝＋雙指標）",
+      "example": ""
     }
   ]
 }
