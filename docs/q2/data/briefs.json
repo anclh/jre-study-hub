@@ -12,7 +12,7 @@
       "memory": {
         "stance": "支持加快公營房屋供應，條件是建立「過渡→傳統公屋／資助出售」階梯，並與交通及社區配套同步。",
         "arguments": [
-          "題庫所引綜合公屋輪候約4.8年（目標2027年約4.5年），未來五年公營產量約196,000伙（連簡約公屋），加快供應可直接縮短低收入家庭捱貴租的時間並穩定社會預期。",
+          "截至2026年9月底綜合公屋輪候時間已降至4.4年（提早達至2026-27年度4.5年目標），未來五年公營產量約196,000伙（連簡約公屋），持續加快供應可鞏固成效、縮短低收入家庭捱貴租的時間並穩定社會預期。",
           "《基本住房單位條例》自2026年3月起實施，公營及過渡房屋同步供應有助有序取締不適切劏房，讓受規管租戶較易銜接住所。"
         ],
         "rebuttal": "集中公營或擠壓私樓供應、土地收入及引發趕工質素或簡約公屋「二次安置」壓力；透過熟地儲備按地段分期調配公私比例並設清晰置業／上樓階梯，可在守住安全與私樓節奏下優先回應迫切住屋需求。",
@@ -40,7 +40,7 @@
       ],
       "stance": "贊成「加快公營供應，但須梯級化＋配套」",
       "stance_points": [
-        "輪候時間仍高：綜合輪候約 4.8 年（目標 2027 年約 4.5 年），屬民生核心。",
+        "輪候時間雖已改善至十年新低（截至 2026 年 9 月底綜合輪候 4.4 年，提早達至 2026-27 年度 4.5 年目標），但仍屬民生核心，須持續鞏固。",
         "未來五年公營房屋產量約 196 000 伙（連簡約公屋），進入「收成期」，應鞏固而非鬆懈。",
         "持份者：輪候家庭、劏房戶受益；發展商／私人買家需透過土地儲備與招標節奏平衡。",
         "個別重建已見地區支持：新華富邨第一期公營房屋發展諮詢獲普遍支持，但相關道路工程仍待 2027 年年初刊憲、2028 年中開工，加快供應須綁配套時間表。"
@@ -53,20 +53,20 @@
       ],
       "facts": [
         {
-          "text": "綜合公屋輪候時間約 4.8 年；目標 2027 年約 4.5 年。news.gov.hk／Housing Bureau CWT",
-          "url": "https://www.news.gov.hk/eng/2026/08/20260813/20260813_163217_854.html",
+          "text": "截至 2026 年 9 月底，公屋綜合輪候時間降至 4.4 年（計及傳統公屋及簡約公屋；較 6 月底 4.8 年跌 0.4 年，提早達成 2026-27 年度 4.5 年目標）。info.gov.hk（2026-11-20）／Housing Bureau CWT",
+          "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000296.htm",
           "urls": [
             {
-              "label": "news.gov.hk",
-              "url": "https://www.news.gov.hk/eng/2026/08/20260813/20260813_163217_854.html"
+              "label": "info.gov.hk (2026-11-20)",
+              "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000296.htm"
             },
             {
               "label": "Housing Bureau CWT",
               "url": "https://www.hb.gov.hk/eng/publications/housing/cwt/index.html"
             }
           ],
-          "text_en": "Composite waiting time for public rental housing was about 4.8 years. The target is about 4.5 years in 2027.",
-          "use": "理據 1｜說明輪候壓力仍高，加快供應可縮短低收入家庭捱貴租時間"
+          "text_en": "As of end-September 2026, the composite waiting time for subsidised rental housing fell to 4.4 years (down 0.4 years from 4.8 years at end-June, meeting the 4.5-year 2026–27 target ahead of schedule; announced 20 Nov 2026).",
+          "use": "理據 1｜說明綜合輪候已降至 4.4 年（較 6 月 4.8 年明顯改善），持續加快供應可鞏固成效並縮短低收入家庭捱貴租時間"
         },
         {
           "text": "未來五年公營房屋（連簡約公屋）約 196 000 伙；2027-28 起年均逾 35 000 伙（約升 73%）。2026 Policy Address",
@@ -94,18 +94,18 @@
       "sampleOutline": {
         "stance": "贊成加快興建公營房屋以壓低輪候，但須梯級安置並同步配套，不可長期凍結私人住宅用地。",
         "arguments": [
-          "綜合輪候仍約4.8年，加快公營供應直接紓緩低收入及劏房戶，並配合基本住房規管。",
+          "綜合輪候已降至4.4年（提早達4.5年目標），持續加快公營供應可鞏固成效、直接紓緩低收入及劏房戶，並配合基本住房規管。",
           "未來五年約19.6萬伙進入收成期，簡約公屋須轉入傳統公屋或資助出售，北都及重建道路要同期可用。"
         ],
         "rebuttal": "加快公營不必擠死私樓或犧牲質素，可用熟地儲備調配公私比例，並以標準化及分階段交樓控質。",
         "recommendations": [
-          "按長遠房屋策略鎖定公營優先，並公布達至約4.5年輪候的中期里程碑。",
+          "按長遠房屋策略鎖定公營優先，並公布維持4.5年以下輪候時間的中期里程碑。",
           "簡約公屋完成後強制銜接轉置通道，北都與重建項目的基建和房屋同期落成。"
         ],
         "closing": "贊成加快公營以縮短輪候，前提是梯級安置、配套先行，並以土地儲備平衡私人市場。"
       },
-      "sample_answer": "對於應否大幅加快興建公營房屋（包括簡約公屋）以盡快把綜合公屋輪候時間壓至4.5年以下，即使需暫緩部分私人住宅用地招標，社會應採取務實而有條件的支持立場：支持加快公營房屋供應，首要條件是同步建立「過渡→傳統公屋／資助出售」的清晰階梯，並確保交通及社區配套同步落地，避免只求數量而犧牲宜居度與私樓市場穩定。\n\n首先，加快公營房屋供應能直接回應迫切的基層住屋需要。根據題庫所引官方資料，綜合公屋輪候時間約為4.8年，當局目標是在2027年降至約4.5年；2026年施政報告亦預計未來五年公營房屋總產量（連同簡約公屋）約196,000伙，自2027-28年度起年均供應將逾35,000伙，較以往增加約73%。在此供應基礎上加快興建及推進已規劃項目，可直接縮短低收入家庭長期捱貴租的時間，緩解家庭經濟壓力，並向市民釋出清晰的置業與上樓預期，穩定社會信心。\n\n其次，公營及過渡性房屋的同步供應，是配合《基本住房單位條例》落實的關鍵支撐。該條例自2026年3月起實施以規管劏房，若只執法取締不適切居所而缺乏足夠的公營與過渡性單位承接，受影響租戶將面臨流離失所或租金進一步被推高的風險。加快公營房屋及簡約公屋落成，能為受規管劏房戶提供有序銜接的替代居所，讓居住安全標準的提升與基層安置並行不悖。\n\n誠然，有反對意見擔心把資源高度集中於公營房屋，會擠壓私人住宅供應與政府賣地收入，亦可能因趕工影響樓宇質素，或為簡約公屋住戶日後帶來「二次安置」的壓力。然而，問題的核心在於土地調配節奏而非公營建屋本身。只要當局善用熟地儲備，按地段需求分期調配公私營房屋比例，並為簡約公屋設下明確的轉銜期限與機制，便可在守住工程安全與私樓供應節奏的前提下，優先回應最迫切的基層住屋需求。\n\n為落實上述方向，當局應採取四項具體措施：第一，按《長遠房屋策略》準備約2,500公頃熟地，靈活調配公私營比例；第二，待簡約公屋完成約30,000伙後，設定清晰的轉入傳統公屋或資助出售房屋階梯，減低「二次安置」焦慮；第三，由房屋局聯同運輸署加快北部都會區（估計可提供約500,000個住宅單位）的基建配套，並公布重建項目的道路工程節點（如華富邨計劃於2027年初刊憲、2028年中開工）；第四，逐季公開綜合公屋輪候時間及新入伙項目的交通接駁比例，加強公眾問責。\n\n綜上所述，加快公營房屋供應並把輪候時間壓至4.5年以下值得支持，但必須以完善的置業上樓階梯與交通社區配套同步落地為先決條件。",
-      "sample_answer_en": "On whether the Government should significantly accelerate public housing construction, including Light Public Housing, to bring the composite public rental housing waiting time below 4.5 years even at the cost of deferring some private residential land tenders, a pragmatic and conditional stance is warranted: accelerating public housing supply should be supported, provided that a clear progression ladder from transitional housing to traditional public rental or subsidised sale flats is established alongside timely transport and community infrastructure.\n\nFirst, speeding up public housing supply directly addresses pressing grassroots housing needs. According to official figures cited in the topic, the composite waiting time for public rental housing stood at about 4.8 years, against a target of about 4.5 years in 2027. The 2026 Policy Address also projected about 196,000 public housing units, including Light Public Housing, over five years, with average annual supply from 2027/28 exceeding 35,000 units—an increase of roughly 73%. Accelerating delivery on this pipeline directly shortens the time low-income families spend paying high rents in inadequate accommodation and stabilises social expectations.\n\nSecond, synchronised supply of public and transitional housing is essential to support the implementation of the Basic Housing Units Ordinance. Having taken effect in March 2026 to regulate subdivided flats, the ordinance requires viable rehousing options; otherwise, enforcement against substandard units could leave affected tenants displaced or facing higher rents. Stepping up public and Light Public Housing supply enables orderly rehousing for regulated tenants and ensures that higher safety standards go hand in hand with social protection.\n\nAdmittedly, critics warn that concentrating resources on public housing could squeeze private flat supply and land revenue, strain construction quality under tight schedules, or create secondary relocation pressure for Light Public Housing residents. Nevertheless, these risks stem from pacing rather than public housing expansion itself. By drawing on a serviced land reserve to adjust the public-private mix by district and phase, and setting clear transition pathways out of Light Public Housing, the authorities can safeguard building quality and private market stability while prioritising urgent housing needs.\n\nTo put this into practice, four concrete measures are recommended: first, prepare about 2,500 hectares of serviced land under the Long Term Housing Strategy for flexible allocation between public and private housing; second, establish a clear pathway from Light Public Housing into traditional public rental or subsidised sale flats once the roughly 30,000 Light Public Housing units are completed; third, have the Housing Bureau and the Transport Department accelerate infrastructure in the Northern Metropolis—estimated to provide about 500,000 homes—and publish roadworks milestones for redevelopment projects, such as Wah Fu Estate gazettal in early 2027 and commencement in mid-2028; and fourth, publish quarterly updates on waiting times and transport connectivity at newly occupied estates.\n\nIn conclusion, accelerating public housing supply is worthy of support, with the foremost condition that a clear housing ladder and supporting transport infrastructure are delivered in tandem.",
+      "sample_answer": "對於應否大幅加快興建公營房屋（包括簡約公屋）以盡快把綜合公屋輪候時間壓至4.5年以下，即使需暫緩部分私人住宅用地招標，社會應採取務實而有條件的支持立場：支持加快公營房屋供應，首要條件是同步建立「過渡→傳統公屋／資助出售」的清晰階梯，並確保交通及社區配套同步落地，避免只求數量而犧牲宜居度與私樓市場穩定。\n\n首先，加快公營房屋供應能直接回應迫切的基層住屋需要。根據房屋局2026年11月20日公布的最新官方資料，截至2026年9月底綜合公屋輪候時間已由6月底的4.8年降至4.4年，提早達成2026-27年度降至4.5年的目標；2026年施政報告亦預計未來五年公營房屋總產量（連同簡約公屋）約196,000伙，自2027-28年度起年均供應將逾35,000伙，較以往增加約73%。在此供應基礎上加快興建及推進已規劃項目，可直接縮短低收入家庭長期捱貴租的時間，緩解家庭經濟壓力，並向市民釋出清晰的置業與上樓預期，穩定社會信心。\n\n其次，公營及過渡性房屋的同步供應，是配合《基本住房單位條例》落實的關鍵支撐。該條例自2026年3月起實施以規管劏房，若只執法取締不適切居所而缺乏足夠的公營與過渡性單位承接，受影響租戶將面臨流離失所或租金進一步被推高的風險。加快公營房屋及簡約公屋落成，能為受規管劏房戶提供有序銜接的替代居所，讓居住安全標準的提升與基層安置並行不悖。\n\n誠然，有反對意見擔心把資源高度集中於公營房屋，會擠壓私人住宅供應與政府賣地收入，亦可能因趕工影響樓宇質素，或為簡約公屋住戶日後帶來「二次安置」的壓力。然而，問題的核心在於土地調配節奏而非公營建屋本身。只要當局善用熟地儲備，按地段需求分期調配公私營房屋比例，並為簡約公屋設下明確的轉銜期限與機制，便可在守住工程安全與私樓供應節奏的前提下，優先回應最迫切的基層住屋需求。\n\n為落實上述方向，當局應採取四項具體措施：第一，按《長遠房屋策略》準備約2,500公頃熟地，靈活調配公私營比例；第二，待簡約公屋完成約30,000伙後，設定清晰的轉入傳統公屋或資助出售房屋階梯，減低「二次安置」焦慮；第三，由房屋局聯同運輸署加快北部都會區（估計可提供約500,000個住宅單位）的基建配套，並公布重建項目的道路工程節點（如華富邨計劃於2027年初刊憲、2028年中開工）；第四，逐季公開綜合公屋輪候時間及新入伙項目的交通接駁比例，加強公眾問責。\n\n綜上所述，加快公營房屋供應並把輪候時間壓至4.5年以下值得支持，但必須以完善的置業上樓階梯與交通社區配套同步落地為先決條件。",
+      "sample_answer_en": "On whether the Government should significantly accelerate public housing construction, including Light Public Housing, to bring the composite public rental housing waiting time below 4.5 years even at the cost of deferring some private residential land tenders, a pragmatic and conditional stance is warranted: accelerating public housing supply should be supported, provided that a clear progression ladder from transitional housing to traditional public rental or subsidised sale flats is established alongside timely transport and community infrastructure.\n\nFirst, speeding up public housing supply directly addresses pressing grassroots housing needs. According to the latest official figures announced by the Housing Bureau on 20 November 2026, the composite waiting time for public rental housing fell to 4.4 years as of end-September 2026 (down from 4.8 years at end-June), meeting the 4.5-year target for 2026–27 ahead of schedule. The 2026 Policy Address also projected about 196,000 public housing units, including Light Public Housing, over five years, with average annual supply from 2027/28 exceeding 35,000 units—an increase of roughly 73%. Accelerating delivery on this pipeline directly shortens the time low-income families spend paying high rents in inadequate accommodation and stabilises social expectations.\n\nSecond, synchronised supply of public and transitional housing is essential to support the implementation of the Basic Housing Units Ordinance. Having taken effect in March 2026 to regulate subdivided flats, the ordinance requires viable rehousing options; otherwise, enforcement against substandard units could leave affected tenants displaced or facing higher rents. Stepping up public and Light Public Housing supply enables orderly rehousing for regulated tenants and ensures that higher safety standards go hand in hand with social protection.\n\nAdmittedly, critics warn that concentrating resources on public housing could squeeze private flat supply and land revenue, strain construction quality under tight schedules, or create secondary relocation pressure for Light Public Housing residents. Nevertheless, these risks stem from pacing rather than public housing expansion itself. By drawing on a serviced land reserve to adjust the public-private mix by district and phase, and setting clear transition pathways out of Light Public Housing, the authorities can safeguard building quality and private market stability while prioritising urgent housing needs.\n\nTo put this into practice, four concrete measures are recommended: first, prepare about 2,500 hectares of serviced land under the Long Term Housing Strategy for flexible allocation between public and private housing; second, establish a clear pathway from Light Public Housing into traditional public rental or subsidised sale flats once the roughly 30,000 Light Public Housing units are completed; third, have the Housing Bureau and the Transport Department accelerate infrastructure in the Northern Metropolis—estimated to provide about 500,000 homes—and publish roadworks milestones for redevelopment projects, such as Wah Fu Estate gazettal in early 2027 and commencement in mid-2028; and fourth, publish quarterly updates on waiting times and transport connectivity at newly occupied estates.\n\nIn conclusion, accelerating public housing supply is worthy of support, with the foremost condition that a clear housing ladder and supporting transport infrastructure are delivered in tandem.",
       "sample_note": "五步範文：立場、兩段理據、反駁、建議、短結；對齊記憶卡必記 Facts 與五步答題線（更新至 2026-12-03）。",
       "vocab_phrases": {
         "terms": [
@@ -5534,7 +5534,7 @@
     {
       "id": "housing",
       "theme": "房屋",
-      "example": "綜合公屋輪候約 4.8 年，目標 2027 約 4.5；未來五年公營（連簡約）約 19.6 萬伙。",
+      "example": "截至 2026 年 9 月底綜合公屋輪候降至 4.4 年（較 6 月 4.8 年跌 0.4 年，提早達 4.5 年目標）；未來五年公營（連簡約）約 19.6 萬伙。",
       "measure": "公營優先＋約 2500 公頃熟地靈活調配；簡約公屋設轉入傳統公屋／資助出售階梯。",
       "tie": "證明加快供應可行，但須梯級化＋配套。"
     },

@@ -456,7 +456,7 @@
 
   async function loadBriefs() {
     try {
-      const res = await fetch("./data/briefs.json?v=20261204c", { cache: "no-store" });
+      const res = await fetch("./data/briefs.json?v=20261204d", { cache: "no-store" });
       if (!res.ok) throw new Error(String(res.status));
       const data = await res.json();
       if (!Array.isArray(data?.briefs)) throw new Error("Missing briefs");
