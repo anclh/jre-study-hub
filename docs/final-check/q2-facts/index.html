@@ -15,8 +15,26 @@
       border-radius: 6px;
       background: var(--color-paper);
       color: var(--color-ink);
+      font-size: var(--text-small);
+      line-height: 1.55;
+      overflow-wrap: anywhere;
     }
-    .qf-rec strong {
+    .qf-rec-head {
+      margin: 0 0 .25rem;
+      color: var(--color-jade-deep);
+    }
+    .qf-rec-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: .25rem;
+    }
+    .qf-rec-list li {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .qf-rec-list strong {
       color: var(--color-jade-deep);
     }
   </style>
@@ -35,7 +53,7 @@
     <header class="fc-header">
       <p class="fc-kicker">FINAL CHECK · Q2 MUST-REMEMBER FACTS (AS OF 2026-12-04)</p>
       <h1>Q2 必記政策事實｜Must-remember Facts</h1>
-      <p class="fc-lede">依現行 Q2 題庫 <span lang="en">n1–47</span> 順序整理（共 47 題，正式題庫未改）。全部 47 題（含 #4）統一為<strong>兩項必記政策事實</strong>（含日期與狀態）＋一段<strong>點用（答題思路）</strong>＋一段<strong>建議（考試建議）</strong>＋官方來源。</p>
+      <p class="fc-lede">依現行 Q2 題庫 <span lang="en">n1–47</span> 順序整理（共 47 題，正式題庫未改）。全部 47 題（含 #4）統一為<strong>兩項必記政策事實</strong>＋一段<strong>點用</strong>＋<strong>四格公式考試建議（①誰做 ②機制 ③緩衝 ④雙指標檢討）</strong>＋官方來源。</p>
       <nav class="qf-jump" aria-label="題號分組跳轉">
         <a href="#group-1">1–16 房屋／醫療／交通／青年</a>
         <a href="#group-2">17–32 灣區／創科／社福／醫療</a>
@@ -60,7 +78,15 @@
             <p class="qf-fact"><strong>輪候時間（現行）：</strong>截至 <strong>2026 年 9 月底</strong>，公屋綜合輪候時間降至 <strong>4.4 年</strong>（計及傳統公屋及簡約公屋）。</p>
             <p class="qf-fact"><strong>未來供應（規劃）：</strong>2026《施政報告》預計未來五年公營房屋（連簡約公屋）總供應約 <strong>19.6 萬伙</strong>。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以 4.4 年與 19.6 萬伙論證過渡加公營供應有助緩解輪候，但須平衡「簡約公屋過渡」不等於「傳統公屋即時達標」。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>訂明簡約公屋轉入傳統公屋階梯，並令北都熟地與交通同步落成。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由房屋局牽頭，聯同房委會及營運簡約公屋之非政府機構</li>
+                <li><strong>② 機制：</strong>訂明簡約公屋住戶轉入傳統公屋的限時銜接階梯，並同步北都熟地與基建交付。</li>
+                <li><strong>③ 緩衝：</strong>為臨近搬遷期限而仍未獲編配傳統公屋之家庭設過渡續期緩衝。</li>
+                <li><strong>④ 檢討：</strong>先試行新增銜接安排並訂基線，追蹤「傳統公屋實際輪候月數」及「簡約公屋重複搬遷／空置率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/20/P2026112000296.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-20) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -75,7 +101,15 @@
             <p class="qf-fact"><strong>登記與寬限（已生效＋過渡）：</strong>簡樸房首年免費登記至 <strong>2027-02-28</strong>，已登記現存分間單位其後享 <strong>36 個月</strong>寬限期（2027-03 至 2030-02）。</p>
             <p class="qf-fact"><strong>進度與執法原則（2026-10 報道）：</strong>報道指截至 2026-10 底已登記逾 <strong>7.5 萬間</strong>（約七成）；房屋局表示執法將權衡安全風險、違規情況及公屋供應，非即時全面取締。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證分階段執法須兼顧安全底線與基層安置緩衝，反對認證未齊時一刀切。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>登記截止前加強九龍高密度區支援，按風險定執法次序並銜接過渡屋安置。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由房屋局牽頭，聯同屋宇署及九龍高密度區社福隊</li>
+                <li><strong>② 機制：</strong>按安全風險分級訂立執法次序，並設認證申請限時服務承諾。</li>
+                <li><strong>③ 緩衝：</strong>對合資格低收入租戶設安置過渡期，並為業主提供簡化技術支援。</li>
+                <li><strong>④ 檢討：</strong>先試行分級執法並訂基線，追蹤「高風險劣質劏房清零率」及「基層租金升幅／迫遷求助率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202603/01/P2026022800497.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-03-01) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -90,7 +124,15 @@
             <p class="qf-fact"><strong>急症分流變化（現行）：</strong>改革於 <strong>2026-01-01</strong> 生效；首 10 個月第 5 類非緊急急症求診按年跌 <strong>17.5%</strong>（屬求診量變化，非已證實無延誤求醫）。</p>
             <p class="qf-fact"><strong>費用減免規模（現行）：</strong>同期全額醫療費用減免受惠人次增至逾 <strong>25 萬人</strong>，涉款約 <strong>9 億港元</strong>（反映安全網擴大，不能單獨當成改革全面成功）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以 17.5% 跌幅論證收費分流初見方向，但須平衡基層負擔及延誤求醫風險。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>醫衞局定期分開公布求診量、減免覆蓋與臨床延誤指標，補齊數據再檢討下階段。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由醫務衞生局牽頭，聯同醫院管理局及基層醫療署</li>
+                <li><strong>② 機制：</strong>於現有收費改革上增設跨院實時減免審批與夜間分流提示機制。</li>
+                <li><strong>③ 緩衝：</strong>為經濟困難及急症邊緣個案設即場豁免緩衝及事後覆核通道。</li>
+                <li><strong>④ 檢討：</strong>先試行優化審批並訂基線，追蹤「第5類急症分流比率」及「延誤求醫／豁免覆核改判率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/18/P2026111800413.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-18) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -105,7 +147,15 @@
             <p class="qf-fact"><strong>照顧者負荷與議案（2026-12-03，無約束力議案）：</strong>立法會通過「全面加強支援照顧者」無約束力議案；勞福局指以早識別、擴渠道及科技推進，並強調放寬津貼須顧及<strong>財政可持續性及防重疊</strong>（民間調查指 71.7% 日均照顧 ≥9 小時）。</p>
             <p class="qf-fact"><strong>社區券與關愛隊（計劃＋現行）：</strong>計劃 <strong>2027–28 年度</strong>起增社區照顧服務券 <strong>2,000 張至 18,000 張</strong>；截至 <strong>2026-09 底</strong>，各區關愛隊已接觸逾 <strong>13.4 萬名</strong>獨居／雙老及照顧者住戶。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以照顧者負荷過重論證居家安老須配套減壓，同時以政府財政把關作平衡。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>用關愛隊及大數據早識別高危戶、審視「照顧者證」及簡化 24 小時緊急暫託，並確保服務券人手跟上。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由勞工及福利局牽頭，聯同社會福利署及各區關愛隊</li>
+                <li><strong>② 機制：</strong>按照顧時數與風險分級審批照顧者支援，並簡化 24 小時緊急暫託配對。</li>
+                <li><strong>③ 緩衝：</strong>為未領證或突發失援家庭設免審查緊急暫託緩衝及熱線轉介支援。</li>
+                <li><strong>④ 檢討：</strong>先於指定地區試行優化方案並訂基線，追蹤「高危照顧者接觸及暫託使用率」及「社工負荷／重疊資助率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202612/03/P2026120300299.htm" target="_blank" rel="noopener">官方來源：勞福局總結發言 (2026-12-03) ↗</a>
               <a href="https://www.info.gov.hk/gia/general/202612/02/P2026120200408.htm" target="_blank" rel="noopener">地區治理專組／關愛隊 (2026-12-02) ↗</a>
@@ -122,7 +172,15 @@
             <p class="qf-fact"><strong>校園與基層（現行）：</strong>「醫教社同心協作計劃」由精神科人員、教師及社工跨專業支援學生；<strong>醫健通</strong>登記逾 <strong>650 萬人</strong>（約佔人口 87%）。</p>
             <p class="qf-fact"><strong>家庭醫學擴容（計劃）：</strong>2026《施政報告》擬明年起每年增約 <strong>22 萬個</strong>家庭醫學門診名額（含約 1 萬夜診）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證「基層分流＋跨專業早識別」可紓緩專科輪候，但人手與承接能力仍是樽頸。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>以地區康健中心統籌初篩並經醫健通追蹤轉介時限與流失率，同步擴充社康護士。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由基層醫療署牽頭，聯同醫院管理局及地區康健中心</li>
+                <li><strong>② 機制：</strong>經醫健通設跨專業分流限時轉介承諾，統籌「醫教社」與地區篩查。</li>
+                <li><strong>③ 緩衝：</strong>為數碼弱勢長者保留電話及現場登記雙軌支援與覆檢通道。</li>
+                <li><strong>④ 檢討：</strong>先試行新增轉介機制並訂基線，追蹤「高危個案準時轉介率」及「專科／社康護士流失率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202610/07/P2026100700450.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-10-07) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -137,7 +195,15 @@
             <p class="qf-fact"><strong>回收與棄置（現行統計）：</strong>2024 年都市固體廢物回收率升至 <strong>34%</strong>（2020 年為 28%），2025 年日均棄置約 <strong>10,326 公噸</strong>。</p>
             <p class="qf-fact"><strong>藍圖目標與收費狀態（目標＋現行）：</strong>《廢物藍圖 2035》中期目標把回收率升至約 <strong>55%</strong>；垃圾收費現屬<strong>暫停</strong>而非取消，保留作必要時啟用之後備工具。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以回收率升至 34% 論證配套先行有效，但距 55% 目標仍有落差。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>先鞏固廚餘及智能回收網，保留收費作後備工具，日後由工商處先行試點。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由環境及生態局牽頭，聯同環保署及工商物業／屋苑管理機構</li>
+                <li><strong>② 機制：</strong>先擴充智能回收點與乾淨回收獎勵，並保留收費作工商處所試點備用工具。</li>
+                <li><strong>③ 緩衝：</strong>對低收入戶及人手不足的舊樓物管設指定袋豁免或過渡技術支援。</li>
+                <li><strong>④ 檢討：</strong>先試行工商試點並訂基線，追蹤「都市固體廢物回收率」及「非法棄置宗數／物管合規成本」，達標才全面推行。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-12-02) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -152,7 +218,15 @@
             <p class="qf-fact"><strong>自提點試點（現行）：</strong>2026 年 3 月推出的網購自提點即場回收已擴至 <strong>22 個點、6 間企業</strong>，截至 2026-10 回收 <strong>49 公噸</strong>；另跨行業《減少使用包裝約章》減用約 <strong>13,000 噸</strong>（非純網購）。</p>
             <p class="qf-fact"><strong>立法方向（研究）：</strong>政府正借鑑內地 2026-07 快遞包裝國標，與業界研究本地立法可行性（未立法）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證治理網購包裝須「源頭＋便利回收」並行，避免把自願試點與跨行業減量混談。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>在高流量自提點加密清運並公開物料去向，同時按貨品易碎風險研究分階段標準。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由環境保護署牽頭，聯同主要電商平台及物流自提點企業</li>
+                <li><strong>② 機制：</strong>於高流量自提點加密即場回收清運，並按貨品易碎風險研分級包裝標準。</li>
+                <li><strong>③ 緩衝：</strong>對中小網商及跨境小包設適應過渡期及可重用包材採購支援。</li>
+                <li><strong>④ 檢討：</strong>先於試點自提點訂基線，追蹤「包裝物料純回收噸數／重用率」及「貨損率／中小商戶包裝成本」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-12-02) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -167,7 +241,15 @@
             <p class="qf-fact"><strong>三牌與司機證（現行）：</strong>平台、司機及車輛分別發牌；<strong>司機許可證</strong>於 <strong>2026-11-30</strong> 起接受申請且<strong>不設上限</strong>。</p>
             <p class="qf-fact"><strong>車輛配額上限（籌備／法定）：</strong><strong>車輛許可證</strong>法定上限 <strong>10,000 個</strong>，擬 <strong>2027 年初</strong>公開申請，若超額由運輸署以抽籤分配。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證「司機不設限＋車輛設上限」旨在兼顧運力彈性與路面承載，平衡網約車與的士競爭。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>按候車時間與載客率定期檢討配額，並強化平台保險與安全把關。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由運輸及物流局牽頭，聯同運輸署及持牌網約平台</li>
+                <li><strong>② 機制：</strong>按候車時間與載客率定期檢討車輛配額，並訂明平台保險與驗車限時承諾。</li>
+                <li><strong>③ 緩衝：</strong>為現有合資格司機設考牌過渡期及牌照申請覆核機制。</li>
+                <li><strong>④ 檢討：</strong>先於首輪發牌訂基線，追蹤「繁忙時段平均候車時間」及「司機淨收入變化／平台合規成本」，達標才調整配額。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/26/P2026112600455.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-26) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -182,7 +264,15 @@
             <p class="qf-fact"><strong>北都創科布局（規劃）：</strong>北部都會區約 <strong>3 萬公頃</strong>、劃分四大區域推進，其中新田科技城提供約 <strong>210 公頃</strong>創科用地（不含河套）。</p>
             <p class="qf-fact"><strong>跨境鐵路基建（目標）：</strong>北環綫目標於 <strong>2034 年或之前</strong>主支綫同步通車，估算開支約 <strong>862 億港元</strong>，打通創科與市區連接。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證北都為長遠創科主引擎，但須平衡基建回籠慢與市區創科斷層風險。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>明確河套（研發）與新田（中試）分工，保留市區孵化空間並設鐵路及熟地里程碑。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由發展局及創新科技及工業局牽頭，聯同港鐵公司及科技園公司</li>
+                <li><strong>② 機制：</strong>明確河套研發與新田原型中試分工，並對批地及環評設限時協調節點。</li>
+                <li><strong>③ 緩衝：</strong>在北都熟地交付前保留市區創科孵化空間作過渡緩衝。</li>
+                <li><strong>④ 檢討：</strong>先按階段訂立基線，追蹤「熟地及鐵路里程碑準時交付率」及「中小創科企業搬遷成本／空置率」，達標才推下期。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202505/28/P2025052800554.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2025-05-28) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -197,7 +287,15 @@
             <p class="qf-fact"><strong>部門落地成效（現行）：</strong>「AI 效能提升組」已促成約 <strong>30 個</strong>部門項目，如運輸署網上預約輪候縮約一半、食環署處理垃圾投訴縮時最多七成。</p>
             <p class="qf-fact"><strong>跨部門系統（研究）：</strong>2026《施政報告》提出研究建設 <strong>「AI 城市大腦」</strong> 綜合城市管理系統，整合工務、交通、環境及應急大數據。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以現有減時成效論證 AI 可提升公共效率，但高風險審批不可盲目自動化。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>先攻查詢及分流用例，規定對外 AI 標明來源與設人工覆核，並把私隱合規列為上線門檻。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由數字政策辦公室牽頭，聯同各決策局及個人資料私隱專員公署</li>
+                <li><strong>② 機制：</strong>先於查詢及分流用例推行 AI 沙盒，規定對外系統標明來源及通過私隱評估。</li>
+                <li><strong>③ 緩衝：</strong>對高風險行政審批強制保留人工覆核及市民申請覆檢機制。</li>
+                <li><strong>④ 檢討：</strong>先試行新增管治守則並訂基線，追蹤「查詢處理縮時率」及「AI 誤判覆核改判率／資安事件數」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.policyaddress.gov.hk/2026/tc/chapter8.html" target="_blank" rel="noopener">官方來源：2026 施政報告 Ch.VIII ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -212,7 +310,15 @@
             <p class="qf-fact"><strong>強制工傷保（草案／未生效）：</strong>《數碼平台工作者補償條例草案》於 <strong>2026-11-27</strong> 刊憲（擬 12-09 首讀），規定平台為工作者投購工傷保，現尚未生效。</p>
             <p class="qf-fact"><strong>執法憑證責任（草案／未生效）：</strong>草案同時要求平台保存工作者接單及工時紀錄並發出付款憑據，以便界定補償責任與執法查核。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證法定投保可補齊零工工傷缺口，但須防平台把合規成本轉嫁送遞員或壓縮接單。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>統一可下載的跨平台工時紀錄格式，並為重傷短工時個案保留基本保障與覆核。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由勞工及福利局牽頭，聯同勞工處及主要外賣／物流平台</li>
+                <li><strong>② 機制：</strong>推行法定工傷投保同時統一可下載跨平台接單工時紀錄標準。</li>
+                <li><strong>③ 緩衝：</strong>為重傷但短工時個案設基本保障門檻及勞資審裁覆核緩衝。</li>
+                <li><strong>④ 檢討：</strong>法案通過後先試行首階段並訂基線，追蹤「工傷獲賠及準時結案率」及「平台扣減單價或縮單轉嫁率」，達標才全面推行。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-27) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -227,7 +333,15 @@
             <p class="qf-fact"><strong>共創明「Teen」（現行）：</strong>第 5 期於 <strong>2026-10-30</strong> 起招募約 <strong>4,000 名</strong>弱勢初中生，結合師友配對、個人發展規劃與財政支援。</p>
             <p class="qf-fact"><strong>畢業生職位計劃（計劃）：</strong>政府擬 <strong>2027 年首季</strong>起兩年內提供 <strong>1 萬個</strong>至少 6 個月全職畢業生職位，要求超出企業現有人手及常規招聘。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證短期師友及薪金補貼可助青年起步，但須防企業借補貼替代常規招聘。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>嚴核職位屬額外新增，並把資助與在職培訓及 6 個月後留任率 KPI 掛鈎。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由勞工及福利局及民政及青年事務局牽頭，聯同僱主商會及中學</li>
+                <li><strong>② 機制：</strong>規定政府資助畢業生職位必須超出企業常規招聘紀錄並採階梯撥款。</li>
+                <li><strong>③ 緩衝：</strong>為中小企申請及培訓導師安排提供簡化行政與津貼過渡支援。</li>
+                <li><strong>④ 檢討：</strong>先於首輪計劃訂基線，追蹤「6 個月後留任率」及「替代常規招聘比率／企業行政負荷」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202610/30/P2026103000235.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-10-30) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -242,7 +356,15 @@
             <p class="qf-fact"><strong>消防修例（草案）：</strong>2026-11 提出兩項消防修訂條例草案，擬引入消防裝置責任人制度及就清晰違例引入定額罰款。</p>
             <p class="qf-fact"><strong>大型維修審批（擬議）：</strong>發展局另擬把大型樓宇維修獨立列為新工程類別，並於開工前事前審批施工方案及臨時保護措施。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證火災後須從「釐清責任＋簡化罰則」堵漏，同時平衡舊樓法團合規能力。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>配合擬設的維修支援局協助小業主審標與監工，並按樓宇風險分級巡查。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由保安局及發展局牽頭，聯同消防處、屋宇署及舊樓法團支援機構</li>
+                <li><strong>② 機制：</strong>按樓宇樓齡及風險分級巡查，並把大型維修施工方案納入開工前限時審批。</li>
+                <li><strong>③ 緩衝：</strong>為欠缺專業知識的舊樓法團提供免費技術核對及合規寬限期。</li>
+                <li><strong>④ 檢討：</strong>修例通過後先試行分級審批並訂基線，追蹤「高風險違例糾正率」及「小業主分攤費用增幅／工程延誤率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/24/P2026112400239.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-24) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -257,7 +379,15 @@
             <p class="qf-fact"><strong>兩蚊兩折門檻（現行）：</strong>自 <strong>2026-04-03</strong> 起實施調整，受惠對象不變；成人票價 <strong>≤$10</strong> 仍付 <strong>$2</strong>，<strong>&gt;$10</strong> 則付成人票價<strong>兩折</strong>。</p>
             <p class="qf-fact"><strong>政策調整目的（現行）：</strong>措施旨在保留長者及合資格人士日常短途保障，同時抑制「長車短搭」，紓緩公共財政補貼開支壓力。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證分級補貼在財政可持續與保留短途福利之間取平衡，惟偏遠長者必要出行成本上升。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>定期比較補貼與自付變化，必要時為覆診或復康長者設針對性支援。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由勞工及福利局牽頭，聯同運輸署及主要公共交通營辦商</li>
+                <li><strong>② 機制：</strong>在現行「兩蚊兩折」上針對偏遠覆診長者試行交通補貼或點對點接駁支援。</li>
+                <li><strong>③ 緩衝：</strong>為低收入或高頻次覆診長者設自付上限豁免及申請覆核機制。</li>
+                <li><strong>④ 檢討：</strong>先試行新增支援並訂基線，追蹤「長者必要覆診出行達標率」及「財政補貼增長／長車短搭比例」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202603/23/P2026032300131.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-03-23) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -272,7 +402,15 @@
             <p class="qf-fact"><strong>獎勵金與現況（現行）：</strong>2025 年總和生育率為 <strong>0.73</strong>；新生嬰兒獎勵金延長至 <strong>2029-10-24</strong>，2026-09-16 起第 2 名及以後子女增至 <strong>3 萬元</strong>（截至 2026-10 底已發放約 16.22 億元）。</p>
             <p class="qf-fact"><strong>稅務與託兒（擬議＋現行）：</strong>子女免稅額增至 16 萬元及印花稅寬免（上限 2 萬元）須待 <strong>2027 年草案</strong>；課餘託管已擴至 <strong>28 所中心</strong>（近 1,200 名額）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以 0.73 生育率論證單靠一次性現金難扭轉趨勢，須區分已落實獎金與待立法稅務優惠。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>以託兒名額、住屋優先及家庭友善職場為主軸，現金獎金只作輔助。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由政務司司長辦公室及勞工及福利局牽頭，聯同社會福利署及僱主團體</li>
+                <li><strong>② 機制：</strong>以公營託兒名額配對及企業家庭友善措施認證為主，現金獎金作輔助。</li>
+                <li><strong>③ 緩衝：</strong>為輪候託兒或雙職父母提供彈性居家／臨時託兒過渡服務。</li>
+                <li><strong>④ 檢討：</strong>先試行擴展託兒配對並訂基線，追蹤「0–3 歲託兒名額滿足率」及「政府開支負擔／職場人手缺口」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/25/P2026112500259.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-25) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -287,7 +425,15 @@
             <p class="qf-fact"><strong>IANG 不設上限（現行）：</strong>本港勞動人口於 2018 年見頂；IANG 提供 <strong>2 年</strong>求職期且<strong>不設配額</strong>，須獲聘方可續簽。</p>
             <p class="qf-fact"><strong>累計留才規模（2026-11 報道）：</strong>報道指各項人才計劃累計逾 <strong>32 萬人</strong>抵港，當中約 <strong>2.5 萬名</strong>非本地畢業生透過 IANG 留港。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證不設上限可靈活補齊勞動力，但須回應本地畢業生對就業擠壓的憂慮。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>定期按行業公布本地生與 IANG 受聘及續簽率，把大學學額對齊短缺產業並設檢討觸發點。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由勞工及福利局及教育局牽頭，聯同入境事務處及八大院校</li>
+                <li><strong>② 機制：</strong>按行業人力短缺清單定期檢視 IANG 續簽及大學學額對齊機制。</li>
+                <li><strong>③ 緩衝：</strong>為應屆本地及非本地畢業生提供對等就業配對支援與過渡求職期。</li>
+                <li><strong>④ 檢討：</strong>先試行行業數據追蹤並訂基線，追蹤「本地與 IANG 畢業生受聘及留港率」及「指定行業薪酬擠壓／空缺率」，達標才維持現行口徑。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.gov.hk/tc/residents/immigration/nonpermanent/applyiang/npr.htm" target="_blank" rel="noopener">官方來源：GovHK IANG ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -307,7 +453,15 @@
             <p class="qf-fact"><strong>跨境醫療與安老（現行）：</strong>長者醫療券已擴至大灣區指定醫療機構，並設<strong>廣東院舍照顧服務計劃</strong>提供跨境安老選項。</p>
             <p class="qf-fact"><strong>創科園區協作（現行）：</strong>河套深港科技創新合作區採「一河兩岸、一區兩園」，港方園區已於 <strong>2025 年</strong>起投入運作。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證善用灣區資源可擴闊長者選擇，但須平衡醫療標準銜接、急症回港及長者適應顧慮。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>堅持「自願、可逆」原則，擴大認可機構名單並設清晰投訴與「試住」銜接。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由醫務衞生局及勞工及福利局牽頭，聯同大灣區合作城市相關部門及認可院舍</li>
+                <li><strong>② 機制：</strong>擴大認可醫療與院舍名單並設跨境病歷互通及定期服務巡查。</li>
+                <li><strong>③ 緩衝：</strong>堅持自願可逆原則，設跨境「試住」緩衝期及緊急返港就醫綠色通道。</li>
+                <li><strong>④ 檢討：</strong>先試行新增機構並訂基線，追蹤「跨境服務使用者續用及滿意率」及「跨境轉介延誤／申訴覆核率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202606/17/P2026061700586.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-06-17) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -322,7 +476,15 @@
             <p class="qf-fact"><strong>監管沙盒試點（現行試點）：</strong>政府於 <strong>2025 年 3 月</strong>啟動低空經濟「監管沙盒」，首批 <strong>38 個</strong>試點涵蓋離島醫療配送及基建巡檢（非全港開放）。</p>
             <p class="qf-fact"><strong>沙盒 X 進階測試（現行試點）：</strong>隨修訂令於 2025-07 生效，政府再推<strong>「監管沙盒 X」</strong>測試跨境低空飛行、載人航空器及重型無人機。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證監管沙盒可在可控空域累積安全數據，但高密度市區面臨噪音、私隱及墜落風險。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>分階段設航道禁飛區與強制第三者責任保險，並公開試點安全事故紀錄再擴大開放。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由運輸及物流局牽頭，聯同民航處及數碼港／創科試點企業</li>
+                <li><strong>② 機制：</strong>於監管沙盒內分級劃設離島及非民居航道，並強制要求第三者責任保險。</li>
+                <li><strong>③ 緩衝：</strong>對民居上空設禁飛時段緩衝及噪音與墜落投訴即時叫停機制。</li>
+                <li><strong>④ 檢討：</strong>先於沙盒 X 試點訂基線，追蹤「準時安全飛行達標率」及「噪音私隱投訴成立率／保險合規成本」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202503/20/P2025032000179.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2025-03-20) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -337,7 +499,15 @@
             <p class="qf-fact"><strong>私醫透明度（建議／未立法）：</strong>醫衞局建議 2026 年底前訂立規例（私院最快 <strong>2027-08</strong> 分階段推行），須提供中英收費表及書面預算，實際收費超預算 <strong>20% 或以上</strong>須書面解釋（尚未立法）。</p>
             <p class="qf-fact"><strong>跨界對照（現行守則）：</strong>獸醫界目前無診所發牌，主要靠 <strong>2026-02《獸醫守則》</strong>要求治療前估價及備價目表（與人類私醫屬不同制度）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證強制預算與超支解釋可保障病人知情權，同時須平衡臨床變數與審計合規成本。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>統一收費表項目並分階段支援機構過渡，監察合規成本有否轉嫁病人。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由醫務衞生局牽頭，聯同衞生署及私家醫院聯會</li>
+                <li><strong>② 機制：</strong>規定常見程序採統一中英收費表格式，並對超預算 20% 設強制書面解釋。</li>
+                <li><strong>③ 緩衝：</strong>先由私家醫院試行並給予診所較長過渡期，對緊急突發手術設合理豁免。</li>
+                <li><strong>④ 檢討：</strong>規例訂立後先於首階段醫院訂基線，追蹤「預算與實收偏差達標率」及「行政申報成本／價格轉嫁率」，達標才推至診所。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202505/09/P2025050900402.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2025-05-09) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -352,7 +522,15 @@
             <p class="qf-fact"><strong>分階段狀態（現行＋試行）：</strong>中學三層應急機制於 <strong>2025-12</strong> 起恆常化，小四至小六則於 <strong>2025/26 及 2026/27 學年試行</strong>。</p>
             <p class="qf-fact"><strong>轉介接獲宗數（2026-07 底）：</strong>截至 2026-07 底，校外支援隊及醫管局精神科分別接獲 <strong>855 宗</strong>及 <strong>547 宗</strong>轉介（屬轉介宗數，不可相加）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證分層轉介有助早識別高危學童，但須嚴格區分中學恆常與高小試行，亦須檢視醫管局承接樽頸。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>分開公布兩類轉介跟進時間，待檢討試行成效再決定小學應否恆常化。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由教育局牽頭，聯同醫務衞生局、醫管局及校本教育心理學家</li>
+                <li><strong>② 機制：</strong>於高小試行期訂立校外支援隊及醫管局緊急個案的限時接見承諾。</li>
+                <li><strong>③ 緩衝：</strong>為不願即時轉介醫院的家庭保留校內社工跟進緩衝及家長同意覆核。</li>
+                <li><strong>④ 檢討：</strong>先於高小試行期訂基線，追蹤「高危個案準時接見率」及「教師與醫管局前線工作負荷」，達標才將小學機制恆常化。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202610/07/P2026100700450.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-10-07) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -367,7 +545,15 @@
             <p class="qf-fact"><strong>公屋達標覆蓋（現行）：</strong>截至 <strong>2026 年 11 月底</strong>，全港 <strong>223 個</strong>公共屋邨已安裝逾 <strong>1,400 個</strong>智能廚餘桶，提前達致「一座一桶」。</p>
             <p class="qf-fact"><strong>收集量增長（現行統計）：</strong>2026 年上半年本港日均收集廚餘約 <strong>400 公噸</strong>，較 2025 年上升約 <strong>14%</strong>。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以硬件達標及收集量上升論證便利設施能帶動參與，但壞機、異味與下游處理仍是長遠考驗。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>同時公布屋邨使用率與機件修復時限，並銜接有機資源回收中心產能。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由環境保護署牽頭，聯同房屋署及智能廚餘機承辦商</li>
+                <li><strong>② 機制：</strong>於「一座一桶」達標後把機件維修限時（如 48 小時）納入承辦商績效合約。</li>
+                <li><strong>③ 緩衝：</strong>在智能桶故障或維修期間即時提供備用腳踏桶以防中斷回收。</li>
+                <li><strong>④ 檢討：</strong>先試行優化維護合約並訂基線，追蹤「智能桶正常運作率／屋邨參與率」及「維修開支／異味投訴成立率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202612/02/P2026113000451.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-12-02) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -382,7 +568,15 @@
             <p class="qf-fact"><strong>獨立監管與預審（籌備／擬議）：</strong>政府於 2026-11 提出設立<strong>「樓宇維修支援及服務局」</strong>及<strong>三張預審名單</strong>（驗樓、監督顧問及承建商）。</p>
             <p class="qf-fact"><strong>代辦招標與覆核（籌備／擬議）：</strong>改革方案擬由局方代辦招標評標、覆核工程範圍及費用估算（擬議法例尚未通過）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證獨立預審與代辦招標可打破資訊不對稱及圍標，同時須防名單過窄削弱競爭或取代業主自主。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>公開預審準則與抽查工程變更，保留業主大會最終決定權。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由發展局牽頭，聯同市建局／擬設樓宇維修支援局及專業學會</li>
+                <li><strong>② 機制：</strong>公開三張預審名單評分準則，並規定大額工程變更須經獨立覆核。</li>
+                <li><strong>③ 緩衝：</strong>保留業主大會對工程方案的最終決定權，並為中小承建商設合理入圍門檻。</li>
+                <li><strong>④ 檢討：</strong>新局成立後先於指定舊樓試行並訂基線，追蹤「圍標異常或大幅超支率」及「維修輪候時間／中小承建商參與率」，達標才全面推行。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/24/P2026112400508.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-24) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -397,7 +591,15 @@
             <p class="qf-fact"><strong>事件與強化措施（現行＋擬議）：</strong>2026-11 外判營運的城市售票網遭入侵（涉約 <strong>130 萬</strong>用戶資料）；政府隨於 <strong>2026-11-30</strong> 公布 <strong>18 項</strong>網安措施，規定 IT 承辦商參加攻防演練並<strong>納入招標評審</strong>。</p>
             <p class="qf-fact"><strong>修例方向（諮詢／未立法）：</strong>當局擬於 <strong>2026-12-21</strong> 就修訂《私隱條例》諮詢立法會，方向含資料保留時限、強制通報及行政罰款（尚未立法）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證「服務可外判、問責不可外判」，須以採購門檻結合修例罰則補齊阻嚇力。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>分階段落實外洩限時通報與保留期限，同時向中小企提供免費掃描以減合規負擔。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由政制及內地事務局及數字政策辦公室牽頭，聯同私隱專員公署及政府 IT 承辦商</li>
+                <li><strong>② 機制：</strong>把攻防演練表現直接納入政府 IT 招標評分，並研究修例設強制外洩通報。</li>
+                <li><strong>③ 緩衝：</strong>為中小企及 NGO 提供免費一次 AI 保安掃描及分階段合規過渡期。</li>
+                <li><strong>④ 檢討：</strong>先試行招標評審並訂基線，追蹤「系統漏洞限時修復率」及「中小企合規成本／投標流標率」，達標才全面推行。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-30) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -412,7 +614,15 @@
             <p class="qf-fact"><strong>法改會檢視（檢視中／未立法）：</strong>法改會電腦網絡罪行小組正檢視現行法律，研究涵蓋深偽（Deepfake）相關網絡詐騙及欺詐行為。</p>
             <p class="qf-fact"><strong>下架權諮詢籌備（擬議／未立法）：</strong>財庫局正籌備就立法賦權下架網上潛在金融詐騙及 AI 虛假內容作公眾諮詢（現仍靠警方聯絡平台下架）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證現有自願下架難追上深偽詐騙速度，但全面事前審查會誤傷正常言論與中小平台。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>採分級規管，先要求大型平台對付費金融廣告實名核實，並訂明下架門檻及誤刪覆核。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由財經事務及庫務局及保安局牽頭，聯同證監會、警方及主要網科平台</li>
+                <li><strong>② 機制：</strong>採分級規管，先要求大型平台對付費金融廣告實名核實並設急件下架通道。</li>
+                <li><strong>③ 緩衝：</strong>訂明清晰執法門檻與平台及發帖者 48 小時誤刪申訴覆核機制。</li>
+                <li><strong>④ 檢討：</strong>先試行實名廣告核實並訂基線，追蹤「假冒金融廣告下架時間」及「誤刪正常內容覆核改判率」，達標才立法賦權。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202607/15/P2026071500328p.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-07-15) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -427,7 +637,15 @@
             <p class="qf-fact"><strong>24x7 央行貨幣結算（現行試行）：</strong>金管局 <span lang="en">EnsembleTX</span> 自 <strong>2026-11-02</strong> 起支援以代幣化央行貨幣進行 <strong>24x7</strong> 銀行間代幣化存款結算。</p>
             <p class="qf-fact"><strong>參與機構擴容（現行試行）：</strong>項目參與機構已增至 <strong>12 間銀行</strong>及 <strong>20 間業界先行者</strong>，屬可控試行階段。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證以沙盒實測 24x7 結算可在提升財資效率與控制系統風險之間取平衡。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>金管局與證監會訂明與現有 RTGS 的銜接標準及非辦公時間流動性要求，達標才擴大用例。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由香港金融管理局牽頭，聯同證監會及參與 Ensemble 銀行公會代表</li>
+                <li><strong>② 機制：</strong>於 EnsembleTX 沙盒訂明代幣化存款與現有 RTGS 的跨行結算及流動性標準。</li>
+                <li><strong>③ 緩衝：</strong>限制試點只限受監管金融機構及合資格專業交易，保留傳統結算雙軌備援。</li>
+                <li><strong>④ 檢討：</strong>先於沙盒新階段訂基線，追蹤「24x7 結算成功率及時延」及「非辦公時間流動性成本／合規負擔」，達標才擴大用例。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/02/P2026110200541.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-02) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -442,7 +660,15 @@
             <p class="qf-fact"><strong>訪港客量回升（現行＋預測）：</strong>2026 年首 9 個月訪港約 <strong>4,070 萬人次</strong>（按年升 12%），全年預測約 <strong>5,380 萬人次</strong>。</p>
             <p class="qf-fact"><strong>跨界統籌與地標（現行＋目標）：</strong>政府透過<strong>旅遊策略委員會</strong>跨界統籌盛事經濟，並於 2026《施政報告》推動西九表演藝術中心等新文化地標。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>以客量回升論證復甦動能，但人流增長不等於過夜及高消費同步提升。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>結合「一程多站」、盛事票尾與特色文化體驗拉高消費，並在熱點分流人潮減低居民滋擾。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由文化體育及旅遊局牽頭，聯同旅遊發展局及餐飲零售業界商會</li>
+                <li><strong>② 機制：</strong>以「旅遊策略委員會」統籌盛事票務與特色街區消費聯動，推動深度過夜遊。</li>
+                <li><strong>③ 緩衝：</strong>於人流熱點設限流及交通分流緩衝，減低對當區居民日常生活的滋擾。</li>
+                <li><strong>④ 檢討：</strong>先於重點盛事季度訂基線，追蹤「過夜旅客人均消費增長」及「熱門景點社區滋擾成立投訴率」，達標才擴展。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/02/P2026110200588p.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-02) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -457,7 +683,15 @@
             <p class="qf-fact"><strong>加速計劃配對（現行）：</strong>「新型工業加速計劃」（2024-09 推出）採<strong>政府 1：企業 2</strong> 配對，每企上限 <strong>2 億港元</strong>（2026-10 統計已支持 9 宗）。</p>
             <p class="qf-fact"><strong>資助計劃階梯（現行）：</strong>「新型工業化資助計劃」支援設新智能生產線，同樣 <strong>1:2 配對</strong>、上限 <strong>1,500 萬港元</strong>（≤280 萬設簡化審批）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證大額配對可降低企業設廠門檻，但公帑須防「重批核、輕產出」。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>分階段綁定里程碑、本地研發崗位及留港人才 KPI，未達標即調整後期撥款。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由創新科技及工業局牽頭，聯同創新科技署及本地生產力促進機構</li>
+                <li><strong>② 機制：</strong>於 1:2 配對資助批核後綁定分期里程碑，達標才發放後期撥款。</li>
+                <li><strong>③ 緩衝：</strong>保留 280 萬以下簡化審批通道，降低中小廠升級智能生產線的門檻。</li>
+                <li><strong>④ 檢討：</strong>先就現行獲批個案訂基線，追蹤「本地高增值研發崗位留存率」及「資助行政審批成本／項目中途退出率」，達標才加碼。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202610/28/P2026102800363.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-10-28) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -472,7 +706,15 @@
             <p class="qf-fact"><strong>收地公告面積（現行程序）：</strong>政府於 <strong>2026-10-29</strong> 張貼河套東面連接道路收地公告，收回 <strong>112 幅私人土地（約 5.7 公頃）</strong>。</p>
             <p class="qf-fact"><strong>復歸政府期限（現行程序）：</strong>公告亦徵用約 113 平方米政府地，並於公告張貼後 3 個月（<strong>2027-01-30</strong>）正式復歸政府。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證收地進度必須緊扣「熟地」交地與道路工程節點，否則易出現部門互等及延誤。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>按季公開收地與安置補償進度表，並設跨局升級機制處理樽頸。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由發展局牽頭，聯同地政總署及土木工程拓展署</li>
+                <li><strong>② 機制：</strong>建立收地復歸與「熟地」移交的跨部門限時對接表，避免工序互等。</li>
+                <li><strong>③ 緩衝：</strong>為受影響居民及墓地遷置提供專責聯絡及法定補償上訴緩衝期。</li>
+                <li><strong>④ 檢討：</strong>先就河套東連工程訂基線，追蹤「復歸至動工交地準時率」及「補償爭議／覆核宗數」，達標才套用至北都其他區。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202610/29/P2026102900313.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-10-29) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -487,7 +729,15 @@
             <p class="qf-fact"><strong>三年獎勵金額（現行試行）：</strong>關愛基金由 <strong>2026-10-01</strong> 起推行為期 3 年先導計劃，離綜援轉領職津最高可分期獲發 <strong>45,000 港元</strong>（第 1–3 年分別 1 萬、1.5 萬、2 萬）。</p>
             <p class="qf-fact"><strong>持續領取門檻（現行試行）：</strong>住戶須於連續 <strong>12 個申領月份</strong>內最少有 <strong>10 個月</strong>獲批職津方可獲發獎勵（無需另行登記）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證階梯式獎勵有助跨越「福利懸崖」，但散工工時波動及託兒缺口易令家庭中途斷格。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>先導期追蹤單親與一般戶續領及重返綜援率，並研究有限度寬限期及託兒配對。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由勞工及福利局牽頭，聯同在職家庭津貼辦事處及社福託兒機構</li>
+                <li><strong>② 機制：</strong>於三年試行期內配對工時紀錄自動核實發放獎勵，並優先銜接社區託兒。</li>
+                <li><strong>③ 緩衝：</strong>研究為受散工工時波動影響的單親戶設有限度寬限月份緩衝。</li>
+                <li><strong>④ 檢討：</strong>先於試行期首年訂基線，追蹤「離綜援後 12 個月持續在職率」及「重返綜援率／審批核對人手負荷」，達標才恆常化。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202607/13/P2026071300281.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-07-13) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -502,7 +752,15 @@
             <p class="qf-fact"><strong>最低工資上調（現行）：</strong><strong>2026-10-03</strong> 或以後簽訂之外傭合約，規定最低工資上調 <strong>2.35%</strong> 至每月 <strong>5,220 港元</strong>。</p>
             <p class="qf-fact"><strong>膳食津貼不變（現行）：</strong>膳食津貼維持每月 <strong>1,236 港元</strong>不變（自 2023 年起維持至今，今次未作調整）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證溫和上調在聘用家庭負擔與維持香港聘傭吸引力之間取平衡，回應工會加薪訴求與僱主凍薪聲音。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>分開定期檢視工資與膳食津貼，並公開檢討指標提升透明度。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由勞工及福利局牽頭，聯同勞工處及外傭僱主與工會代表</li>
+                <li><strong>② 機制：</strong>把最低工資與膳食津貼分開按客觀通脹及市場指標定期檢視並公開理據。</li>
+                <li><strong>③ 緩衝：</strong>為現存合約設生效過渡期（只限新簽合約），避免突然加重現有家庭負擔。</li>
+                <li><strong>④ 檢討：</strong>先試行公開檢討指標並訂基線，追蹤「外傭來港填補空缺滿足率」及「中等入息家庭聘傭負擔／提前解約率」，達標才沿用。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202610/02/P2026100200398.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-10-02) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -517,7 +775,15 @@
             <p class="qf-fact"><strong>條例生效與醫健通（已生效）：</strong>《維持生命治療的預作決定條例》於 <strong>2026-07-31</strong> 生效，醫生可把預設醫療指示（AMD）影像上載醫健通（電子簽署暫無時間表）。</p>
             <p class="qf-fact"><strong>DNACPR 維持紙本（現行）：</strong>不作心肺復甦術命令（DNACPR）仍維持<strong>紙本</strong>（醫管局黃袋法定表格，已轉換逾 <strong>4,800 份</strong>），非全面電子化。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證條例提供清晰法律保障，但「AMD 影像＋紙本 DNACPR」並存易生急救核對落差，切忌誤寫為全面電子化。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>透過每兩年演練統一核對及轉介流程，並加強家屬溝通指引。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由醫務衞生局牽頭，聯同醫院管理局及消防處救護總區</li>
+                <li><strong>② 機制：</strong>建立「醫健通 AMD 影像＋紙本黃袋 DNACPR」前線雙重核對及定期演練機制。</li>
+                <li><strong>③ 緩衝：</strong>於系統故障或未能即時查閱醫健通時，保留急救預設指引及家屬確認緩衝。</li>
+                <li><strong>④ 檢討：</strong>先試行優化核對演練並訂基線，追蹤「急症／救護準確識別預作決定比率」及「醫護核對耗時／家屬爭議宗數」，達標才推全面電子化。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202607/31/P2026073100242.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-07-31) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -532,7 +798,15 @@
             <p class="qf-fact"><strong>生活實驗室實測（現行測試）：</strong>房協已於科學園設立<strong>「樂活安居生活實驗室」</strong>，邀請長者親身試用各類樂齡科技產品並收集意見（2026-11-05 演辭）。</p>
             <p class="qf-fact"><strong>公屋選定試用（擬議）：</strong>2026《施政報告》另擬預留 <strong>1 億港元</strong>，由房委會在選定公屋為高齡獨居及全長者戶試用家居設備（屬擬議，未全面推行）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證先在模擬場景與選定屋邨試用，可驗證易用性與長遠維修成本，避免倉促全港鋪開。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>公開試用故障率與長者滿意度，並釐清日後保養責任再決定擴展。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由創新科技及工業局及房屋局牽頭，聯同房協「樂活安居實驗室」及社福機構</li>
+                <li><strong>② 機制：</strong>先經實驗室篩選易用產品，再於選定公屋以專款試用評估安裝與日常維護流程。</li>
+                <li><strong>③ 緩衝：</strong>為不熟科技長者設免費上門指導及非數碼替代求救設備，並容許退出。</li>
+                <li><strong>④ 檢討：</strong>先於試點公屋訂基線，追蹤「居家意外求助準時響應率」及「設備故障率／日後維修保養成本」，達標才擴展至全港屋邨。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.itib.gov.hk/zh-hk/legislative_council_business/speeches/2026/pr_20261105.html" target="_blank" rel="noopener">官方來源：創科及工業局演辭 (2026-11-05) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -552,7 +826,15 @@
             <p class="qf-fact"><strong>冷靜期與合約上限（諮詢／未立法）：</strong>商經局 2026 年就《商品說明條例》諮詢建議設 <strong>7 個曆日</strong>冷靜期、<strong>14 個曆日</strong>退款期及最長 <strong>2 年</strong>合約（尚未立法）。</p>
             <p class="qf-fact"><strong>修例時間表目標（目標）：</strong>公眾諮詢已於 <strong>2026-08-31</strong> 結束，當局目標於 <strong>2027 年上半年</strong>把修訂法案提交立法會審議。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證法定冷靜期與年期上限可遏止高壓推銷及倒閉損失，同時須平衡中小商戶現金流與合規成本。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>按美容與健身消費額分訂門檻、訂明禁止拆分合約準則並協調銀行簡化退款。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由商務及經濟發展局牽頭，聯同香港海關、消委會及美容健身商會</li>
+                <li><strong>② 機制：</strong>按合約金額分級設 7 日冷靜期及兩年合約上限，並明確禁止拆單規避。</li>
+                <li><strong>③ 緩衝：</strong>為合規中小商戶提供標準合約範本與過渡期，並協調銀行簡化分期退款。</li>
+                <li><strong>④ 檢討：</strong>立法後先於首年執法訂基線，追蹤「預繳消費糾紛成立宗數／退款準時率」及「中小商戶合規及退款手續費負擔」，達標才檢討擴展行業。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.cedb.gov.hk/assets/resources/cedb/consultations-and-publications/Summary_of_proposals-Trade_Descriptions_Ordinance_2026_tc.pdf" target="_blank" rel="noopener">官方來源：商經局 2026 諮詢摘要 PDF ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -567,7 +849,15 @@
             <p class="qf-fact"><strong>居港年期與過渡（已公布＋過渡）：</strong><strong>2025-07</strong> 公布政策規定 <strong>2028/29 學年</strong>起人才受養人須居港滿 <strong>2 年</strong>方享資助大學本地學費，<strong>2027/28 學年</strong>設 <strong>1 年</strong>過渡期。</p>
             <p class="qf-fact"><strong>司法覆核結果（2026-07 報道）：</strong>報道指高等法院於 <strong>2026-07</strong> 駁回 87 個家庭針對過渡安排的司法覆核，確認政策具正當目的。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證設居港年期兼過渡期可平衡公帑公平與家庭規劃，但單一勝訴不代表免於日後爭議。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>推出網上居港期計算工具及多元升學資訊，並定期檢視對吸納人才的影響。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由教育局牽頭，聯同大學教育資助委員會及八大聯招處</li>
+                <li><strong>② 機制：</strong>推出網上居港期預先檢視工具及清晰證明清單，統一各院校審核口徑。</li>
+                <li><strong>③ 緩衝：</strong>維持 2027/28 學年一年過渡期，並為跨境特殊就學個案設覆核通道。</li>
+                <li><strong>④ 檢討：</strong>先於過渡學年訂基線，追蹤「資格爭議與延遲放榜宗數」及「受養人申請流失率／院校行政核對負荷」，達標才全面收緊至兩年。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202507/31/P2025073100288.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2025-07-31) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -582,7 +872,15 @@
             <p class="qf-fact"><strong>24 小時通關（現行）：</strong>皇崗及港珠澳大橋香港口岸提供 <strong>24 小時</strong>旅客清關，其餘陸路口岸按正常時段運作。</p>
             <p class="qf-fact"><strong>高層統籌應變（現行機制）：</strong>重大節假日高峰由<strong>政務司司長層級</strong>跨局統籌，保安局與運物局分工並與內地協商特別通關安排。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證延長通關須與接駁交通及兩地預警同步，否則僅屬一次性動員難應付常態化跨境人流。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>訂立高峰啟動觸發線及「暢順」KPI（輪候時間、疏導準點），高峰後公開檢討。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由保安局牽頭，聯同運輸及物流局、入境處及跨境巴士／鐵路營辦商</li>
+                <li><strong>② 機制：</strong>訂立口岸人流預警觸發線，達標即啟動 24 小時特別通關及加密接駁班次。</li>
+                <li><strong>③ 緩衝：</strong>為行動不便及長者旅客保留人工傳統通道緩衝與緊急滯留疏導點。</li>
+                <li><strong>④ 檢討：</strong>先於重大節假日高峰訂基線，追蹤「繁忙時段口岸平均輪候時間」及「跨境接駁運力成本／口岸人手負荷」，達標才常態化。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/11/P2026111100292p.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-11) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -597,7 +895,15 @@
             <p class="qf-fact"><strong>授權與覆核（現行機制）：</strong>警方「銳眼」AI 人臉識別查閱元數據須按機制申請授權（報道指督察或以上批准）並由合資格警員覆核，不作大規模自動識別。</p>
             <p class="qf-fact"><strong>保存期限上限（現行機制）：</strong>一般閉路電視影片保存不超過 <strong>31 日</strong>，人臉配對時間及地點資料擬保存最多 <strong>180 日</strong>。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證人臉識別可助緝兇尋人，但須以嚴格授權、人工覆核及保存上限防範濫用。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>公開限定罪類門檻、禁止無案日常追蹤，並引入獨立抽查及定期檢視 180 日保存期。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由保安局牽頭，聯同香港警務處及個人資料私隱專員公署</li>
+                <li><strong>② 機制：</strong>限制人臉元數據查閱僅適用於嚴重罪案及高危失蹤搜尋，並設覆核紀錄。</li>
+                <li><strong>③ 緩衝：</strong>嚴禁無案日常追蹤，同時由外部或獨立機制定期抽查授權與 180 日銷毀紀錄。</li>
+                <li><strong>④ 檢討：</strong>先試行獨立抽查機制並訂基線，追蹤「嚴重罪案偵破／尋回失蹤者協助率」及「未達門檻撤回率／公眾私隱申訴成立率」，達標才擴展鏡頭。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.police.gov.hk/ppp_tc/11_useful_info/cctv.html" target="_blank" rel="noopener">官方來源：香港警務處「銳眼」專頁 ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -612,7 +918,15 @@
             <p class="qf-fact"><strong>平裝與標籤附例（已通過分階段）：</strong><strong>2026-09-11</strong> 刊憲附屬法例規定傳統吸煙產品統一平裝及實施實體／數碼完稅標籤，配合過渡期分階段落實。</p>
             <p class="qf-fact"><strong>吸煙率基準（現行統計）：</strong>報道引述本地吸煙率於 2025 年為 <strong>8.5%</strong>（2023 年為 9.1%），距離政府 <strong>7.8%</strong> 目標仍有差距。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證「平裝削品牌吸引＋完稅標籤打私煙」雙管齊下，切忌與 2018 年既有圖像警告混淆。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>實施前向商戶發指引培訓，並分開追蹤包裝與標籤違規及本地戒煙成效。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由醫務衞生局牽頭，聯同衞生署控煙酒辦公室及香港海關</li>
+                <li><strong>② 機制：</strong>配合過渡期向零售商分發實體及數碼完稅標籤驗證工具，雙線打擊私煙。</li>
+                <li><strong>③ 緩衝：</strong>保留既定過渡期讓批發及零售清貨，並設中小報販合規查詢熱線。</li>
+                <li><strong>④ 檢討：</strong>先於過渡期首階段訂基線，追蹤「完稅標籤驗證合格率／本地吸煙率變化」及「白牌煙轉移或小販合規成本」，達標才全面執法。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202609/11/P2026091100647.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-09-11) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -627,7 +941,15 @@
             <p class="qf-fact"><strong>私院擴展覆蓋（現行）：</strong>醫管局透過公私協作把初生嬰兒代謝病篩查擴至私院，截至 <strong>2026-04 底</strong>已為逾 <strong>1,500 名</strong>私院嬰兒篩查（6 間私院參與）。</p>
             <p class="qf-fact"><strong>專科轉介支援（現行）：</strong>香港兒童醫院設立專線，供私家醫院查詢並即時轉介確診罕見病個案跟進治療。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證早篩可把握罕見病治療黃金期，但擴展速度須匹配覆檢及兒童醫院專科承接力。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>訂明異常結果通知與轉介時限 KPI，並以淺白指引向家長解釋初篩異常與確診分別。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由醫務衞生局牽頭，聯同醫院管理局（香港兒童醫院）及參與私家醫院</li>
+                <li><strong>② 機制：</strong>於公私協作合約訂明初篩異常樣本 48 小時內直轉兒童醫院的限時承諾。</li>
+                <li><strong>③ 緩衝：</strong>為家長提供淺白初篩與確診分別解說，並為經濟困難家庭設覆檢減免。</li>
+                <li><strong>④ 檢討：</strong>先就現行 6 間私院協作訂基線，追蹤「異常個案準時轉介及確診率」及「偽陽性重檢負荷／家長焦慮申訴」，達標才擴至全港私院。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202606/03/P2026060300509.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-06-03) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -642,7 +964,15 @@
             <p class="qf-fact"><strong>全面本地製漿（現行）：</strong><strong>2026-10-01</strong> 起香港回收廢紙轉交屯門環保園紙漿廠全面本地製漿（年處理力升至 72 萬公噸），出口配額清零。</p>
             <p class="qf-fact"><strong>保底價與傳導摩擦（現行合約）：</strong>環保署合約訂明前線指定最低收購價（2026-09 公報為 <strong>HK$0.65/公斤</strong>，可按機制調整），惟報道指部分前線僅收 <strong>$0.5–0.6</strong>。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證本地製漿轉型方向正確，但出口清零若欠價格傳導監察，易令中游成本轉嫁前線拾荒者。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>設抽查及申訴機制，把前線實付合規與合約服務費掛鈎，並分開公布回收量與實收價。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由環境保護署牽頭，聯同環保園紙漿廠承辦商及回收業界商會</li>
+                <li><strong>② 機制：</strong>設中游收購價公開抽查及實付憑據核對，把前線最低價合規綁定服務費。</li>
+                <li><strong>③ 緩衝：</strong>為受出口清零影響的中小打包商提供過渡場地或設備轉型技術支援。</li>
+                <li><strong>④ 檢討：</strong>先試行價格抽查並訂基線，追蹤「前線實收達 $0.65/kg 合規率」及「打包商結業率／財政補貼開支」，達標才維持零出口配額。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202609/24/P2026092400690.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-09-24) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -657,7 +987,15 @@
             <p class="qf-fact"><strong>三環節不足（現行檢討）：</strong>發展局於 <strong>2026-11-13</strong> 就瑪麗醫院新臨床大樓升降機工程公布調查，指出<strong>施工、監督及驗收</strong>各有不足。</p>
             <p class="qf-fact"><strong>程序強化與問責（現行跟進）：</strong>建築署已加強檢驗程序，至於涉事承建商及相關人員之紀律處分則須按既定程序決定。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證關鍵公營設施安全不能依賴單一環節把關。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>在招標階段即訂明風險為本的獨立覆驗及缺陷限時通報機制，分開記錄施工、監督與驗收簽署以釐清問責。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由發展局牽頭，聯同建築署及獨立註冊升降機工程師學會</li>
+                <li><strong>② 機制：</strong>於工務工程合約訂明關鍵機電設備須採風險為本的獨立第三方抽驗及限時執修。</li>
+                <li><strong>③ 緩衝：</strong>分開記錄施工、監督與驗收三方簽署，並設安全缺陷暫緩交付緩衝。</li>
+                <li><strong>④ 檢討：</strong>先於建築署新工程試行獨立抽驗並訂基線，追蹤「驗收一次合格率／缺陷修復時間」及「工程延誤日數／額外檢驗成本」，達標才推廣。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/13/P2026111300247.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-13) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -672,7 +1010,15 @@
             <p class="qf-fact"><strong>諮詢與抽查建議（諮詢／擬議）：</strong>民青局 <strong>2026-11-09</strong> 匯報《建築物管理條例》諮詢（收 <strong>550 份</strong>書面意見），建議提前公開委任代表名單及加強抽查。</p>
             <p class="qf-fact"><strong>電子化界線（擬議＋研究）：</strong>當局擬開發<strong>電子委任代表</strong>系統，惟全面電子投票及網上業主大會仍屬中長期研究，<strong>尚未開放</strong>。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證先提高委任透明度與核實門檻，有助在全面電子化前堵截冒簽爭議，同時兼顧長者業主數碼鴻溝。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>試行電子委任時保留紙本與實體支援，並統一兩渠道撤銷規則。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由民政及青年事務局牽頭，聯同民政事務總署及物業管理業監管局</li>
+                <li><strong>② 機制：</strong>於指定大額維修工程先試行電子委任代表確認及會前公開名單。</li>
+                <li><strong>③ 緩衝：</strong>同步保留紙本授權及專人協助長者業主，並訂明電子與紙本統一撤銷規則。</li>
+                <li><strong>④ 檢討：</strong>修例後先於試點大廈訂基線，追蹤「授權票冒簽或無效爭議比率」及「長者業主參與率流失／核對行政負荷」，達標才研全面電子投票。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/09/P2026110900590.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-09) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -687,7 +1033,15 @@
             <p class="qf-fact"><strong>擬議假期時數（擬議／籌備）：</strong>政府預計 <strong>2027-01</strong> 起為政府僱員設每年最多 <strong>12 小時</strong>照顧家庭假，每次 <strong>1–4 小時</strong>（不可跨年累積）。</p>
             <p class="qf-fact"><strong>審批與適用範圍（擬議／籌備）：</strong>一般述明理由即可、合理懷疑濫用才須補交證明；屬政府僱員福利，<strong>非私營機構法定假期</strong>。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證政府帶頭示範有助營造家庭友善文化，但須平衡前線輪班人手壓力與防濫用風險。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>統一「合理懷疑」核實指引及前線替補預案，推行後按部門檢討使用率。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由公務員事務局牽頭，聯同各部門職方代表及前線紀律部隊管理層</li>
+                <li><strong>② 機制：</strong>先於部分行政及非輪班部門試行 12 小時照顧家庭假並統一電子批核紀錄。</li>
+                <li><strong>③ 緩衝：</strong>為前線輪班部門設人手替補預案，並訂明「合理懷疑濫用」的客觀覆核準則。</li>
+                <li><strong>④ 檢討：</strong>先於試行部門訂基線，追蹤「員工申請滿意度／急需放假達標率」及「前線更表人手負荷／懷疑濫用覆核率」，達標才擴至全體政府僱員。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/16/P2026111600410.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-11-16) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -702,7 +1056,15 @@
             <p class="qf-fact"><strong>海帆道公園啟用（現行）：</strong>油尖旺海帆道公園於 <strong>2026-09-30</strong> 開放（約 <strong>1.6 公頃</strong>），結合共融兒童遊樂場及寵物共享設施。</p>
             <p class="qf-fact"><strong>紅磡碼頭雙信封活化（現行）：</strong>前紅磡貨運碼頭約 <strong>1.8 公頃</strong>採「雙信封制」（<strong>技術 70%／價格 30%</strong>）批出約 3 年短租活化，逾半面積作公眾休憩。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證善用熟地與海濱短期活化可快速補齊休憩空間，但須防商業化擠壓公眾使用。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>複製「共融＋寵物共享」及技術標優先模式，並以使用率與投訴宗數監察管理合約。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由發展局及康樂及文化事務署牽頭，聯同海濱事務委員會及短期租約營運商</li>
+                <li><strong>② 機制：</strong>把海濱短租「技術 70%／價格 30%」雙信封制及共融寵物設計納為標準招標範本。</li>
+                <li><strong>③ 緩衝：</strong>強制規定商業活動面積上限及免費公眾時段，防止過度商業化擠壓市民。</li>
+                <li><strong>④ 檢討：</strong>先就現行公園及碼頭租約訂基線，追蹤「場地公眾使用率及活動滿意度」及「衛生噪音投訴成立率／營運商違約率」，達標才複製。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202609/29/P2026092800303.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-09-29) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -717,7 +1079,15 @@
             <p class="qf-fact"><strong>政府不再上訴（現行決定）：</strong>政府於 <strong>2026-09-24</strong> 宣布不再就上訴庭維持撤銷粉嶺高球場 <strong>9.5 公頃</strong>（原擬建 12,000 伙）環評批准的裁決上訴。</p>
             <p class="qf-fact"><strong>土地範圍區分（現行事實）：</strong>整個高球場 <strong>172 公頃</strong>、2023 年收回 <strong>32 公頃</strong>與涉訴 <strong>9.5 公頃</strong>屬不同範圍；日後發展須先檢視諮詢及評估程序。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證加快造地不能跳過法定環評與補充諮詢程序，切忌把單一判決泛化為所有項目結論。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>先補齊生態、水文及古樹評估再按程序決定是否重新諮詢，並訂明批核條件。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由發展局及環境及生態局牽頭，聯同土木工程拓展署及環保署</li>
+                <li><strong>② 機制：</strong>規定重大基建及房屋環評須設補充生態與古樹資料「強制再諮詢」觸發機制。</li>
+                <li><strong>③ 緩衝：</strong>在完成補評與程序檢視前暫緩受爭議地段動工，避免日後司法覆核重來。</li>
+                <li><strong>④ 檢討：</strong>先於北區及同類大型項目訂基線，追蹤「環評程序覆核被推翻率」及「重新諮詢造成的造地延誤月數」，達標才定最終發展規模。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202609/24/P2026092400323p.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-09-24) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -732,7 +1102,15 @@
             <p class="qf-fact"><strong>撤項待核實（待核實）：</strong>山頂光影匯 2026-10 撤項原件（區議會文件站未直接讀取）<strong>待核實</strong>；報道指文體旅局與旅發局檢視後因無迫切需要叫停。</p>
             <p class="qf-fact"><strong>相關生態旅遊（現行，2026-11-30）：</strong>漁護署於 <strong>2026-11-30</strong> 推出涵蓋太平山之「四山」綠色旅遊項目（屬另一項目，不可代證光影匯撤項）。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證在生態敏感或鄰近民居地段推旅遊項目，若欠前置諮詢易致叫停浪費。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>規定動工前須完成區議會、居民及保育團體諮詢並公開回應，同時交代已產開支與物資調撥。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由文化體育及旅遊局牽頭，聯同旅遊發展局、漁護署及中西區區議會</li>
+                <li><strong>② 機制：</strong>建立生態敏感旅遊項目「設計前強制地區＋樹藝專業前置諮詢」清單，未過關不批工程。</li>
+                <li><strong>③ 緩衝：</strong>項目中止或縮減時須公開已產開支及可重用物資調撥方案。</li>
+                <li><strong>④ 檢討：</strong>先就「四山」旅遊及其他郊野項目訂基線，追蹤「項目動工前社區共識達成率」及「前期諮詢造成的開支浪費率／籌備時長」，達標才推新景點。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202611/30/P2026113000245.htm" target="_blank" rel="noopener">相關官方例子：info.gov.hk 四山旅遊 (2026-11-30) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -747,7 +1125,15 @@
             <p class="qf-fact"><strong>議案憲制性質（現行制度）：</strong>立法會<strong>無立法效力議案</strong>屬辯論及促請政府行動之平台，本身不訂立或改變法律，亦不具法律約束力。</p>
             <p class="qf-fact"><strong>2027 附研究要求（待核實）：</strong>報道指 <strong>2027 年起</strong>議員提無立法效力議案須附研究結果及建議，惟未取得立法會一手書面通告，<strong>保留待核實</strong>。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證倡議議案重在凝聚政策討論而非取代立法，加入研究要求有助提升質素，但須防資源差距造成門檻不公。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>訂立簡明研究格式、強化秘書處共享支援及公開政府跟進清單。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由立法會主席及議事規則委員會牽頭，聯同立法會秘書處研究部</li>
+                <li><strong>② 機制：</strong>如推進附交研究要求，宜訂立簡明統一的研究摘要範本並由秘書處提供共享數據支援。</li>
+                <li><strong>③ 緩衝：</strong>為資源有限的議員或小政團設標準豁免門檻，避免研究要求變相阻礙議會提案。</li>
+                <li><strong>④ 檢討：</strong>若落實新規先試行一個立法年度並訂基線，追蹤「議案獲政府具體回應採納率」及「秘書處研究負荷／提案宗數跌幅」，達標才常態化。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.legco.gov.hk/cn/legco-business/council/members-motions.html" target="_blank" rel="noopener">官方來源：立法會無立法效力議案頁 ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
@@ -762,7 +1148,15 @@
             <p class="qf-fact"><strong>現行雙牌照門檻（現行）：</strong>有獎彈珠機營運按實際模式一般須先領<strong>公眾娛樂場所牌照</strong>，再領<strong>有獎娛樂遊戲牌照</strong>。</p>
             <p class="qf-fact"><strong>加強規管研究（研究／未立法）：</strong>加強規管已於 2026-04-29 立法會答覆提及並列入 <strong>2026-05-11</strong> 民政事務委員會議程，屬立法建議、尚未生效。</p>
             <p class="qf-use"><strong>點用（答題思路）：</strong>論證規管新興娛樂須分清現行牌照執法與擬議修例，切忌把委員會議程寫成已生效新法。</p>
-            <p class="qf-use qf-rec"><strong>建議（考試建議）：</strong>先清晰公開現行雙牌門檻加強執法，再針對獎品兌換灰色地帶及青少年影響研究修例。</p>
+            <div class="qf-rec">
+              <p class="qf-rec-head"><strong>建議（考試建議）：</strong></p>
+              <ul class="qf-rec-list">
+                <li><strong>① 誰做：</strong>由民政及青年事務局牽頭，聯同民政事務總署牌照事務處及警方</li>
+                <li><strong>② 機制：</strong>按經營模式釐清並公開雙牌照（公眾娛樂場所＋有獎娛樂遊戲）適用邊界及獎品兌換上限。</li>
+                <li><strong>③ 緩衝：</strong>為現有合規場地設修例過渡期及清晰的牌照申請指引。</li>
+                <li><strong>④ 檢討：</strong>先於現有巡查加緊執法並訂基線，追蹤「無牌或變相現金兌換重犯率」及「中小商戶合規成本／未成年人入場投訴成立率」，達標才推修例。</li>
+              </ul>
+            </div>
             <div class="qf-meta">
               <a href="https://www.info.gov.hk/gia/general/202604/29/P2026042900438.htm" target="_blank" rel="noopener">官方來源：info.gov.hk (2026-04-29) ↗</a>
               <a href="../../q2/?v=20261203f#briefs">連回 Q2 題庫 ↗</a>
