@@ -289,6 +289,14 @@
 }
 
 .flash-lede,
+.bureau-card,
+.bureau-detail,
+.update-list,
+.depts-tag {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .bureau-duty {
   margin: 0;
   line-height: 1.65;
