@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-03",
-    "source": "Obsidian 04-Policy-Bank/Policy bank.md · + Policy Bank 2026-11-02 EnsembleTX / 華富邨 · + 2026-11-03 ai-governance · + Policy Bank 2026-11-17 SCMP Jun–Nov 7 themes & 北環綫／樓宇維修 · + Policy Bank 2026-11-18 SCMP Jul–Oct 5 themes（簡樸房寬限期／冷靜期／公院收費／大學居港規定／綜援轉職獎勵） · + Policy Bank 2026-11-18 SCMP Batch 2（私營醫療收費透明度／外傭最低工資／煙盒平裝／粉嶺高球環評上訴／預設醫療指示及醫健通） · + 2026-11-25 Q2：公營醫療改革／學童心理健康／送遞員工傷／彈珠機／樂齡科技／廚餘收集（只用指定政府事實） · + 2026-11-26 Q2：個人資料收集、保存期限與外判問責 · + 2026-11-26 Q2：AI 詐騙與網上內容監管／低空經濟與無人機物流 · + 2026-11-27 Q2：宏福苑火災後樓宇安全／送遞員工傷補償草案／網約車發牌 · + 2026-12-03 Q2：網購過度包裝與便利回收（P2026120200412／P2026120200414） · 按考前溫習重要性排序",
+    "updated": "2026-12-04",
+    "source": "Obsidian 04-Policy-Bank/Policy bank.md · + Policy Bank 2026-11-02 EnsembleTX / 華富邨 · + 2026-11-03 ai-governance · + Policy Bank 2026-11-17 SCMP Jun–Nov 7 themes & 北環綫／樓宇維修 · + Policy Bank 2026-11-18 SCMP Jul–Oct 5 themes（簡樸房寬限期／冷靜期／公院收費／大學居港規定／綜援轉職獎勵） · + Policy Bank 2026-11-18 SCMP Batch 2（私營醫療收費透明度／外傭最低工資／煙盒平裝／粉嶺高球環評上訴／預設醫療指示及醫健通） · + 2026-11-25 Q2：公營醫療改革／學童心理健康／送遞員工傷／彈珠機／樂齡科技／廚餘收集（只用指定政府事實） · + 2026-11-26 Q2：個人資料收集、保存期限與外判問責 · + 2026-11-26 Q2：AI 詐騙與網上內容監管／低空經濟與無人機物流 · + 2026-11-27 Q2：宏福苑火災後樓宇安全／送遞員工傷補償草案／網約車發牌 · + 2026-12-03 Q2：網購過度包裝與便利回收（P2026120200412／P2026120200414） · 按考前溫習重要性排序 · + 2026-12-04 Q2：第 4 題人口老化與居家安老補入照顧者支援最新數據（P2026120300299／P2026120200408）",
     "title_zh": "JRE 中文題政策題庫",
     "title_en": "JRE Chinese Q2 policy briefs",
     "count": 47
@@ -392,14 +392,14 @@
     {
       "id": "elderly-care",
       "memory": {
-        "stance": "支持「居家安老為本、院舍為後援」，條件是強化照顧者支援、監察服務質素並確保重度護理床位銜接。",
+        "stance": "支持「居家安老為本、院舍為後援」，條件是強化風險分層照顧者支援、監察服務質素並確保重度護理床位銜接。",
         "arguments": [
           "2025年65歲及以上人口約佔25%（2046年料達36%），居家安老符合多數長者原居意願並較建院舍更快擴容，亦帶動銀髮產業機遇。",
-          "2027–28年社區照顧券擬增至約18,000張、院舍券約8,000張，配對日間及上門復康、陪診服務，可讓合適長者留在熟悉社區。"
+          "2027–28年社區照顧券擬增至約18,000張、院舍券約8,000張；截至2026年9月底關愛隊已接觸逾13.4萬名獨居／雙老及照顧者住戶，配合日間與上門服務可及早識別並承接社區支援。"
         ],
-        "rebuttal": "體弱失智者仍需院舍，家居照顧亦易把壓力轉嫁家屬或因監管不足出現「有券無用」；同步加強喘息服務、質素監察及院舍後援，仍可讓合適長者先受惠。",
-        "recommendation": "社署同步增設鄰里／日間長者中心、提高低收入照顧者津貼及試行具護老經驗外傭與訓練；預留約1億元於選定公屋試用樂齡科技仍屬擬議，並公布喘息輪候與重度個案轉介時間。",
-        "closing": "支持居家安老優先，首要條件是照顧支援、服務質素和院舍後援接得上。"
+        "rebuttal": "體弱失智者仍需院舍，調查亦顯示71.7%照顧者日均照顧≥9小時、僅10.1%維持全職、近八成曾現自傷或傷人念頭；但全面放寬津貼門檻須顧及財政可持續性與資源重疊，故應以「風險分層＋精準支援」補上喘息與院舍後援。",
+        "recommendation": "落實「及早識別、拓展支援渠道、智能科技及大數據」三大方向：為24小時緊急暫託拆牆鬆綁、繼續審視「照顧者證」並研究按負荷分層支援；同時增設鄰里／日間中心、試行護老外傭訓練、推進擬議約1億元公屋樂齡科技試用並公布喘息輪候時間。",
+        "closing": "支持居家安老優先，首要條件是精準照顧者支援、服務質素和院舍後援接得上。"
       },
       "n": 4,
       "title_zh": "人口老化與居家安老",
@@ -417,8 +417,8 @@
       ],
       "cons": [
         "體弱、失智、無家庭支援者仍需院舍；只加券不足。",
-        "照顧者負荷沉重，若社區配套不足會「隱形」轉嫁家庭。",
-        "質素參差：券量大但服務監察不足，或出現「有券無用」。"
+        "照顧者負荷極重：民間調查顯示 71.7% 日均照顧 ≥9 小時（近半逾 12 小時）、46.7% 全職無酬、僅 10.1% 維持全職工作、近八成曾現自傷或傷人念頭，若缺乏喘息支援只會逼使長者提早入住院舍。",
+        "質素參差及財政約束：券量大但監察不足或出現「有券無用」，而全面無條件放寬津貼亦須顧及公帑運用、避免資源重疊與財政可持續性。"
       ],
       "stance": "贊成「居家為本、院舍為後援」——與現行政策一致，但須強化照顧者",
       "stance_points": [
@@ -427,8 +427,8 @@
         "銀髮消費／產業同時是經濟機遇（60 歲及以上消費開支 2024 約 3,420 億，2034 或約 4,960 億——約數）。"
       ],
       "measures": [
-        "2027-28 社區照顧服務券增至約 18 000、院舍券約 8 000；同步設新鄰里長者中心／日間中心。",
-        "提高低收入照顧者生活津貼，試行引入較具護老經驗的外籍家庭傭工／護老訓練。",
+        "2027-28 社區照顧服務券增至約 18 000、院舍券約 8 000；同步設新鄰里長者中心／日間中心，並善用關愛隊（截至 2026-09 已接觸逾 13.4 萬戶）及大數據及早識別高風險照顧者。",
+        "推動「及早識別、拓展支援渠道、運用智能科技及大數據」三大方向：為 24 小時緊急暫託「拆牆鬆綁」，繼續審視「照顧者證」，並在顧及財政可持續性與避免資源重疊下，研究風險分層支援與低收入照顧者津貼及護老外傭訓練。",
         "樂齡科技家居設備仍是擬議：政府擬預留約 1 億，房屋委員會擬於選定公屋試用，並非已全面推行。"
       ],
       "facts": [
@@ -453,24 +453,41 @@
           "text": "石排灣邨社區照顧者飯堂試點派發逾 4 000 份飯餐，接觸近 400 名隱蔽及高風險人士；可追蹤轉介完成情況。政府公報 2026-11-08",
           "url": "https://www.info.gov.hk/gia/general/202611/08/P2026110600621.htm",
           "text_en": "A pilot community canteen at Shek Pai Wan Estate distributed more than 4,000 meals and reached nearly 400 socially isolated or high-risk people. Referral completion could be tracked separately. The Government reported this on 8 November 2026."
+        },
+        {
+          "text": "立法會（2026-12-03 國際復康日）大比數通過「全面加強支援照顧者」無約束力議案：議員促設官方「照顧者證」、按時數及人數分層放寬津貼門檻、為 24 小時緊急暫託「拆牆鬆綁」。勞福局局長孫玉菡回應以「及早識別、拓展支援渠道、運用智能科技及大數據」三大方向推進，並指放寬津貼須顧及公帑運用、避免資源重疊及公共財政可持續性，會繼續審視「照顧者證」。政府公報 2026-12-03",
+          "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300299.htm",
+          "text_en": "On 3 Dec 2026 (International Day of Persons with Disabilities), LegCo passed a non-binding motion urging an official Carer Card, tiered relaxation of the Carer Allowance threshold, and streamlining 24-hour emergency respite. SLW Chris Sun reaffirmed three directions (early identification, expanding support channels, smart tech & big data), cautioned that allowance relaxation must respect public-finance sustainability and avoid resource overlap, and said the Carer Card remains under review.",
+          "use": "反駁與建議｜用「財政可持續性＋避免資源重疊」平衡全面放寬津貼訴求，論證風險分層支援、24小時緊急暫託拆牆鬆綁及審視照顧者證"
+        },
+        {
+          "text": "「照顧照顧者平台」調查（2026-12-02）：71.7% 受訪照顧者日均照顧 ≥9 小時（近半逾 12 小時）、46.7% 全職無酬、僅 10.1% 維持全職工作、近八成曾出現傷害自己或被照顧對象念頭。",
+          "text_en": "A Care for Carers Platform survey (2 Dec 2026) found 71.7% of surveyed carers spend ≥9 hours/day caring (nearly half >12 hours), 46.7% are full-time unpaid, only 10.1% remain in full-time work, and nearly 80% have had thoughts of harming themselves or their care recipients.",
+          "use": "問題分析／反駁｜證明居家安老不能單靠家庭無償承擔，否則照顧者爆煲會反過來逼使長者提早入住院舍"
+        },
+        {
+          "text": "截至 2026 年 9 月底，各區關愛隊已探訪／接觸逾 13.4 萬名獨居及雙老住戶、護老者及殘疾人士照顧者。地區治理專組 2026-12-02",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200408.htm",
+          "text_en": "Up to the end of September 2026, District Services and Community Care Teams visited or contacted over 134,000 singleton/doubleton elderly households, elderly carers, and carers of persons with disabilities (reported 2 Dec 2026).",
+          "use": "理據 2／建議｜以地區網絡實績說明如何落實「及早識別」隱蔽及高負荷照顧者"
         }
       ],
       "sampleOutline": {
-        "stance": "贊成大幅擴充居家安老服務券及日間護理，資助院舍只作高依賴後援，不可撤走。",
+        "stance": "贊成「居家安老為本、院舍為後援」，資助院舍只作高依賴後援，同時必須以風險分層方式強化照顧者支援。",
         "arguments": [
           "多數長者希望原居安老，社區服務較興建院舍更快擴容，亦符合居家為本的原則。",
-          "上調社區券與院舍券，並配合日間中心及樂齡科技，可降低家居照顧的人力密集度。"
+          "上調社區券（2027-28 擬至 18,000 張）與院舍券，配合關愛隊已接觸逾 13.4 萬戶的地區網絡、日間中心及樂齡科技，可更早識別並承接社區支援。"
         ],
-        "rebuttal": "體弱失智者仍需院舍，照顧者負荷亦不可隱形轉嫁，故院舍維持後援，並以抽查防止有券無用。",
+        "rebuttal": "調查指 71.7% 照顧者日均照顧 ≥9 小時、近八成曾現自傷或傷人念頭，反映單靠家庭無償承擔必致爆煲；惟全面放寬津貼門檻亦須顧及財政可持續性與避免資源重疊，故應維持院舍後援並採精準分層支援。",
         "recommendations": [
-          "按時間表擴充社區券與日間名額，並公布分區供需差距。",
-          "提高照顧者津貼與喘息服務，同時保留並優化高依賴院舍學位。"
+          "落實「及早識別、拓展支援渠道、智能科技及大數據」三大方向：為 24 小時緊急暫託拆牆鬆綁、繼續審視「照顧者證」並研究按負荷分層支援。",
+          "擴充社區券與日間名額、試行護老外傭訓練及擬議公屋樂齡科技試用，同時公布喘息輪候時間與保留高依賴院舍學位。"
         ],
-        "closing": "贊成以居家及日間服務作主軸，院舍作後援，並以照顧者支援與質素監察落地。"
+        "closing": "贊成以居家及日間服務作主軸，院舍作後援，並以精準照顧者支援與質素監察落地。"
       },
-      "sample_answer": "面對人口急速高齡化，對於政府應否大幅提高「居家安老」服務券及日間護理名額並減少興建資助安老院舍，立場應是支持「居家安老為本、院舍照顧為後援」的政策方向，但條件是必須同步強化照顧者支援、嚴格監察服務質素，並確保重度護理院舍床位能夠無縫銜接。\n\n首先，居家安老更符合人口結構轉變的擴容速度與長者原居意願。根據官方人口統計，2025年全港65歲及以上人口約有179萬，佔總人口約25%，預計至2046年比例更將升至約36%。興建大型安老院舍涉及覓地、規劃及漫長工程周期，難以單靠硬件追上高齡化速度；相反，推動居家安老既切合大多數長者在熟悉社區生活的意願，亦能較快透過社區網絡擴充服務容量，同時帶動本地銀髮產業發展。\n\n其次，社區照顧服務券的擴容能更靈活地配對日間及上門支援。2026年施政報告建議在2027-28年度增加2,000張社區照顧服務券至18,000張，並增加1,000張院舍照顧服務券至8,000張。透過把社區券與日間護理中心、上門復康治療及陪診服務配對，體況尚可的長者可在家獲得針對性照料；而當局於2026年11月8日公布的石排灣邨社區照顧者飯堂試點，亦已派發逾4,000份飯餐並接觸近400名隱蔽及高風險人士，證明社區層面的及早識別與支援確具實效。\n\n誠然，有反對意見指出患有重度身體機能缺損或晚期認知障礙症的長者仍須院舍全天候照料，而過度依賴居家照顧亦易把壓力轉嫁家屬，甚至因服務市場監管不足出現「有券無用」的困局。這項憂慮正說明政策不能以削減院舍為前提，而是要透過增加喘息服務、嚴格巡查服務提供者質素，並保留資助及院舍券作為安全網，讓合適長者先在社區受惠。\n\n為確保政策落地，政府應採取多項配套措施：第一，社會福利署應在各區同步增設鄰里及日間長者中心，提高低收入照顧者津貼，並試行引入具護老經驗的外籍家庭傭工及提供專業培訓；第二，落實預留約1億元於選定公共屋邨試用樂齡科技的擬議計劃（現階段仍屬擬議），並於試點如石排灣邨飯堂追蹤個案轉介完成情況；第三，檢視長者醫療券於大灣區指定服務點的使用情況，補足跨境病歷交接並留意指定點數目限制；第四，定期公布喘息服務輪候時間及重度個案轉介院舍的實時進度。\n\n綜上所述，支持「居家安老優先」的方針，但首要條件是照顧者支援、服務質素監管及院舍後援必須同步接得上。",
-      "sample_answer_en": "In response to rapid population ageing, should the Government substantially expand ageing-in-place vouchers and day-care places while scaling back the construction of subsidised residential care homes? The right approach is to support the principle of ageing in place as the foundation with residential care as backup, on the condition that carer support is strengthened, service quality is closely monitored, and residential places for high-dependency elders remain seamlessly accessible.\n\nFirst, ageing in place aligns better with both older adults' preferences and the pace required by demographic change. Official figures show that in 2025 about 1.79 million people—25% of the population—were aged 65 or above, a share projected to reach about 36% by 2046. Building subsidised care homes requires land assembly and lengthy construction timelines that cannot keep up on their own. By contrast, community-based care enables faster capacity expansion while allowing elders to remain in familiar neighbourhoods and fostering silver-economy services.\n\nSecond, expanding community care vouchers allows flexible matching with day-care and home-based services. The 2026 Policy Address proposed adding 2,000 community care service vouchers to reach 18,000 and 1,000 residential care service vouchers to reach 8,000 in 2027/28. Pairing vouchers with home rehabilitation and escort services helps suitable elders stay at home, while the Shek Pai Wan Estate community carer canteen pilot—reported on 8 November 2026 to have distributed over 4,000 meals and reached nearly 400 socially isolated or high-risk individuals—demonstrates the value of neighbourhood outreach.\n\nAdmittedly, critics rightly note that frail elders or those with advanced dementia still require round-the-clock residential care, and that pushing home care too far risks shifting heavy burdens onto families or leaving vouchers unused if provider quality is uneven. Rather than cutting residential care capacity, the solution is to expand respite services, enforce strict quality monitoring, and maintain residential care as a firm safety net.\n\nTo implement this balanced model, the Social Welfare Department should expand neighbourhood and day-care centres, raise allowances for low-income carers, and pilot trained foreign domestic helpers with eldercare experience; take forward the proposed HK$100 million gerontechnology trial in selected public housing estates while tracking referral completion at community pilots; refine cross-border support via Elderly Health Care Vouchers at designated Greater Bay Area providers, noting service-point limits and medical record handover; and publish waiting times for respite care and high-dependency residential transfers.\n\nIn conclusion, prioritising ageing in place merits support, provided carer support, service quality assurance, and residential care backup are firmly in place.",
-      "sample_note": "五步範文：立場、兩段理據、反駁、建議、短結；對齊記憶卡必記 Facts 與五步答題線（更新至 2026-12-03）。",
+      "sample_answer": "面對人口急速高齡化，對於政府應否大幅提高「居家安老」服務券及日間護理名額並減少興建資助安老院舍，立場應是支持「居家安老為本、院舍照顧為後援」的政策方向，但條件是必須同步強化風險分層的照顧者支援、嚴格監察服務質素，並確保重度護理院舍床位能夠無縫銜接。\n\n首先，居家安老更符合人口結構轉變的擴容速度與長者原居意願。根據官方人口統計，2025年全港65歲及以上人口約有179萬，佔總人口約25%，預計至2046年比例更將升至約36%。興建大型安老院舍涉及覓地、規劃及漫長工程周期，難以單靠硬件追上高齡化速度；相反，推動居家安老既切合大多數長者在熟悉社區生活的意願，亦能較快透過社區網絡擴充服務容量，同時帶動本地銀髮產業發展。\n\n其次，社區照顧服務券的擴容配合地區網絡，能更靈活地提供日間及上門支援。2026年施政報告建議在2027-28年度增加2,000張社區照顧服務券至18,000張，並增加1,000張院舍照顧服務券至8,000張。透過把社區券與日間護理中心、上門復康治療及陪診服務配對，體況尚可的長者可在家獲得針對性照料；而截至2026年9月底，各區關愛隊已探訪或接觸逾13.4萬名獨居及雙老住戶、護老者及殘疾人士照顧者，連同石排灣邨社區照顧者飯堂試點派發逾4,000份飯餐並接觸近400名隱蔽及高風險人士的經驗，均證明社區層面的及早識別與支援確具實效。\n\n誠然，反對意見的憂慮同樣不容忽視：患有重度機能缺損或晚期認知障礙症的長者仍須院舍全天候照料，而居家照顧絕不能單靠家庭無償承擔。「照顧照顧者平台」於2026年12月2日公布的調查顯示，71.7%受訪照顧者日均照顧9小時或以上（近半數逾12小時）、46.7%為全職無酬、僅10.1%能維持全職工作，更有近八成曾出現傷害自己或被照顧對象的念頭，反映照顧者一旦精神與經濟雙重爆煲，最終只會逼使長者提早入住院舍。另一方面，正如勞工及福利局局長於12月3日立法會「全面加強支援照顧者」議案辯論中所指，全面無條件放寬津貼門檻亦須顧及公帑運用得宜、避免資源重疊及公共財政可持續性。因此，出路不在於削減院舍，亦不在於齊頭式派發津貼，而是透過風險分層與精準喘息支援補齊短板，並保留院舍券作為安全網。\n\n為確保政策落地，政府應沿著「及早識別、拓展支援渠道、運用智能科技及大數據」三大方向推出具體措施：第一，為24小時緊急暫託服務「拆牆鬆綁」並簡化預約，同時繼續審視設立官方「照顧者證」以銜接社區支援及照顧者友善職場彈性安排，並在財政可持續前提下研究按照顧負荷分層支援及提高低收入照顧者津貼；第二，社會福利署應在各區同步增設鄰里及日間長者中心，善用關愛隊逾13.4萬戶接觸基礎配合大數據建立高風險資料庫，並試行引入具護老經驗的外籍家庭傭工及提供專業培訓；第三，落實預留約1億元於選定公共屋邨試用樂齡科技的擬議計劃（現階段仍屬擬議），並於石排灣邨飯堂等試點追蹤個案轉介完成情況；第四，檢視長者醫療券於大灣區指定服務點的使用情況以補足跨境病歷交接，並定期公布喘息服務輪候時間及重度個案轉介院舍的實時進度。\n\n綜上所述，支持「居家安老優先」的方針，但首要條件是精準照顧者支援、服務質素監管及院舍後援必須同步接得上。",
+      "sample_answer_en": "In response to rapid population ageing, should the Government substantially expand ageing-in-place vouchers and day-care places while scaling back the construction of subsidised residential care homes? The right approach is to support the principle of ageing in place as the foundation with residential care as backup, on the condition that risk-tiered carer support is strengthened, service quality is closely monitored, and residential places for high-dependency elders remain seamlessly accessible.\n\nFirst, ageing in place aligns better with both older adults' preferences and the pace required by demographic change. Official figures show that in 2025 about 1.79 million people—25% of the population—were aged 65 or above, a share projected to reach about 36% by 2046. Building subsidised care homes requires land assembly and lengthy construction timelines that cannot keep up on their own. By contrast, community-based care enables faster capacity expansion while allowing elders to remain in familiar neighbourhoods and fostering silver-economy services.\n\nSecond, expanding community care vouchers alongside district outreach allows flexible matching with day-care and home-based services. The 2026 Policy Address proposed adding 2,000 community care service vouchers to reach 18,000 and 1,000 residential care service vouchers to reach 8,000 in 2027/28. Pairing vouchers with home rehabilitation and escort services helps suitable elders stay at home. Meanwhile, Care Teams had visited or contacted over 134,000 singleton/doubleton elderly households and carers up to the end of September 2026, complementing the Shek Pai Wan Estate community carer canteen pilot (which distributed over 4,000 meals and reached nearly 400 socially isolated or high-risk individuals) in demonstrating the value of early neighbourhood identification.\n\nAdmittedly, critics rightly warn that frail elders or those with advanced dementia still require round-the-clock residential care, and that ageing in place fails if families are left to shoulder the burden unpaid. A 2 December 2026 Care for Carers Platform survey found that 71.7% of surveyed carers spend nine hours or more daily caring (nearly half over 12 hours), 46.7% are full-time unpaid, only 10.1% remain in full-time work, and nearly 80% have experienced thoughts of harming themselves or their care recipients—showing that carer burnout ultimately pushes elders into residential homes prematurely. At the same time, as the Secretary for Labour and Welfare noted during the 3 December 2026 LegCo motion debate on strengthening carer support, any broad relaxation of allowance thresholds must respect public-finance sustainability and avoid resource overlap. Rather than cutting residential care or offering blanket subsidies, the solution is risk-tiered, targeted support backed by a firm residential safety net.\n\nTo implement this balanced model along the three directions of early identification, expanding support channels, and applying smart technology and big data, the Government should: first, streamline 24-hour emergency respite services, continue reviewing an official Carer Card to connect carers with community support and workplace flexibility, and study load-tiered support alongside higher allowances for low-income carers within fiscal sustainability; second, expand neighbourhood and day-care centres, leverage Care Teams' 134,000+ household contacts with big data to build a high-risk carer registry, and pilot trained foreign domestic helpers with eldercare experience; third, take forward the proposed HK$100 million gerontechnology trial in selected public housing estates while tracking referral completion at community pilots; and fourth, refine cross-border support via Elderly Health Care Vouchers at designated Greater Bay Area providers and publish waiting times for respite care and high-dependency residential transfers.\n\nIn conclusion, prioritising ageing in place merits support, provided targeted carer support, service quality assurance, and residential care backup are firmly in place.",
+      "sample_note": "五步範文：立場、兩段理據、反駁、建議、短結；對齊記憶卡必記 Facts 與五步答題線（更新至 2026-12-04，補入 12 月 2–3 日照顧者支援數據及立法會回應）。",
       "vocab_phrases": {
         "terms": [
           {
@@ -496,6 +513,14 @@
           {
             "zh": "樂齡科技（擬預留／選定試用）",
             "en": "gerontechnology (earmarked / selected-estate trial)"
+          },
+          {
+            "zh": "照顧者證（審視中）",
+            "en": "Carer Card (under review)"
+          },
+          {
+            "zh": "風險分層精準支援",
+            "en": "risk-tiered targeted support"
           }
         ],
         "phrases": [
