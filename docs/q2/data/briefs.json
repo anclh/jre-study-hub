@@ -1,7 +1,7 @@
 {
   "meta": {
     "updated": "2026-12-04",
-    "source": "Obsidian 04-Policy-Bank/Policy bank.md · + Policy Bank 2026-11-02 EnsembleTX / 華富邨 · + 2026-11-03 ai-governance · + Policy Bank 2026-11-17 SCMP Jun–Nov 7 themes & 北環綫／樓宇維修 · + Policy Bank 2026-11-18 SCMP Jul–Oct 5 themes（簡樸房寬限期／冷靜期／公院收費／大學居港規定／綜援轉職獎勵） · + Policy Bank 2026-11-18 SCMP Batch 2（私營醫療收費透明度／外傭最低工資／煙盒平裝／粉嶺高球環評上訴／預設醫療指示及醫健通） · + 2026-11-25 Q2：公營醫療改革／學童心理健康／送遞員工傷／彈珠機／樂齡科技／廚餘收集（只用指定政府事實） · + 2026-11-26 Q2：個人資料收集、保存期限與外判問責 · + 2026-11-26 Q2：AI 詐騙與網上內容監管／低空經濟與無人機物流 · + 2026-11-27 Q2：宏福苑火災後樓宇安全／送遞員工傷補償草案／網約車發牌 · + 2026-12-03 Q2：網購過度包裝與便利回收（P2026120200412／P2026120200414） · 按考前溫習重要性排序 · + 2026-12-04 Q2：第 4 題人口老化與居家安老補入照顧者支援最新數據（P2026120300299／P2026120200408）",
+    "source": "Obsidian 04-Policy-Bank/Policy bank.md · + Policy Bank 2026-11-02 EnsembleTX / 華富邨 · + 2026-11-03 ai-governance · + Policy Bank 2026-11-17 SCMP Jun–Nov 7 themes & 北環綫／樓宇維修 · + Policy Bank 2026-11-18 SCMP Jul–Oct 5 themes（簡樸房寬限期／冷靜期／公院收費／大學居港規定／綜援轉職獎勵） · + Policy Bank 2026-11-18 SCMP Batch 2（私營醫療收費透明度／外傭最低工資／煙盒平裝／粉嶺高球環評上訴／預設醫療指示及醫健通） · + 2026-11-25 Q2：公營醫療改革／學童心理健康／送遞員工傷／彈珠機／樂齡科技／廚餘收集（只用指定政府事實） · + 2026-11-26 Q2：個人資料收集、保存期限與外判問責 · + 2026-11-26 Q2：AI 詐騙與網上內容監管／低空經濟與無人機物流 · + 2026-11-27 Q2：宏福苑火災後樓宇安全／送遞員工傷補償草案／網約車發牌 · + 2026-12-03 Q2：網購過度包裝與便利回收（P2026120200412／P2026120200414） · 按考前溫習重要性排序 · + 2026-12-04 Q2：第 4 題人口老化與居家安老補入照顧者支援最新數據（P2026120300299／P2026120200408） · + 2026-12-04 Q2：#19 獸醫收費透明度跨行業對比（P2026111100216／獸醫守則）及 #7 網購包裝檢討指標校準",
     "title_zh": "JRE 中文題政策題庫",
     "title_en": "JRE Chinese Q2 policy briefs",
     "count": 47
@@ -821,8 +821,8 @@
           "源頭包裝設計與適配尺寸可直接減少廢物及後續運輸處理成本（約章2025年3月推出，148企約3,000點，2025–26年度跨行業減用約13,000噸包裝）。",
           "取件即場回收降低時間、空間與分類摩擦（2026年3月自提點回收8點增至22點、6企、截至10月約49公噸），回應消委會少於半數受訪者對回收成效有信心的痛點。"
         ],
-        "rebuttal": "貨損保護、跨境賣家合規成本及小店儲存負擔屬實；應按易碎風險分類、設分階段試行／過渡期，並由物流定時清運及提供統一指引，避免一刀切。",
-        "recommendation": "環保署聯同平台物流商擴展高取件量自提點即場回收並定時清運；公開回收物料最終去向；借鑑內地2026年7月快遞包裝國標研香港分階段立法可行性；追蹤每包裹用量、實際重用／再造量、污染率、貨損率及每噸成本。",
+        "rebuttal": "自願措施覆蓋有限，且貨損保護、跨境賣家合規成本及小店儲存負擔屬實；應按使用量、每點成本與污染率檢討擴展，並按易碎風險分類、設過渡期及物流定時清運，避免一刀切。",
+        "recommendation": "環保署聯同平台物流商按使用量、每點成本及污染率檢討擴展高取件量自提點即場回收並定時清運；公開下游去向；借鑑內地2026年7月國標探討立法可行性前須評估本地業界及跨境物流可行性，同時追蹤每包裹用量、實際重用／再造量與貨損率。",
         "closing": "源頭減量、便利回收與下游出路須同步推進，方能務實減廢。"
       },
       "pros": [
@@ -849,7 +849,7 @@
           "text": "政府於 2026 年 3 月推出網購自提點即場回收試點，參與回收點由最初 8 個增至 22 個，涉及 6 間企業；截至 2026 年 10 月共收集約 49 公噸包裝物料（屬網購自提點專項實測）。",
           "text_en": "In March 2026, the Government launched on-site packaging recycling at online-shopping pick-up points, expanding from 8 to 22 points across 6 enterprises and collecting about 49 tonnes by October 2026.",
           "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm",
-          "use": "理據 2｜證明自提點即場回收能降低時間與空間摩擦，切實收集網購包裝"
+          "use": "理據 2｜便利度降低回收時間與空間成本；自願試點覆蓋有限，應按使用量、每點成本及污染率檢討擴展"
         },
         {
           "text": "政府於 2025 年 3 月推出《減少使用包裝約章》，截至 2026 年 10 月已有 148 間企業、約 3,000 個服務／零售點參與，2025–26 年度減用約 13,000 噸包裝（須注意此為約章跨行業整體減量成果，並非純網購回收量）。",
@@ -861,7 +861,7 @@
           "text": "政府表示將借鑑內地於 2026 年 7 月實施的快遞包裝國家標準，與業界研究在香港立法規管包裝的可行性（香港現階段尚未實施相關立法）。",
           "text_en": "The Government stated it will draw reference from the Mainland's national express packaging standards implemented in July 2026 and study with the trade the feasibility of legislation in Hong Kong (not yet legislated in HK).",
           "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200414.htm",
-          "use": "建議｜對接內地 2026 年 7 月國標，支持研究分階段立法可行性（香港未實施）"
+          "use": "建議｜僅借鑑內地 2026-07 國標及探討可行性（非已採納／已立法）；標準對接須評估本地業界及跨境物流可行性"
         },
         {
           "text": "官方公報引述消費者委員會調查指出，少於半數受訪者對現時包裝回收成效有信心；另有觀察指青年親身回收較少可能涉及家務分工，並不等同環保意識低。",
@@ -2176,11 +2176,11 @@
       "memory": {
         "stance": "支持於2026年底前訂立規例並按醫院、日間醫療中心、診所分階段推行收費透明度，條件是項目格式統一且監察合規成本。",
         "arguments": [
-          "擬議中英收費表統一列出病房、手術室、程序及醫生額外費（固定或範圍），讓病人比較14間私院時收窄資訊不對稱。",
+          "擬議中英收費表統一列出病房、手術室、程序及醫生額外費（固定或範圍），收窄資訊不對稱；跨行業對比獸醫服務雖受第529章及守則規管，但未強制網上列價且急症難格價，同樣削弱知情選擇。",
           "入院前預算同時涵蓋醫院與醫生收費，帳單超預算20%須書面解釋並配年度會計師審計（3月31日前提交），把事前預算轉為事後可追問承諾。"
         ],
-        "rebuttal": "年度審計具成本（個別私院估算可達10萬元）、收費範圍過闊難比較，且預約距入院12小時內設例外；分階段落實並抽查區間寬度與成本轉嫁，可兼顧可行性與透明度。",
-        "recommendation": "醫衞局公布統一中英項目表並按年抽查，維持12小時內急症例外但設超預算書面解釋及查詢途徑；按2027年8月（私院）、11月（日間中心）、2028年中（診所）分階段提供支援並監察成本轉嫁。",
+        "rebuttal": "年度審計具成本（個別私院估算可達10萬元）、病情變化大難劃一定價（獸醫業亦同），且預約距入院12小時內設例外；改以常規價格範圍＋包含項目／例外條件、分階段落實並抽查區間寬度與成本轉嫁，可兼顧臨床彈性與透明度。",
+        "recommendation": "醫衞局公布統一中英項目表並按年抽查，維持12小時內急症例外但設超支通知、書面解釋及退款條款；按2027年8月（私院）、11月（日間中心）、2028年中（診所）分階段支援並監察成本轉嫁（亦可作跨行業參考：常規服務先公開價格範圍與例外條件，保留緊急救治彈性）。",
         "closing": "支持分階段推行透明度規管，先確保病人可比較收費並追查偏差。"
       },
       "pros": [
@@ -2219,6 +2219,13 @@
           "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3371134/hong-kong-private-healthcare-providers-face-new-rules-make-fees-more-transparent",
           "text_en": "A Union Hospital doctor estimated that auditing could cost HK$100,000 a year. CUHK Medical Centre and Virtus said the approach was feasible. These views represent individual providers.",
           "use": "反駁｜引用個別院方對審計成本估計與可行性意見，回應業界行政負擔爭議"
+        },
+        {
+          "text": "【跨行業對比例子：獸醫服務（非人類私醫同一制度）】2026年11月11日政府答覆指第529章獸醫管理局規管註冊獸醫，現無獸醫診所登記／發牌制度，漁護署名單屬自願列載，正探討獸醫助理自願登記；2026年2月2日版《獸醫守則》§17.4須治療前討論方案及估計費用並持續溝通變化、§17.5.1須備一般診症／例行化驗／程序費用表（可診所張貼或告示備索，未強制網上列價）、§17.6應要求提供逐項賬目。",
+          "text_en": "Cross-sector comparison (Veterinary services, distinct from human private healthcare): The 11 Nov 2026 Government reply notes the Veterinary Surgeons Board (Cap. 529) regulates registered vets, with no statutory clinic licensing/registration (AFCD list is voluntary) and voluntary vet-assistant registration under study. The 2 Feb 2026 Code of Practice requires pre-treatment options/cost estimates and ongoing updates (§17.4), an available fee schedule for standard consultations/routine tests/procedures without mandatory online posting (§17.5.1), and itemised accounts on request (§17.6).",
+          "url": "https://www.info.gov.hk/gia/general/202611/11/P2026111100216.htm",
+          "url_secondary": "https://www.vsbhk.org.hk/tc_chi/rules/files/code_of_practice.pdf",
+          "use": "跨行業對比｜並非無規管但未強制網上列價；急症難格價與轉診成本令資訊不對稱削弱知情選擇，可先推常規價格範圍、書面估算及超支通知"
         }
       ],
       "sampleOutline": {
@@ -2244,24 +2251,24 @@
             "en": "information asymmetry"
           },
           {
+            "zh": "價格透明度",
+            "en": "price transparency"
+          },
+          {
+            "zh": "逐項賬目／分項收費",
+            "en": "itemised billing"
+          },
+          {
+            "zh": "知情同意",
+            "en": "informed consent"
+          },
+          {
             "zh": "統一中英收費表",
             "en": "standardised bilingual fee schedule"
           },
           {
             "zh": "入院前費用預算",
             "en": "pre-admission fee estimate (hospital + doctor)"
-          },
-          {
-            "zh": "帳單偏差逾兩成書面解釋",
-            "en": "written explanation for >20% billing variance"
-          },
-          {
-            "zh": "年度統計審計",
-            "en": "audited annual procedural fee statistics"
-          },
-          {
-            "zh": "合規成本轉嫁",
-            "en": "pass-through of compliance costs"
           }
         ],
         "phrases": [

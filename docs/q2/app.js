@@ -451,7 +451,7 @@
 
   async function loadBriefs() {
     try {
-      const res = await fetch("./data/briefs.json?v=20261204a", { cache: "no-store" });
+      const res = await fetch("./data/briefs.json?v=20261204b", { cache: "no-store" });
       if (!res.ok) throw new Error(String(res.status));
       const data = await res.json();
       if (!Array.isArray(data?.briefs)) throw new Error("Missing briefs");
@@ -483,15 +483,20 @@
   }
 
   function memoryFactsTableHtml(brief) {
-    const facts = (brief.facts || []).filter((f) => f && f.text).slice(0, 3);
+    const allFacts = (brief.facts || []).filter((f) => f && f.text);
+    const tagged = allFacts.filter((f) => f.use);
+    const facts = tagged.length ? tagged : allFacts.slice(0, 3);
     if (!facts.length) return "";
     const rows = facts
       .map((f) => {
-        const src = f.url
+        const src1 = f.url
           ? ` <a class="fact-link" href="${escapeAttr(f.url)}" target="_blank" rel="noopener">來源</a>`
           : "";
+        const src2 = f.url_secondary
+          ? ` <a class="fact-link" href="${escapeAttr(f.url_secondary)}" target="_blank" rel="noopener">守則</a>`
+          : "";
         return `<tr>
-          <td data-label="必記 Fact">${escapeHtml(f.text)}${src}</td>
+          <td data-label="必記 Fact">${escapeHtml(f.text)}${src1}${src2}</td>
           <td data-label="可用分析／用途">${escapeHtml(f.use || "對應題目理據／建議")}</td>
         </tr>`;
       })
