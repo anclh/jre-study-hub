@@ -3,7 +3,7 @@
     "title": "JRE Policy Bank",
     "title_zh": "JRE 政策資料庫",
     "description": "Hong Kong current affairs and policy cards.",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "sources_note": "Hong Kong Government and Legislative Council materials are primary sources. Selected cards also reference reporting by the South China Morning Post.",
     "last_scmp_refresh": "2026-11-30"
   },
@@ -242,6 +242,24 @@
     }
   ],
   "items": [
+    {
+      "id": "20261203-carer-support-legco-motion",
+      "date": "2026-12-03",
+      "title": "立法會通過「全面加強支援照顧者」議案；關愛隊接觸逾13.4萬戶",
+      "title_en": "LegCo passes non-binding carer support motion; Care Teams reach over 134,000 elderly and carer households",
+      "departments": [
+        "lwb",
+        "legco",
+        "csso"
+      ],
+      "themes": [
+        "elderly-care",
+        "poverty-welfare"
+      ],
+      "summary": "【無約束力議案＋最新數據；2026年12月2–3日】立法會於12月3日（國際復康日）大比數通過「全面加強支援照顧者」無約束力議案，議員促設官方「照顧者證」、按時數及人數分層放寬照顧者津貼門檻，並為24小時緊急暫託「拆牆鬆綁」。勞福局局長孫玉菡指當局以「及早識別、拓展支援渠道、運用智能科技及大數據」三大方向推進，強調放寬津貼須顧及公帑運用、避免資源重疊及公共財政可持續性，並繼續審視「照顧者證」。同日及前一日數據方面：地區治理專組12月2日公布截至2026年9月底，各區關愛隊已探訪／接觸逾13.4萬名獨居及雙老住戶、護老者及殘疾人士照顧者；「照顧照顧者平台」12月2日調查則指71.7%受訪者日均照顧9小時或以上（近半逾12小時）、46.7%全職無酬、僅10.1%維持全職工作、近八成曾出現傷害自己或被照顧對象念頭。\nNon-binding LegCo motion passed on 3 Dec 2026 (International Day of Persons with Disabilities): lawmakers urged an official Carer Card, tiered relaxation of the Carer Allowance threshold, and streamlining 24-hour emergency respite. SLW Chris Sun reaffirmed three directions (early identification, expanding support channels, smart tech & big data), cautioned that allowance relaxation must respect public-finance sustainability and avoid resource overlap, and said the Carer Card remains under review. Separately (2 Dec): Care Teams reached over 134,000 singleton/doubleton elderly and carer households up to end-Sep 2026; a Care for Carers Platform survey found 71.7% care ≥9 hours/day (nearly half >12 hours), 46.7% are full-time unpaid, only 10.1% remain in full-time work, and nearly 80% have had thoughts of harming themselves or care recipients.",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300299.htm",
+      "source_name": "info.gov.hk / 勞工及福利局及地區治理專組"
+    },
     {
       "id": "20261201-counter-terrorism-exercise",
       "date": "2026-12-01",
