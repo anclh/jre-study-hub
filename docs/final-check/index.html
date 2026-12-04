@@ -53,9 +53,60 @@
       background: var(--color-jade);
       color: #fff;
     }
-    /* Section Hierarchy */
+    /* Section Hierarchy & Collapsible Columns */
+    .fc-toggle-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem;
+    }
+    .fc-toggle-hint {
+      font-size: var(--text-small);
+      color: var(--color-muted);
+    }
+    .fc-toggle-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+    }
+    .fc-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.25rem;
+      padding: .25rem .75rem;
+      border: var(--rule);
+      border-radius: 999px;
+      background: var(--color-surface);
+      color: var(--color-jade-deep);
+      font-family: inherit;
+      font-size: var(--text-small);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color .15s ease, border-color .15s ease;
+    }
+    .fc-toggle-btn:hover,
+    .fc-toggle-btn:active {
+      background: var(--color-jade-soft);
+      border-color: var(--color-jade);
+    }
     .fc-card {
       scroll-margin-top: 1rem;
+    }
+    .fc-sec-details > summary,
+    .fc-block-details > summary,
+    .fc-lens-details > summary,
+    .fc-triage-details > summary {
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
+    }
+    .fc-sec-details > summary::-webkit-details-marker,
+    .fc-block-details > summary::-webkit-details-marker,
+    .fc-lens-details > summary::-webkit-details-marker,
+    .fc-triage-details > summary::-webkit-details-marker {
+      display: none;
     }
     .fc-sec-head {
       display: flex;
@@ -64,6 +115,31 @@
       padding-bottom: var(--space-3);
       margin-bottom: var(--space-4);
       border-bottom: var(--rule);
+    }
+    .fc-sec-head::after {
+      content: "▾";
+      flex: 0 0 auto;
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.85rem;
+      height: 1.85rem;
+      border-radius: 6px;
+      background: var(--color-jade-soft);
+      color: var(--color-jade-deep);
+      font-size: .95rem;
+      line-height: 1;
+      margin-top: .08rem;
+      transition: transform .18s ease, background-color .15s ease;
+    }
+    .fc-sec-details:not([open]) > .fc-sec-head {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .fc-sec-details:not([open]) > .fc-sec-head::after {
+      transform: rotate(-90deg);
     }
     .fc-sec-num {
       flex: 0 0 auto;
@@ -82,21 +158,56 @@
       margin-top: .1rem;
     }
     .fc-sec-head h2 {
+      flex: 1 1 auto;
+      min-width: 0;
       margin-bottom: 0;
       line-height: 1.3;
     }
     .fc-sub-head {
       display: flex;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       align-items: center;
       gap: .5rem;
+      min-height: 2.25rem;
       margin-bottom: var(--space-3);
+    }
+    .fc-sub-head-main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .45rem;
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .fc-sub-head::after {
+      content: "▾";
+      flex: 0 0 auto;
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.65rem;
+      height: 1.65rem;
+      border-radius: 6px;
+      background: var(--color-paper);
+      border: var(--rule);
+      color: var(--color-jade-deep);
+      font-size: .875rem;
+      line-height: 1;
+      transition: transform .18s ease, background-color .15s ease;
+    }
+    .fc-block-details:not([open]) > .fc-sub-head {
+      margin-bottom: 0;
+    }
+    .fc-block-details:not([open]) > .fc-sub-head::after {
+      transform: rotate(-90deg);
     }
     .fc-sub-head h3 {
       margin-bottom: 0;
       font-size: 1rem;
       font-weight: 700;
       color: var(--color-ink);
+      min-width: 0;
     }
     .fc-badge {
       display: inline-flex;
@@ -136,11 +247,34 @@
       border-inline-start: 3px solid #d97706;
       border-radius: 6px;
     }
+    .fc-triage-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem;
+      min-height: 2rem;
+      margin-bottom: var(--space-2);
+    }
+    .fc-triage-head::after {
+      content: "▾";
+      flex: 0 0 auto;
+      color: #92400e;
+      font-size: .875rem;
+      line-height: 1;
+      transition: transform .18s ease;
+    }
+    .fc-triage-details:not([open]) > .fc-triage-head {
+      margin-bottom: 0;
+    }
+    .fc-triage-details:not([open]) > .fc-triage-head::after {
+      transform: rotate(-90deg);
+    }
     .fc-triage h3 {
       font-size: .9375rem;
       font-weight: 700;
       color: #92400e;
-      margin-bottom: var(--space-2);
+      margin-bottom: 0;
+      min-width: 0;
     }
     .fc-triage ul {
       display: grid;
@@ -198,6 +332,7 @@
     .fc-lens-split {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
       gap: var(--space-3);
     }
     .fc-lens-col {
@@ -208,6 +343,11 @@
       border-radius: 6px;
     }
     .fc-lens-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem;
+      min-height: 2rem;
       font-size: .875rem;
       font-weight: 700;
       color: var(--color-jade-deep);
@@ -215,6 +355,22 @@
       margin-bottom: .45rem;
       border-bottom: var(--rule);
       line-height: 1.35;
+    }
+    .fc-lens-title::after {
+      content: "▾";
+      flex: 0 0 auto;
+      color: var(--color-jade-deep);
+      font-size: .875rem;
+      line-height: 1;
+      transition: transform .18s ease;
+    }
+    .fc-lens-details:not([open]) > .fc-lens-title {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .fc-lens-details:not([open]) > .fc-lens-title::after {
+      transform: rotate(-90deg);
     }
     .fc-lens-list {
       display: grid;
@@ -468,258 +624,326 @@
     </header>
 
     <div class="fc-sections">
+      <div class="fc-toggle-bar" aria-label="欄目展開與收起控制">
+        <span class="fc-toggle-hint">點擊各欄目或子欄標題即可展開／收起</span>
+        <div class="fc-toggle-actions">
+          <button type="button" class="fc-toggle-btn" id="fc-expand-all">全部展開 ▾</button>
+          <button type="button" class="fc-toggle-btn" id="fc-collapse-all">全部收起 ▴</button>
+        </div>
+      </div>
+
       <!-- 1. Timing & Time-Crash Triage -->
       <section id="timing" class="fc-card" aria-labelledby="timing-heading">
-        <div class="fc-sec-head">
-          <span class="fc-sec-num" aria-hidden="true">01</span>
-          <h2 id="timing-heading">一、開考時間分配（180 分鐘）＋「時間唔夠」止蝕觸發線</h2>
-        </div>
+        <details class="fc-sec-details" open>
+          <summary class="fc-sec-head">
+            <span class="fc-sec-num" aria-hidden="true">01</span>
+            <h2 id="timing-heading">一、開考時間分配（180 分鐘）＋「時間唔夠」止蝕觸發線</h2>
+          </summary>
 
-        <p>JRE 全卷共 <strong>180 分鐘</strong>（3 小時），必須完成 <strong>Q1 英文 ＋ Q2 中文</strong>，時間自行分配。</p>
+          <p>JRE 全卷共 <strong>180 分鐘</strong>（3 小時），必須完成 <strong>Q1 英文 ＋ Q2 中文</strong>，時間自行分配。</p>
 
-        <div class="fc-time-grid" role="list" aria-label="建議時間分配">
-          <div class="fc-time-box" role="listitem">
-            <div class="fc-time-label">Q1 英文</div>
-            <div class="fc-time-val">95 分鐘</div>
+          <div class="fc-time-grid" role="list" aria-label="建議時間分配">
+            <div class="fc-time-box" role="listitem">
+              <div class="fc-time-label">Q1 英文</div>
+              <div class="fc-time-val">95 分鐘</div>
+            </div>
+            <div class="fc-time-box" role="listitem">
+              <div class="fc-time-label">Q2 中文</div>
+              <div class="fc-time-val">75 分鐘</div>
+            </div>
+            <div class="fc-time-box" role="listitem">
+              <div class="fc-time-label">最後檢查</div>
+              <div class="fc-time-val">10 分鐘</div>
+            </div>
           </div>
-          <div class="fc-time-box" role="listitem">
-            <div class="fc-time-label">Q2 中文</div>
-            <div class="fc-time-val">75 分鐘</div>
-          </div>
-          <div class="fc-time-box" role="listitem">
-            <div class="fc-time-label">最後檢查</div>
-            <div class="fc-time-val">10 分鐘</div>
-          </div>
-        </div>
 
-        <div class="fc-triage" aria-label="時間唔夠止蝕觸發線">
-          <h3>「時間唔夠」止蝕觸發線（Time-Crash Triage）</h3>
-          <ul>
-            <li><strong>Q1 過 95 分鐘未完：</strong>立即收尾，必保 <strong>Option comparison 結論 ＋ 4 點 Recommendation ＋ 1 句呈批</strong>，切勿戀戰拖垮 Q2。</li>
-            <li><strong>Q2 剩 15 分鐘：</strong>每步壓縮為 2–3 句（「<strong>立場 ＋ 1 條機制 ＋ 1 句反駁 ＋ 具體措施 ＋ 1 句短結</strong>」），寧願結構齊全唔好斷尾。</li>
-          </ul>
-        </div>
+          <div class="fc-triage" aria-label="時間唔夠止蝕觸發線">
+            <details class="fc-triage-details" open>
+              <summary class="fc-triage-head">
+                <h3>「時間唔夠」止蝕觸發線（Time-Crash Triage）</h3>
+              </summary>
+              <ul>
+                <li><strong>Q1 過 95 分鐘未完：</strong>立即收尾，必保 <strong>Option comparison 結論 ＋ 4 點 Recommendation ＋ 1 句呈批</strong>，切勿戀戰拖垮 Q2。</li>
+                <li><strong>Q2 剩 15 分鐘：</strong>每步壓縮為 2–3 句（「<strong>立場 ＋ 1 條機制 ＋ 1 句反駁 ＋ 具體措施 ＋ 1 句短結</strong>」），寧願結構齊全唔好斷尾。</li>
+              </ul>
+            </details>
+          </div>
 
-        <p class="fc-source-note"><strong>個人建議，非官方每題時限；已包括讀題、規劃及寫作。</strong>（合計：95 ＋ 75 ＋ 10 ＝ 180 分鐘）</p>
-        <p class="fc-source-note">官方考試說明：<a href="https://www.csb.gov.hk/english/recruit/exammat/353.html" target="_blank" rel="noopener">公務員事務局 JRE 考試資料 ↗</a></p>
+          <p class="fc-source-note"><strong>個人建議，非官方每題時限；已包括讀題、規劃及寫作。</strong>（合計：95 ＋ 75 ＋ 10 ＝ 180 分鐘）</p>
+          <p class="fc-source-note">官方考試說明：<a href="https://www.csb.gov.hk/english/recruit/exammat/353.html" target="_blank" rel="noopener">公務員事務局 JRE 考試資料 ↗</a></p>
+        </details>
       </section>
 
       <!-- 2. Q1 English Quick Reference -->
       <section id="q1" class="fc-card" aria-labelledby="q1-heading">
-        <div class="fc-sec-head">
-          <span class="fc-sec-num" aria-hidden="true">02</span>
-          <h2 id="q1-heading">二、Q1 英文速記（骨架 ＋ 格式 ＋ 6 類問題／7 類影響 ＋ 5 句急救句式）</h2>
-        </div>
+        <details class="fc-sec-details" open>
+          <summary class="fc-sec-head">
+            <span class="fc-sec-num" aria-hidden="true">02</span>
+            <h2 id="q1-heading">二、Q1 英文速記（骨架 ＋ 格式 ＋ 6 類問題／7 類影響 ＋ 5 句急救句式）</h2>
+          </summary>
 
-        <p class="fc-sub">開考獲准動筆後，於容許草稿位置寫，先留骨架再讀題填短語／數字／資料位置。</p>
+          <p class="fc-sub">開考獲准動筆後，於容許草稿位置寫，先留骨架再讀題填短語／數字／資料位置。</p>
 
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge">草稿骨架</span>
-            <h3 lang="en">Q1 英文（五行骨架）</h3>
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">草稿骨架</span>
+                  <h3 lang="en">Q1 英文（五行骨架）</h3>
+                </span>
+              </summary>
+              <ul class="fc-skeleton-list" lang="en">
+                <li><strong>TASK:</strong> Role → Reader | Ask | Objective | Criteria / Limits</li>
+                <li><strong>PROBLEMS:</strong> Gap + Evidence → Impact</li>
+                <li><strong>OPTIONS:</strong> Same criteria | Benefit / Constraint / Cost → Pick</li>
+                <li><strong>DELIVERY:</strong> Who | What | When / Pilot | Resources / Safeguards</li>
+                <li><strong>CLOSE:</strong> KPIs + Baseline | Review → Decision | Approval</li>
+              </ul>
+              <ul class="fc-notes">
+                <li>先讀題鎖定 Task（含文件格式）及指定準則／預算／時限／權限；再掃 Data File 標記問題、方案與限制，數據核對時段、群體、單位與分母。</li>
+                <li>問題及方案數按題目需要；成本分清 <span lang="en">one-off / recurrent</span>，KPI 須同口徑 <span lang="en">baseline</span>，欠資料標明「先收集」，唔作數。</li>
+                <li>呈批按題目對象調整，唔固定寫 <span lang="en">Members</span>。</li>
+              </ul>
+            </details>
           </div>
-          <ul class="fc-skeleton-list" lang="en">
-            <li><strong>TASK:</strong> Role → Reader | Ask | Objective | Criteria / Limits</li>
-            <li><strong>PROBLEMS:</strong> Gap + Evidence → Impact</li>
-            <li><strong>OPTIONS:</strong> Same criteria | Benefit / Constraint / Cost → Pick</li>
-            <li><strong>DELIVERY:</strong> Who | What | When / Pilot | Resources / Safeguards</li>
-            <li><strong>CLOSE:</strong> KPIs + Baseline | Review → Decision | Approval</li>
-          </ul>
-          <ul class="fc-notes">
-            <li>先讀題鎖定 Task（含文件格式）及指定準則／預算／時限／權限；再掃 Data File 標記問題、方案與限制，數據核對時段、群體、單位與分母。</li>
-            <li>問題及方案數按題目需要；成本分清 <span lang="en">one-off / recurrent</span>，KPI 須同口徑 <span lang="en">baseline</span>，欠資料標明「先收集」，唔作數。</li>
-            <li>呈批按題目對象調整，唔固定寫 <span lang="en">Members</span>。</li>
-          </ul>
-        </div>
 
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge">格式對照</span>
-            <h3>文件格式抬頭與呈批對照</h3>
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">格式對照</span>
+                  <h3>文件格式抬頭與呈批對照</h3>
+                </span>
+              </summary>
+              <div class="fc-format-grid">
+                <div class="fc-format-box">
+                  <strong lang="en">Discussion Paper</strong>
+                  開頭：<code lang="en">Title / Purpose</code><br />
+                  呈批：<code lang="en">For Members' consideration / advice</code>
+                </div>
+                <div class="fc-format-box">
+                  <strong lang="en">Memo</strong>
+                  開頭：<code lang="en">To / From / Date / Subject / Purpose</code><br />
+                  呈批：<code lang="en">For your approval / consideration</code>
+                </div>
+                <div class="fc-format-box">
+                  <strong lang="en">Email / Submission</strong>
+                  開頭與稱謂：按題目指定收件人調整<br />
+                  呈批：跟足對象（勿套死 <span lang="en">Members</span>）
+                </div>
+              </div>
+            </details>
           </div>
-          <div class="fc-format-grid">
-            <div class="fc-format-box">
-              <strong lang="en">Discussion Paper</strong>
-              開頭：<code lang="en">Title / Purpose</code><br />
-              呈批：<code lang="en">For Members' consideration / advice</code>
-            </div>
-            <div class="fc-format-box">
-              <strong lang="en">Memo</strong>
-              開頭：<code lang="en">To / From / Date / Subject / Purpose</code><br />
-              呈批：<code lang="en">For your approval / consideration</code>
-            </div>
-            <div class="fc-format-box">
-              <strong lang="en">Email / Submission</strong>
-              開頭與稱謂：按題目指定收件人調整<br />
-              呈批：跟足對象（勿套死 <span lang="en">Members</span>）
-            </div>
-          </div>
-        </div>
 
-        <div class="fc-block" id="q1-lenses">
-          <div class="fc-sub-head">
-            <span class="fc-badge">拆題視角</span>
-            <h3 lang="en">6 Problem Types &amp; 7 Impact Lenses (English)</h3>
+          <div class="fc-block" id="q1-lenses">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">拆題視角</span>
+                  <h3 lang="en">6 Problem Types &amp; 7 Impact Lenses (English)</h3>
+                </span>
+              </summary>
+              <div class="fc-lens-split" lang="en">
+                <div class="fc-lens-col">
+                  <details class="fc-lens-details" open>
+                    <summary class="fc-lens-title"><span>6 Problem Types (Gap + Evidence)</span></summary>
+                    <ol class="fc-lens-list">
+                      <li><strong>Insufficient or mismatched capacity</strong> — long waits, district saturation vs vacancies, unsuitable hours.</li>
+                      <li><strong>Barriers to access or complex procedures</strong> — long forms, slow approvals, language/transport barriers, no staff help.</li>
+                      <li><strong>Investment yet to deliver results</strong> — training without jobs, grants without sustained use, land acquired but unready.</li>
+                      <li><strong>Weak coordination, follow-up or reporting</strong> — no lead body, broken referrals, siloed departments, late reporting.</li>
+                      <li><strong>Weak oversight, verification or appeals</strong> — conflicts of interest, incomplete records, no independent review, slow appeals.</li>
+                      <li><strong>Indicators not capturing outcomes</strong> — mismatched periods/denominators, registration counts alone, no completion tracking.</li>
+                    </ol>
+                  </details>
+                </div>
+                <div class="fc-lens-col">
+                  <details class="fc-lens-details" open>
+                    <summary class="fc-lens-title"><span>7 Impact Lenses (Use <em>may / could / risks</em>)</span></summary>
+                    <ol class="fc-lens-list">
+                      <li><strong>Delayed support</strong> — barriers or long waits delay timely help and worsen conditions.</li>
+                      <li><strong>Widening inequality</strong> — fewer alternatives, transport or language skills concentrate burden on vulnerable groups.</li>
+                      <li><strong>Pressure on families &amp; work</strong> — families cut paid hours or buy private care to fill gaps.</li>
+                      <li><strong>Pressure on public services</strong> — unmet community needs shift demand to costlier emergency services.</li>
+                      <li><strong>Lower value for money</strong> — underused facilities or grants without sustained outcomes waste public funds.</li>
+                      <li><strong>Safety &amp; quality risks</strong> — weak checks or escalation expose users to avoidable harm.</li>
+                      <li><strong>Weaker decisions &amp; accountability</strong> — misleading metrics or incomplete records hinder review and targeting.</li>
+                    </ol>
+                  </details>
+                </div>
+              </div>
+            </details>
           </div>
-          <div class="fc-lens-split" lang="en">
-            <div class="fc-lens-col">
-              <div class="fc-lens-title">6 Problem Types (Gap + Evidence)</div>
-              <ol class="fc-lens-list">
-                <li><strong>Insufficient or mismatched capacity</strong> — long waits, district saturation vs vacancies, unsuitable hours.</li>
-                <li><strong>Barriers to access or complex procedures</strong> — long forms, slow approvals, language/transport barriers, no staff help.</li>
-                <li><strong>Investment yet to deliver results</strong> — training without jobs, grants without sustained use, land acquired but unready.</li>
-                <li><strong>Weak coordination, follow-up or reporting</strong> — no lead body, broken referrals, siloed departments, late reporting.</li>
-                <li><strong>Weak oversight, verification or appeals</strong> — conflicts of interest, incomplete records, no independent review, slow appeals.</li>
-                <li><strong>Indicators not capturing outcomes</strong> — mismatched periods/denominators, registration counts alone, no completion tracking.</li>
+
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">30 秒速掃</span>
+                  <h3>5 句萬用急救骨架句（考前 30 秒掃完）</h3>
+                </span>
+              </summary>
+              <ol class="fc-rescue-list">
+                <li><span class="fc-rescue-tag">1. 交代限制（Constraint）</span><span lang="en">While Option X offers [benefit], its feasibility is constrained by [budget / timeline / manpower].</span></li>
+                <li><span class="fc-rescue-tag">2. 行內處理反方（Inline objection）</span><span lang="en">Although stakeholders may raise concerns over [risk], this can be mitigated through [safeguard].</span></li>
+                <li><span class="fc-rescue-tag">3. 提出試行（Phased pilot）</span><span lang="en">To contain operational risk, a phased pilot in [target group] is recommended before territory-wide rollout.</span></li>
+                <li><span class="fc-rescue-tag">4. 交代缺資料（Data gap）</span><span lang="en">As baseline data on [metric] is currently unavailable, [dept] should collect baseline figures before full rollout.</span></li>
+                <li><span class="fc-rescue-tag">5. 呈批收尾（Approval）</span><span lang="en">[Members / Addressee] are invited to endorse the recommended option and implementation plan above.</span></li>
               </ol>
-            </div>
-            <div class="fc-lens-col">
-              <div class="fc-lens-title">7 Impact Lenses (Use <em>may / could / risks</em>)</div>
-              <ol class="fc-lens-list">
-                <li><strong>Delayed support</strong> — barriers or long waits delay timely help and worsen conditions.</li>
-                <li><strong>Widening inequality</strong> — fewer alternatives, transport or language skills concentrate burden on vulnerable groups.</li>
-                <li><strong>Pressure on families &amp; work</strong> — families cut paid hours or buy private care to fill gaps.</li>
-                <li><strong>Pressure on public services</strong> — unmet community needs shift demand to costlier emergency services.</li>
-                <li><strong>Lower value for money</strong> — underused facilities or grants without sustained outcomes waste public funds.</li>
-                <li><strong>Safety &amp; quality risks</strong> — weak checks or escalation expose users to avoidable harm.</li>
-                <li><strong>Weaker decisions &amp; accountability</strong> — misleading metrics or incomplete records hinder review and targeting.</li>
-              </ol>
-            </div>
+            </details>
           </div>
-        </div>
-
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge">30 秒速掃</span>
-            <h3>5 句萬用急救骨架句（考前 30 秒掃完）</h3>
-          </div>
-          <ol class="fc-rescue-list">
-            <li><span class="fc-rescue-tag">1. 交代限制（Constraint）</span><span lang="en">While Option X offers [benefit], its feasibility is constrained by [budget / timeline / manpower].</span></li>
-            <li><span class="fc-rescue-tag">2. 行內處理反方（Inline objection）</span><span lang="en">Although stakeholders may raise concerns over [risk], this can be mitigated through [safeguard].</span></li>
-            <li><span class="fc-rescue-tag">3. 提出試行（Phased pilot）</span><span lang="en">To contain operational risk, a phased pilot in [target group] is recommended before territory-wide rollout.</span></li>
-            <li><span class="fc-rescue-tag">4. 交代缺資料（Data gap）</span><span lang="en">As baseline data on [metric] is currently unavailable, [dept] should collect baseline figures before full rollout.</span></li>
-            <li><span class="fc-rescue-tag">5. 呈批收尾（Approval）</span><span lang="en">[Members / Addressee] are invited to endorse the recommended option and implementation plan above.</span></li>
-          </ol>
-        </div>
+        </details>
       </section>
 
       <!-- 3. Q2 Chinese Quick Reference -->
       <section id="q2" class="fc-card" aria-labelledby="q2-heading">
-        <div class="fc-sec-head">
-          <span class="fc-sec-num" aria-hidden="true">03</span>
-          <h2 id="q2-heading">三、Q2 中文速記（骨架 ＋ 建議公式 ＋ 六類問題／七類影響 ＋ 口語雷區）</h2>
-        </div>
+        <details class="fc-sec-details" open>
+          <summary class="fc-sec-head">
+            <span class="fc-sec-num" aria-hidden="true">03</span>
+            <h2 id="q2-heading">三、Q2 中文速記（骨架 ＋ 建議公式 ＋ 六類問題／七類影響 ＋ 口語雷區）</h2>
+          </summary>
 
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge">草稿骨架</span>
-            <h3>Q2 中文（五行骨架）</h3>
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">草稿骨架</span>
+                  <h3>Q2 中文（五行骨架）</h3>
+                </span>
+              </summary>
+              <ul class="fc-skeleton-list">
+                <li><strong>審題：</strong>題眼／停筆時間 → 立場或判斷＋條件</li>
+                <li><strong>理據：</strong>理1＋例｜理2＋例</li>
+                <li><strong>反駁：</strong>最強反方 → 回應／界線</li>
+                <li><strong>建議：</strong>誰做＋措施／替代｜量度指標</li>
+                <li><strong>短結：</strong>重申立場或判斷＋首要條件｜不加新論點</li>
+              </ul>
+              <ul class="fc-notes">
+                <li>「是否同意」題明確支持／反對；「評析／建議」題先定整體判斷或優先方向。</li>
+                <li>兩項不同理據於草稿各寫論點詞＋相關香港例子，正文展開「事實 → 機制 → 受影響者」。</li>
+                <li>承認最強反方再回應；建議講清誰做、做乜、如何量度；短結唔加新論點。</li>
+              </ul>
+              <p class="fc-shared-rule">先跟題目要求，骨架係防漏提示，唔係固定段數；草稿寫詞，正文先展開推論。</p>
+            </details>
           </div>
-          <ul class="fc-skeleton-list">
-            <li><strong>審題：</strong>題眼／停筆時間 → 立場或判斷＋條件</li>
-            <li><strong>理據：</strong>理1＋例｜理2＋例</li>
-            <li><strong>反駁：</strong>最強反方 → 回應／界線</li>
-            <li><strong>建議：</strong>誰做＋措施／替代｜量度指標</li>
-            <li><strong>短結：</strong>重申立場或判斷＋首要條件｜不加新論點</li>
-          </ul>
-          <ul class="fc-notes">
-            <li>「是否同意」題明確支持／反對；「評析／建議」題先定整體判斷或優先方向。</li>
-            <li>兩項不同理據於草稿各寫論點詞＋相關香港例子，正文展開「事實 → 機制 → 受影響者」。</li>
-            <li>承認最強反方再回應；建議講清誰做、做乜、如何量度；短結唔加新論點。</li>
-          </ul>
-          <p class="fc-shared-rule">先跟題目要求，骨架係防漏提示，唔係固定段數；草稿寫詞，正文先展開推論。</p>
-        </div>
 
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge">建議公式</span>
-            <h3>建議段 4 格公式</h3>
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">建議公式</span>
+                  <h3>建議段 4 格公式</h3>
+                </span>
+              </summary>
+              <p class="fc-skeleton">主責部門 → 具體機制 → 配套／門檻 → 量度指標</p>
+            </details>
           </div>
-          <p class="fc-skeleton">主責部門 → 具體機制 → 配套／門檻 → 量度指標</p>
-        </div>
 
-        <div class="fc-block" id="q2-lenses">
-          <div class="fc-sub-head">
-            <span class="fc-badge">拆題視角</span>
-            <h3>六類政策問題 &amp; 七類共通影響（中文）</h3>
+          <div class="fc-block" id="q2-lenses">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">拆題視角</span>
+                  <h3>六類政策問題 &amp; 七類共通影響（中文）</h3>
+                </span>
+              </summary>
+              <div class="fc-lens-split">
+                <div class="fc-lens-col">
+                  <details class="fc-lens-details" open>
+                    <summary class="fc-lens-title"><span>六類政策問題（拆題痛點 → 建議對策）</span></summary>
+                    <ol class="fc-lens-list">
+                      <li><strong>供應不足／資源錯配</strong> — 總量不足或地區／時段失衡 → 精準傾斜高需求群組，公私營／NGO 短期補位。</li>
+                      <li><strong>使用門檻高／程序繁複</strong> — 手續繁瑣或過度線上化 → 簡化審批、保留人工／關愛櫃位＋合規範本。</li>
+                      <li><strong>投入未轉化成成果</strong> — 只重批款或動工，欠實際產出 → 撥款與產出／持續使用率掛鈎，設階段達標。</li>
+                      <li><strong>協調、跟進或通報不足</strong> — 各自為政、轉介斷層 → 指定單一牽頭部門／專責小組，訂明轉介與通報時限。</li>
+                      <li><strong>監管、核查或申訴不足</strong> — 罰則輕、補救慢、欠獨立覆核 → 按風險分級規管、限時處理＋獨立上訴機制。</li>
+                      <li><strong>指標未反映實際結果</strong> — 只計登記或批出宗數 → 改用「雙指標檢討」（成效指標＋副作用／成本指標）。</li>
+                    </ol>
+                  </details>
+                </div>
+                <div class="fc-lens-col">
+                  <details class="fc-lens-details" open>
+                    <summary class="fc-lens-title"><span>七類共通影響（理據「事→機→影」嘅「影響」句）</span></summary>
+                    <ol class="fc-lens-list">
+                      <li><strong>延誤支援</strong> — 輪候長或門檻高 → 錯過適時介入，令原本可處理的問題惡化。</li>
+                      <li><strong>擴大不平等</strong> — 一刀切或欠配套 → 基層／長者／中小企承受不成比例代價，擴大差距。</li>
+                      <li><strong>加重家庭及工作負擔</strong> — 公共支援缺位 → 家人減工時補位或轉買私營服務，影響勞動參與。</li>
+                      <li><strong>推高公共服務壓力</strong> — 前端未解決 → 需求倒灌至更昂貴的緊急服務，加重公共負荷。</li>
+                      <li><strong>降低公帑效益</strong> — 資源錯配或無成果 → 公帑未能對準痛點，削弱使用效益。</li>
+                      <li><strong>增加安全及質素風險</strong> — 欠事前核查與通報 → 隱患累積，把安全及質素風險轉嫁予公眾。</li>
+                      <li><strong>削弱決策與問責</strong> — 指標失真或權責不清 → 難準確評估成效，長遠削弱公共行政問責性。</li>
+                    </ol>
+                  </details>
+                </div>
+              </div>
+            </details>
           </div>
-          <div class="fc-lens-split">
-            <div class="fc-lens-col">
-              <div class="fc-lens-title">六類政策問題（拆題痛點 → 建議對策）</div>
-              <ol class="fc-lens-list">
-                <li><strong>供應不足／資源錯配</strong> — 總量不足或地區／時段失衡 → 精準傾斜高需求群組，公私營／NGO 短期補位。</li>
-                <li><strong>使用門檻高／程序繁複</strong> — 手續繁瑣或過度線上化 → 簡化審批、保留人工／關愛櫃位＋合規範本。</li>
-                <li><strong>投入未轉化成成果</strong> — 只重批款或動工，欠實際產出 → 撥款與產出／持續使用率掛鈎，設階段達標。</li>
-                <li><strong>協調、跟進或通報不足</strong> — 各自為政、轉介斷層 → 指定單一牽頭部門／專責小組，訂明轉介與通報時限。</li>
-                <li><strong>監管、核查或申訴不足</strong> — 罰則輕、補救慢、欠獨立覆核 → 按風險分級規管、限時處理＋獨立上訴機制。</li>
-                <li><strong>指標未反映實際結果</strong> — 只計登記或批出宗數 → 改用「雙指標檢討」（成效指標＋副作用／成本指標）。</li>
-              </ol>
-            </div>
-            <div class="fc-lens-col">
-              <div class="fc-lens-title">七類共通影響（理據「事→機→影」嘅「影響」句）</div>
-              <ol class="fc-lens-list">
-                <li><strong>延誤支援</strong> — 輪候長或門檻高 → 錯過適時介入，令原本可處理的問題惡化。</li>
-                <li><strong>擴大不平等</strong> — 一刀切或欠配套 → 基層／長者／中小企承受不成比例代價，擴大差距。</li>
-                <li><strong>加重家庭及工作負擔</strong> — 公共支援缺位 → 家人減工時補位或轉買私營服務，影響勞動參與。</li>
-                <li><strong>推高公共服務壓力</strong> — 前端未解決 → 需求倒灌至更昂貴的緊急服務，加重公共負荷。</li>
-                <li><strong>降低公帑效益</strong> — 資源錯配或無成果 → 公帑未能對準痛點，削弱使用效益。</li>
-                <li><strong>增加安全及質素風險</strong> — 欠事前核查與通報 → 隱患累積，把安全及質素風險轉嫁予公眾。</li>
-                <li><strong>削弱決策與問責</strong> — 指標失真或權責不清 → 難準確評估成效，長遠削弱公共行政問責性。</li>
-              </ol>
-            </div>
-          </div>
-        </div>
 
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge fc-badge-danger">書面語防錯</span>
-            <h3>高危口語／錯字雷區（口語轉書面語）</h3>
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge fc-badge-danger">書面語防錯</span>
+                  <h3>高危口語／錯字雷區（口語轉書面語）</h3>
+                </span>
+              </summary>
+              <div class="fc-swap-grid" role="list" aria-label="口語轉書面語對照">
+                <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">唔少</span><span>→</span><span class="fc-swap-good">相當比例／不少</span></div>
+                <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">睇返</span><span>→</span><span class="fc-swap-good">觀乎／回顧</span></div>
+                <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">俾</span><span>→</span><span class="fc-swap-good">予／向……提供</span></div>
+                <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">解決到</span><span>→</span><span class="fc-swap-good">有效紓緩／針對性處理</span></div>
+                <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">咁樣</span><span>→</span><span class="fc-swap-good">此舉／藉此</span></div>
+                <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">好似</span><span>→</span><span class="fc-swap-good">譬如／例如</span></div>
+              </div>
+              <p class="fc-warn-note">提醒：Q2 全程以繁體中文書面語作答，切勿寫簡體字或廣東話口語。</p>
+            </details>
           </div>
-          <div class="fc-swap-grid" role="list" aria-label="口語轉書面語對照">
-            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">唔少</span><span>→</span><span class="fc-swap-good">相當比例／不少</span></div>
-            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">睇返</span><span>→</span><span class="fc-swap-good">觀乎／回顧</span></div>
-            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">俾</span><span>→</span><span class="fc-swap-good">予／向……提供</span></div>
-            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">解決到</span><span>→</span><span class="fc-swap-good">有效紓緩／針對性處理</span></div>
-            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">咁樣</span><span>→</span><span class="fc-swap-good">此舉／藉此</span></div>
-            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">好似</span><span>→</span><span class="fc-swap-good">譬如／例如</span></div>
-          </div>
-          <p class="fc-warn-note">提醒：Q2 全程以繁體中文書面語作答，切勿寫簡體字或廣東話口語。</p>
-        </div>
+        </details>
       </section>
 
       <!-- 4. Pre-submission Checklist & Last 5-min Scan -->
       <section id="checklist" class="fc-card" aria-labelledby="checklist-heading">
-        <div class="fc-sec-head">
-          <span class="fc-sec-num" aria-hidden="true">04</span>
-          <h2 id="checklist-heading">四、交卷前｜四點防錯短清單 ＋ 最後 5 分鐘掃描順序</h2>
-        </div>
+        <details class="fc-sec-details" open>
+          <summary class="fc-sec-head">
+            <span class="fc-sec-num" aria-hidden="true">04</span>
+            <h2 id="checklist-heading">四、交卷前｜四點防錯短清單 ＋ 最後 5 分鐘掃描順序</h2>
+          </summary>
 
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge">防錯清單</span>
-            <h3>四點防錯短清單</h3>
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">防錯清單</span>
+                  <h3>四點防錯短清單</h3>
+                </span>
+              </summary>
+              <ol class="fc-checklist">
+                <li><strong>答齊題目／語言格式：</strong>核對 Q1 文件格式與指定要求、Q2 繁中作答及所有分題，唔漏答。</li>
+                <li><strong>證據口徑及政策狀態準確：</strong>核對時段、單位與分母，分清已實施、試行或擬議；投入唔等於成果。</li>
+                <li><strong>建議對準問題並有可行配套：</strong>交代主責部門、執行節點與風險保障；KPI 緊扣同口徑 baseline，唔作數。</li>
+                <li><strong>結論與立場一致：</strong>前後判斷呼應，短結只重申立場與條件，不增新論點。</li>
+              </ol>
+            </details>
           </div>
-          <ol class="fc-checklist">
-            <li><strong>答齊題目／語言格式：</strong>核對 Q1 文件格式與指定要求、Q2 繁中作答及所有分題，唔漏答。</li>
-            <li><strong>證據口徑及政策狀態準確：</strong>核對時段、單位與分母，分清已實施、試行或擬議；投入唔等於成果。</li>
-            <li><strong>建議對準問題並有可行配套：</strong>交代主責部門、執行節點與風險保障；KPI 緊扣同口徑 baseline，唔作數。</li>
-            <li><strong>結論與立場一致：</strong>前後判斷呼應，短結只重申立場與條件，不增新論點。</li>
-          </ol>
-        </div>
 
-        <div class="fc-block">
-          <div class="fc-sub-head">
-            <span class="fc-badge fc-badge-warn">最後 5 分鐘</span>
-            <h3>交卷前最後 5 分鐘「掃描順序」</h3>
+          <div class="fc-block">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge fc-badge-warn">最後 5 分鐘</span>
+                  <h3>交卷前最後 5 分鐘「掃描順序」</h3>
+                </span>
+              </summary>
+              <ol class="fc-scan-list">
+                <li><strong>① 檢查分題與頁數：</strong>有冇漏答任何分題、漏寫頁碼或題號。</li>
+                <li><strong>② 核對 Q1 數據口徑：</strong>數字、<code>$</code>／<code>%</code>、年份及單位有冇抄錯 Data File。</li>
+                <li><strong>③ 核對 Q1 呈批對象：</strong>抬頭稱謂與結尾呈批句有冇跟足題目要求。</li>
+                <li><strong>④ 快掃 Q2 字詞：</strong>捉走錯別字、簡體字及廣東話口語。</li>
+                <li><strong>⑤ 首尾呼應：</strong>兩題結尾有冇緊扣開頭目的、立場與指定條件。</li>
+              </ol>
+            </details>
           </div>
-          <ol class="fc-scan-list">
-            <li><strong>① 檢查分題與頁數：</strong>有冇漏答任何分題、漏寫頁碼或題號。</li>
-            <li><strong>② 核對 Q1 數據口徑：</strong>數字、<code>$</code>／<code>%</code>、年份及單位有冇抄錯 Data File。</li>
-            <li><strong>③ 核對 Q1 呈批對象：</strong>抬頭稱謂與結尾呈批句有冇跟足題目要求。</li>
-            <li><strong>④ 快掃 Q2 字詞：</strong>捉走錯別字、簡體字及廣東話口語。</li>
-            <li><strong>⑤ 首尾呼應：</strong>兩題結尾有冇緊扣開頭目的、立場與指定條件。</li>
-          </ol>
-        </div>
+        </details>
       </section>
 
       <!-- Practical Exam-day Reminder -->
@@ -736,5 +960,34 @@
       </div>
     </div>
   </main>
+  <script>
+    (function () {
+      var expandBtn = document.getElementById('fc-expand-all');
+      var collapseBtn = document.getElementById('fc-collapse-all');
+      if (expandBtn) {
+        expandBtn.addEventListener('click', function () {
+          document.querySelectorAll('.fc-sections details').forEach(function (d) {
+            d.open = true;
+          });
+        });
+      }
+      if (collapseBtn) {
+        collapseBtn.addEventListener('click', function () {
+          document.querySelectorAll('.fc-sec-details, .fc-details').forEach(function (d) {
+            d.open = false;
+          });
+        });
+      }
+      document.querySelectorAll('.fc-jump a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          var targetId = link.getAttribute('href').slice(1);
+          var sec = document.getElementById(targetId);
+          if (!sec) return;
+          var det = sec.querySelector('.fc-sec-details');
+          if (det) det.open = true;
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
