@@ -839,6 +839,23 @@
             </details>
           </div>
 
+          <div class="fc-block" id="q2-recommend-blocks">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">建議套路</span>
+                  <h3>3 類萬用積木（考場直接套用）＋ 考場急救句式</h3>
+                </span>
+              </summary>
+              <ul class="fc-rescue-list" aria-label="3 類萬用積木（考場直接套用）">
+                <li><span class="fc-rescue-tag">規管／執法／收費類（發牌、罰則、停權、新法例）</span>先試點／分階段實施 → 按風險或規模分級處理 → 設過渡期＋清晰上訴／豁免機制 → 雙指標檢討執法成效 vs 誤傷率</li>
+                <li><span class="fc-rescue-tag">科技／數碼／私隱類（AI、網騙、監管平台、數據）</span>高風險項目優先嚴管 → 訂限時下架／事故通報時限 → 向中小企提供免費合規工具／指引 → 雙指標檢討截流成效 vs 誤刪／合規成本</li>
+                <li><span class="fc-rescue-tag">資源／福利／基建類（房屋、醫療、安老、生育、交通）</span>精準傾斜高需要群組（忌人人均分）→ 公私營／NGO 協作補短期人手及場地 → 訂清晰輪候／達標 KPI → 按使用率動態調整名額</li>
+              </ul>
+              <p class="fc-shared-rule"><strong>考場急救句式（唔識開頭直接套）：</strong>「為兼顧政策成效與各方承受能力，建議由〔負責部門〕牽頭，以〔先試點／分級規管〕方式推行〔核心措施〕；同時為〔中小企／基層／受影響者〕提供〔過渡期／技術支援／上訴機制〕作緩衝，並以〔成效指標〕及〔副作用指標〕作雙軌檢討，確保達標後才全面擴展。」</p>
+            </details>
+          </div>
+
           <div class="fc-block" id="q2-lenses">
             <details class="fc-block-details" open>
               <summary class="fc-sub-head">
@@ -978,13 +995,25 @@
           });
         });
       }
+      function openTargetAncestors(hash) {
+        if (!hash || hash.length < 2) return;
+        var el = document.getElementById(hash.slice(1));
+        if (!el) return;
+        var cur = el;
+        while (cur) {
+          if (cur.tagName === 'DETAILS') cur.open = true;
+          cur = cur.parentElement;
+        }
+        var childDet = el.querySelector('details');
+        if (childDet) childDet.open = true;
+      }
+      openTargetAncestors(window.location.hash);
+      window.addEventListener('hashchange', function () {
+        openTargetAncestors(window.location.hash);
+      });
       document.querySelectorAll('.fc-jump a[href^="#"]').forEach(function (link) {
         link.addEventListener('click', function () {
-          var targetId = link.getAttribute('href').slice(1);
-          var sec = document.getElementById(targetId);
-          if (!sec) return;
-          var det = sec.querySelector('.fc-sec-details');
-          if (det) det.open = true;
+          openTargetAncestors(link.getAttribute('href'));
         });
       });
     })();
