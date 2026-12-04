@@ -1,8 +1,8 @@
 /* Bureaux browse and flashcards use the local portfolio data and the current Q2 bank. */
 (() => {
-  const DATA_URL = "data/bureaux.json?v=20261201news";
+  const DATA_URL = "data/bureaux.json?v=20261204simp";
   const Q2_URL = "../q2/data/briefs.json";
-  const AS_OF = "2026-12-01";
+  const AS_OF = "2026-12-04";
 
   const state = {
     pack: null,
@@ -79,10 +79,8 @@
   }
 
   function renderBureau(bureau) {
-    const duties = (bureau.responsibilities || [])
-      .map((row) => `<li>${escapeHtml(row)}</li>`)
-      .join("");
-    const updates = bureau.updates || [];
+    const duty = (bureau.responsibilities || [])[0] || "";
+    const updates = (bureau.updates || []).slice(0, 2);
     const updateHtml = updates.length
       ? `<ul class="update-list">${updates
           .map(
@@ -90,16 +88,15 @@
               <p class="update-title"><strong>${escapeHtml(row.title)}</strong>
                 <span class="update-status">${escapeHtml(row.statusZh || "")}</span></p>
               <p class="update-meta">${escapeHtml(row.date || "")}${row.titleEn ? ` · ${escapeHtml(row.titleEn)}` : ""}</p>
-              <ul>${(row.facts || []).map((fact) => `<li>${escapeHtml(fact)}</li>`).join("")}</ul>
+              <ul>${(row.facts || []).slice(0, 2).map((fact) => `<li>${escapeHtml(fact)}</li>`).join("")}</ul>
               ${sourceHtml(sourceList(row))}
             </li>`
           )
           .join("")}</ul>`
-      : `<p class="update-empty">截至 ${AS_OF}，這頁未有新增已核實的局方措施。職責維持不變。</p>`;
-    const older = (bureau.policyFocus || [])
-      .filter((row) => !row.fresh)
-      .map((row) => `<li><strong>${escapeHtml(row.title || "")}</strong> ${escapeHtml(row.text || "")}</li>`)
-      .join("");
+      : `<p class="update-empty">截至 ${AS_OF}，暫無新增核心措施。</p>`;
+    const moreDepts = bureau.departmentsMore
+      ? `<details class="depts-more"><summary>其餘轄下／相關機構</summary><p>${escapeHtml(bureau.departmentsMore)}</p></details>`
+      : "";
     return `<article class="bureau-card" id="bureau-${escapeHtml(bureau.id)}" data-kw="${escapeHtml(
       [bureau.keywords, bureau.zh, bureau.en, bureau.abbr].join(" ")
     )}">
@@ -112,26 +109,22 @@
       </div>
       <div class="bureau-detail">
         <section>
-          <h3 class="sec-label">主要職責</h3>
-          <ul class="responsibilities">${duties}</ul>
+          <h3 class="sec-label">核心職責</h3>
+          <p class="bureau-duty">${escapeHtml(duty)}</p>
         </section>
         <section>
-          <h3 class="sec-label">截至 ${AS_OF} 的近期措施</h3>
+          <h3 class="sec-label">核心政策／措施（截至 ${AS_OF}）</h3>
           ${updateHtml}
-          ${
-            older
-              ? `<h3 class="sec-label older-label">頁內原有政策重點（今次未逐項重核）</h3><ul>${older}</ul>`
-              : ""
-          }
         </section>
       </div>
-      <div class="depts-tag"><strong>執行署／機構：</strong> ${escapeHtml(bureau.departments || "")}</div>
+      <div class="depts-tag"><strong>主要執行部門：</strong> ${escapeHtml(bureau.departments || "")}${moreDepts}</div>
     </article>`;
   }
 
   function filterLookup() {
     const search = $("search");
     const empty = $("lookup-empty");
+    const collapse = $("issue-collapse");
     if (!search) return;
     const keywords = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     const cards = [...document.querySelectorAll("#browse-view .bureau-card, #browse-view .issue-card")];
@@ -142,10 +135,21 @@
       card.hidden = !hit;
       if (hit) matches += 1;
     });
+    const hasQ2Hit = !!document.querySelector("#q2-issues .issue-card:not([hidden])");
+    const hasOtherHit = !!document.querySelector("#other-issues .issue-card:not([hidden])");
     if ($("q2-issues").childElementCount) {
-      $("issue-lookup").hidden = !document.querySelector("#q2-issues .issue-card:not([hidden])");
+      $("issue-lookup").hidden = !hasQ2Hit;
     }
-    $("other-issue-lookup").hidden = !document.querySelector("#other-issues .issue-card:not([hidden])");
+    $("other-issue-lookup").hidden = !hasOtherHit;
+    if (collapse) {
+      if (keywords.length) {
+        collapse.hidden = !(hasQ2Hit || hasOtherHit);
+        if (hasQ2Hit || hasOtherHit) collapse.open = true;
+      } else {
+        collapse.hidden = false;
+        collapse.open = false;
+      }
+    }
     if (empty) empty.hidden = matches > 0;
   }
 
@@ -371,6 +375,8 @@
     if (!id || id === "flash") return;
     const linked = document.getElementById(id);
     if (linked?.matches(".issue-card")) {
+      const collapse = $("issue-collapse");
+      if (collapse) collapse.open = true;
       linked.open = true;
       requestAnimationFrame(() => linked.scrollIntoView({ block: "start" }));
     }

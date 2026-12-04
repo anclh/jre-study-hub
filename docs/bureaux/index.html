@@ -9,14 +9,14 @@
   <title>政府決策局及最新政策 · JRE Study Hub</title>
   <link rel="stylesheet" href="../shell/study-theme.css?v=20261127type" />
   <link rel="stylesheet" href="../shell/tabbar.css?v=20261111" />
-  <link rel="stylesheet" href="styles.css?v=20261123a" />
+  <link rel="stylesheet" href="styles.css?v=20261204simp" />
 </head>
 <body class="study-screen bureau-screen">
   <header class="app-header">
     <div class="header-inner">
       <div class="brand-text">
         <h1>香港特區政府決策局</h1>
-        <p>15 個決策局的職責、近期措施，以及按現行中文 Q2 題庫整理的分工和閃卡</p>
+        <p>15 個決策局考前速查（職責、最多 2 項核心措施），及可展開的 Q2 議題分工與閃卡</p>
       </div>
     </div>
   </header>
@@ -34,22 +34,25 @@
     </div>
 
 
-    <section class="issue-lookup" id="issue-lookup" aria-labelledby="issue-title">
-      <h2 id="issue-title">按議題搵局</h2>
-      <p id="q2-issue-status" role="status">正在核對中文 Q2 題庫…</p>
-      <div class="issue-grid" id="q2-issues"></div>
-    </section>
-
-    <section class="issue-lookup" id="other-issue-lookup" aria-labelledby="other-issue-title" hidden>
-      <h2 id="other-issue-title">其他政策議題及示範題</h2>
-      <div class="issue-grid" id="other-issues"></div>
-    </section>
-
     <p id="lookup-empty" role="status" hidden>找不到相符項目。試試簡短關鍵詞，例如「託兒」或「房屋」。</p>
 
     <div id="bureaux-list">
       <p class="bureau-state" id="bureau-loading">正在載入 15 個決策局…</p>
     </div>
+
+    <details class="issue-collapse" id="issue-collapse">
+      <summary>按議題搵局（中文 Q2 題庫分工對照 · 點擊展開）</summary>
+      <section class="issue-lookup" id="issue-lookup" aria-labelledby="issue-title">
+        <h2 id="issue-title">按議題搵局</h2>
+        <p id="q2-issue-status" role="status">正在核對中文 Q2 題庫…</p>
+        <div class="issue-grid" id="q2-issues"></div>
+      </section>
+
+      <section class="issue-lookup" id="other-issue-lookup" aria-labelledby="other-issue-title" hidden>
+        <h2 id="other-issue-title">其他政策議題及示範題</h2>
+        <div class="issue-grid" id="other-issues"></div>
+      </section>
+    </details>
     </div>
 
     <section id="flash-view" class="flash-view" hidden aria-labelledby="flash-title">
@@ -84,6 +87,6 @@
   </main>
 
   <script src="../shell/tabbar.js?v=20261109a"></script>
-  <script src="app.js?v=20261127q2sync"></script>
+  <script src="app.js?v=20261204simp"></script>
 </body>
 </html>
