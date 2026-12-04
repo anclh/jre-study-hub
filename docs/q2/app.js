@@ -119,6 +119,11 @@
       scrollToId(h);
       return;
     }
+    if (h === "recommend-builder") {
+      showPanel("tips");
+      scrollToId(h);
+      return;
+    }
     const known = new Set([
       "structure",
       "tips",
@@ -145,7 +150,7 @@
     const dest = a.dataset.goto;
     showPanel(dest);
     const hrefId = (a.getAttribute("href") || "").replace(/^#/, "");
-    scrollToId(scrollIdFor(hrefId) || scrollIdFor(dest));
+    scrollToId(scrollIdFor(hrefId) || (hrefId && document.getElementById(hrefId) ? hrefId : null) || scrollIdFor(dest));
   });
   const linkToBank = $("#linkToBank");
   if (linkToBank) {

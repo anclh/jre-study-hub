@@ -711,6 +711,9 @@ body:has(.flash-overlay:not([hidden])) { overflow: hidden; }
   color: var(--accent);
   font-weight: 700;
 }
+#recommend-builder {
+  scroll-margin-top: calc(var(--hub-tab-h, 56px) + var(--hub-safe-top, 0px) + 1rem);
+}
 #recommend-builder .doc-table tbody th[scope="row"] {
   width: 12rem;
   color: var(--accent);
