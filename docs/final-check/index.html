@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#0b6e4f" />
-  <meta name="description" content="JRE 考前速記 Final Check — 180分鐘時間分配與止蝕線、Q1 英文速記（骨架＋格式＋急救句式）、Q2 中文速記（骨架＋建議公式＋口語雷區）、交卷前防錯清單與最後5分鐘掃描順序。" />
+  <meta name="description" content="JRE 考前速記 Final Check — 180分鐘時間分配與止蝕線、Q1 英文速記（骨架＋格式＋6類問題／7類影響＋急救句式）、Q2 中文速記（骨架＋建議公式＋六類問題／七類影響＋口語雷區）、交卷前防錯清單與最後5分鐘掃描順序。" />
   <title>考前速記｜Final Check · JRE Study Hub</title>
   <link rel="stylesheet" href="../shell/study-theme.css?v=20261127type" />
   <link rel="stylesheet" href="styles.css?v=20261203qf" />
@@ -194,6 +194,43 @@
       padding: .05rem .3rem;
       border-radius: 4px;
     }
+    /* 6 Problem Types & 7 Impact Lenses */
+    .fc-lens-split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-3);
+    }
+    .fc-lens-col {
+      min-width: 0;
+      padding: var(--space-3);
+      background: var(--color-paper);
+      border: var(--rule);
+      border-radius: 6px;
+    }
+    .fc-lens-title {
+      font-size: .875rem;
+      font-weight: 700;
+      color: var(--color-jade-deep);
+      padding-bottom: .35rem;
+      margin-bottom: .45rem;
+      border-bottom: var(--rule);
+      line-height: 1.35;
+    }
+    .fc-lens-list {
+      display: grid;
+      gap: .4rem;
+      padding-inline-start: 1.15rem;
+      margin: 0;
+      font-size: var(--text-small);
+      line-height: 1.5;
+    }
+    .fc-lens-list li {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .fc-lens-list strong {
+      color: var(--color-ink);
+    }
     /* Rescue Sentences as Scannable Cards */
     .fc-rescue-list {
       display: grid;
@@ -371,6 +408,11 @@
       color: var(--color-jade-deep);
       text-decoration: underline;
     }
+    @media (max-width: 44rem) {
+      .fc-lens-split {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
     @media (max-width: 38rem) {
       .fc-time-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -398,7 +440,7 @@
       <div class="fc-quick-links">
         <a href="q2-facts/?v=20261204qf3">Q2 47 題必記事實</a>
         <a href="../q1/?v=20261204a#structure">英文 Q1</a>
-        <a href="../q2/?v=20261203f#structure">中文 Q2</a>
+        <a href="../q2/?v=20261204f#structure">中文 Q2</a>
         <a href="../policy/">政策卡</a>
       </div>
     </nav>
@@ -457,7 +499,7 @@
       <section id="q1" class="fc-card" aria-labelledby="q1-heading">
         <div class="fc-sec-head">
           <span class="fc-sec-num" aria-hidden="true">02</span>
-          <h2 id="q1-heading">二、Q1 英文速記（五行骨架 ＋ 格式抬頭 ＋ 5 句急救句式）</h2>
+          <h2 id="q1-heading">二、Q1 英文速記（骨架 ＋ 格式 ＋ 6 類問題／7 類影響 ＋ 5 句急救句式）</h2>
         </div>
 
         <p class="fc-sub">開考獲准動筆後，於容許草稿位置寫，先留骨架再讀題填短語／數字／資料位置。</p>
@@ -505,6 +547,38 @@
           </div>
         </div>
 
+        <div class="fc-block" id="q1-lenses">
+          <div class="fc-sub-head">
+            <span class="fc-badge">拆題視角</span>
+            <h3 lang="en">6 Problem Types &amp; 7 Impact Lenses (English)</h3>
+          </div>
+          <div class="fc-lens-split" lang="en">
+            <div class="fc-lens-col">
+              <div class="fc-lens-title">6 Problem Types (Gap + Evidence)</div>
+              <ol class="fc-lens-list">
+                <li><strong>Insufficient or mismatched capacity</strong> — long waits, district saturation vs vacancies, unsuitable hours.</li>
+                <li><strong>Barriers to access or complex procedures</strong> — long forms, slow approvals, language/transport barriers, no staff help.</li>
+                <li><strong>Investment yet to deliver results</strong> — training without jobs, grants without sustained use, land acquired but unready.</li>
+                <li><strong>Weak coordination, follow-up or reporting</strong> — no lead body, broken referrals, siloed departments, late reporting.</li>
+                <li><strong>Weak oversight, verification or appeals</strong> — conflicts of interest, incomplete records, no independent review, slow appeals.</li>
+                <li><strong>Indicators not capturing outcomes</strong> — mismatched periods/denominators, registration counts alone, no completion tracking.</li>
+              </ol>
+            </div>
+            <div class="fc-lens-col">
+              <div class="fc-lens-title">7 Impact Lenses (Use <em>may / could / risks</em>)</div>
+              <ol class="fc-lens-list">
+                <li><strong>Delayed support</strong> — barriers or long waits delay timely help and worsen conditions.</li>
+                <li><strong>Widening inequality</strong> — fewer alternatives, transport or language skills concentrate burden on vulnerable groups.</li>
+                <li><strong>Pressure on families &amp; work</strong> — families cut paid hours or buy private care to fill gaps.</li>
+                <li><strong>Pressure on public services</strong> — unmet community needs shift demand to costlier emergency services.</li>
+                <li><strong>Lower value for money</strong> — underused facilities or grants without sustained outcomes waste public funds.</li>
+                <li><strong>Safety &amp; quality risks</strong> — weak checks or escalation expose users to avoidable harm.</li>
+                <li><strong>Weaker decisions &amp; accountability</strong> — misleading metrics or incomplete records hinder review and targeting.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
         <div class="fc-block">
           <div class="fc-sub-head">
             <span class="fc-badge">30 秒速掃</span>
@@ -529,7 +603,7 @@
       <section id="q2" class="fc-card" aria-labelledby="q2-heading">
         <div class="fc-sec-head">
           <span class="fc-sec-num" aria-hidden="true">03</span>
-          <h2 id="q2-heading">三、Q2 中文速記（五行骨架 ＋ 建議段 4 格公式 ＋ 高危口語／錯字雷區）</h2>
+          <h2 id="q2-heading">三、Q2 中文速記（骨架 ＋ 建議公式 ＋ 六類問題／七類影響 ＋ 口語雷區）</h2>
         </div>
 
         <div class="fc-block">
@@ -560,6 +634,38 @@
           <p class="fc-skeleton">主責部門 → 具體機制 → 配套／門檻 → 量度指標</p>
         </div>
 
+        <div class="fc-block" id="q2-lenses">
+          <div class="fc-sub-head">
+            <span class="fc-badge">拆題視角</span>
+            <h3>六類政策問題 &amp; 七類共通影響（中文）</h3>
+          </div>
+          <div class="fc-lens-split">
+            <div class="fc-lens-col">
+              <div class="fc-lens-title">六類政策問題（拆題痛點 → 建議對策）</div>
+              <ol class="fc-lens-list">
+                <li><strong>供應不足／資源錯配</strong> — 總量不足或地區／時段失衡 → 精準傾斜高需求群組，公私營／NGO 短期補位。</li>
+                <li><strong>使用門檻高／程序繁複</strong> — 手續繁瑣或過度線上化 → 簡化審批、保留人工／關愛櫃位＋合規範本。</li>
+                <li><strong>投入未轉化成成果</strong> — 只重批款或動工，欠實際產出 → 撥款與產出／持續使用率掛鈎，設階段達標。</li>
+                <li><strong>協調、跟進或通報不足</strong> — 各自為政、轉介斷層 → 指定單一牽頭部門／專責小組，訂明轉介與通報時限。</li>
+                <li><strong>監管、核查或申訴不足</strong> — 罰則輕、補救慢、欠獨立覆核 → 按風險分級規管、限時處理＋獨立上訴機制。</li>
+                <li><strong>指標未反映實際結果</strong> — 只計登記或批出宗數 → 改用「雙指標檢討」（成效指標＋副作用／成本指標）。</li>
+              </ol>
+            </div>
+            <div class="fc-lens-col">
+              <div class="fc-lens-title">七類共通影響（理據「事→機→影」嘅「影響」句）</div>
+              <ol class="fc-lens-list">
+                <li><strong>延誤支援</strong> — 輪候長或門檻高 → 錯過適時介入，令原本可處理的問題惡化。</li>
+                <li><strong>擴大不平等</strong> — 一刀切或欠配套 → 基層／長者／中小企承受不成比例代價，擴大差距。</li>
+                <li><strong>加重家庭及工作負擔</strong> — 公共支援缺位 → 家人減工時補位或轉買私營服務，影響勞動參與。</li>
+                <li><strong>推高公共服務壓力</strong> — 前端未解決 → 需求倒灌至更昂貴的緊急服務，加重公共負荷。</li>
+                <li><strong>降低公帑效益</strong> — 資源錯配或無成果 → 公帑未能對準痛點，削弱使用效益。</li>
+                <li><strong>增加安全及質素風險</strong> — 欠事前核查與通報 → 隱患累積，把安全及質素風險轉嫁予公眾。</li>
+                <li><strong>削弱決策與問責</strong> — 指標失真或權責不清 → 難準確評估成效，長遠削弱公共行政問責性。</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
         <div class="fc-block">
           <div class="fc-sub-head">
             <span class="fc-badge fc-badge-danger">書面語防錯</span>
@@ -578,8 +684,9 @@
 
         <div class="fc-card-links" aria-label="Q2 延伸閱讀">
           <a class="fc-link-primary" href="q2-facts/?v=20261204qf3">Q2 47 題必記政策事實 ↗</a>
-          <a href="../q2/?v=20261203f#structure">Q2 五步結構 ↗</a>
-          <a href="../q2/?v=20261203f#tips">Q2 寫作貼士 ↗</a>
+          <a href="../q2/?v=20261204f#structure">Q2 五步結構 ↗</a>
+          <a href="../q2/?v=20261204f#policy-problems-impacts">Q2 六類問題／七類影響詳表 ↗</a>
+          <a href="../q2/?v=20261204f#tips">Q2 寫作貼士 ↗</a>
         </div>
       </section>
 
