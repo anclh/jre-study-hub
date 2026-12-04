@@ -4,11 +4,130 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#0b6e4f" />
-  <meta name="description" content="JRE 考前速記 Final Check — 見題先寫乜、180分鐘時間分配與止蝕線、Q1 格式與急救句式、Q2 建議公式與口語雷區、最後防錯與掃描順序。" />
+  <meta name="description" content="JRE 考前速記 Final Check — 180分鐘時間分配與止蝕線、Q1 英文速記（骨架＋格式＋急救句式）、Q2 中文速記（骨架＋建議公式＋口語雷區）、交卷前防錯清單與最後5分鐘掃描順序。" />
   <title>考前速記｜Final Check · JRE Study Hub</title>
   <link rel="stylesheet" href="../shell/study-theme.css?v=20261127type" />
   <link rel="stylesheet" href="styles.css?v=20261203qf" />
   <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .fc-page {
+      overflow-x: clip;
+    }
+    /* Quick-Jump Pills */
+    .fc-jump {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+      margin-top: var(--space-4);
+    }
+    .fc-jump a {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      min-height: 2.5rem;
+      padding: .35rem .8rem;
+      border: var(--rule);
+      border-radius: 999px;
+      background: var(--color-surface);
+      color: var(--color-jade-deep);
+      font-size: var(--text-small);
+      font-weight: 600;
+      text-decoration: none;
+      line-height: 1.25;
+      transition: background-color .15s ease, border-color .15s ease;
+    }
+    .fc-jump a:hover,
+    .fc-jump a:active {
+      background: var(--color-jade-soft);
+      border-color: var(--color-jade);
+    }
+    .fc-jump a.fc-jump-accent {
+      background: var(--color-jade-soft);
+      border-color: var(--color-jade);
+      font-weight: 700;
+    }
+    .fc-jump a.fc-jump-accent:hover,
+    .fc-jump a.fc-jump-accent:active {
+      background: var(--color-jade);
+      color: #fff;
+    }
+    /* Section Hierarchy */
+    .fc-card {
+      scroll-margin-top: 1rem;
+    }
+    .fc-sec-head {
+      display: flex;
+      align-items: flex-start;
+      gap: .65rem;
+      padding-bottom: var(--space-3);
+      margin-bottom: var(--space-4);
+      border-bottom: var(--rule);
+    }
+    .fc-sec-num {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 1.85rem;
+      height: 1.85rem;
+      padding-inline: .4rem;
+      border-radius: 6px;
+      background: var(--color-jade);
+      color: #fff;
+      font-size: .8125rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      margin-top: .1rem;
+    }
+    .fc-sec-head h2 {
+      margin-bottom: 0;
+      line-height: 1.3;
+    }
+    .fc-sub-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .5rem;
+      margin-bottom: var(--space-3);
+    }
+    .fc-sub-head h3 {
+      margin-bottom: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-ink);
+    }
+    .fc-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: .15rem .5rem;
+      border-radius: 999px;
+      background: var(--color-jade-soft);
+      color: var(--color-jade-deep);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+      line-height: 1.4;
+    }
+    .fc-badge-warn {
+      background: #fef3c7;
+      color: #92400e;
+    }
+    .fc-badge-danger {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+    /* Time Grid: compact 3-col even on mobile */
+    .fc-time-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-2);
+    }
+    .fc-time-box {
+      text-align: center;
+      padding: var(--space-3) var(--space-2);
+    }
+    /* Triage Box */
     .fc-triage {
       margin-top: var(--space-4);
       padding: var(--space-3) var(--space-4);
@@ -29,16 +148,26 @@
       padding-inline-start: 1.2rem;
       list-style: disc;
       font-size: var(--text-small);
+      line-height: 1.6;
     }
     .fc-triage li {
       min-width: 0;
       overflow-wrap: anywhere;
     }
+    /* Skeleton & Notes Readability */
+    .fc-skeleton-list {
+      gap: .55rem;
+      line-height: 1.6;
+    }
+    .fc-notes {
+      gap: .5rem;
+      line-height: 1.65;
+    }
+    /* Format Grid */
     .fc-format-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: var(--space-2);
-      margin-bottom: var(--space-3);
     }
     .fc-format-box {
       min-width: 0;
@@ -47,55 +176,66 @@
       border: var(--rule);
       border-radius: 6px;
       font-size: var(--text-small);
-      line-height: 1.5;
+      line-height: 1.6;
       overflow-wrap: anywhere;
     }
     .fc-format-box strong {
       display: block;
       color: var(--color-jade-deep);
-      margin-bottom: .25rem;
+      margin-bottom: .3rem;
+      font-size: .9375rem;
     }
     .fc-format-box code,
-    .fc-rescue-list code {
+    .fc-rescue-list code,
+    .fc-scan-list code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: .85em;
       background: var(--color-jade-soft);
       padding: .05rem .3rem;
       border-radius: 4px;
     }
+    /* Rescue Sentences as Scannable Cards */
     .fc-rescue-list {
       display: grid;
       gap: var(--space-2);
-      padding-inline-start: 1.25rem;
-      list-style: decimal;
+      padding-inline-start: 0;
+      list-style: none;
       font-size: var(--text-small);
-      line-height: 1.55;
+      line-height: 1.6;
     }
     .fc-rescue-list li {
       min-width: 0;
+      padding: .6rem .8rem;
+      background: var(--color-paper);
+      border: var(--rule);
+      border-inline-start: 3px solid var(--color-jade);
+      border-radius: 6px;
       overflow-wrap: anywhere;
     }
     .fc-rescue-tag {
+      display: block;
       font-weight: 700;
       color: var(--color-jade-deep);
+      margin-bottom: .15rem;
     }
+    /* Oral-to-Written Swaps */
     .fc-swap-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: var(--space-2);
-      margin-top: var(--space-3);
     }
     .fc-swap-item {
       min-width: 0;
-      padding: .45rem .7rem;
+      padding: .55rem .75rem;
       background: var(--color-paper);
       border: var(--rule);
       border-radius: 6px;
       font-size: var(--text-small);
+      line-height: 1.5;
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
-      gap: .35rem;
+      gap: .4rem;
     }
     .fc-swap-bad {
       color: #991b1b;
@@ -108,13 +248,18 @@
     }
     .fc-warn-note {
       margin-top: var(--space-3);
-      padding: .55rem .8rem;
+      padding: .6rem .85rem;
       background: #fef2f2;
       border-inline-start: 3px solid #dc2626;
       border-radius: 6px;
       font-size: var(--text-small);
+      line-height: 1.55;
       color: #991b1b;
       font-weight: 600;
+    }
+    /* Checklist & Scan List */
+    .fc-checklist {
+      line-height: 1.65;
     }
     .fc-scan-list {
       display: grid;
@@ -122,15 +267,49 @@
       padding-inline-start: 0;
       list-style: none;
       font-size: var(--text-small);
+      line-height: 1.6;
     }
     .fc-scan-list li {
       min-width: 0;
-      padding: .45rem .7rem;
+      padding: .55rem .8rem;
       background: var(--color-paper);
       border: var(--rule);
       border-radius: 6px;
       overflow-wrap: anywhere;
     }
+    /* Deep Links Footer inside Cards */
+    .fc-card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-top: var(--space-4);
+      padding-top: var(--space-3);
+      border-top: var(--rule);
+    }
+    .fc-card-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.4rem;
+      padding: .3rem .75rem;
+      border: var(--rule);
+      border-radius: 6px;
+      background: var(--color-paper);
+      color: var(--color-jade-deep);
+      font-size: var(--text-small);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .fc-card-links a:hover,
+    .fc-card-links a:active {
+      background: var(--color-jade-soft);
+      border-color: var(--color-jade);
+    }
+    .fc-card-links a.fc-link-primary {
+      background: var(--color-jade-soft);
+      border-color: var(--color-jade);
+      font-weight: 700;
+    }
+    /* Collapsible Exam-day Tips */
     .fc-details {
       min-width: 0;
       background: var(--color-surface);
@@ -171,8 +350,34 @@
       display: grid;
       gap: var(--space-2);
       font-size: var(--text-small);
+      line-height: 1.65;
+    }
+    .fc-top-return {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: var(--space-2);
+    }
+    .fc-top-return a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.5rem;
+      font-size: var(--text-small);
+      font-weight: 600;
+      color: var(--color-muted);
+      text-decoration: none;
+    }
+    .fc-top-return a:hover,
+    .fc-top-return a:active {
+      color: var(--color-jade-deep);
+      text-decoration: underline;
     }
     @media (max-width: 38rem) {
+      .fc-time-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .fc-time-val {
+        font-size: 1.15rem;
+      }
       .fc-format-grid,
       .fc-swap-grid {
         grid-template-columns: minmax(0, 1fr);
@@ -180,10 +385,13 @@
       .fc-details {
         padding: 0 var(--space-4);
       }
+      .fc-triage {
+        padding: var(--space-3);
+      }
     }
   </style>
 </head>
-<body class="study-screen fc-page">
+<body id="top" class="study-screen fc-page">
   <main class="fc-wrap">
     <nav class="fc-topbar" aria-label="頁面導覽">
       <a class="fc-back" href="../">← 返回主頁 Home</a>
@@ -199,60 +407,25 @@
       <p class="fc-kicker">FINAL CHECK · 考前 1–2 分鐘速覽</p>
       <h1>考前速記｜Final Check</h1>
       <p class="fc-lede">開考獲准動筆後，先於容許草稿位置寫低骨架，再讀題填入短語、數字及資料位置。</p>
+      <nav class="fc-jump" aria-label="快速跳轉">
+        <a href="#timing">時間節奏</a>
+        <a href="#q1">Q1 英文</a>
+        <a href="#q2">Q2 中文</a>
+        <a href="#checklist">交卷掃描</a>
+        <a class="fc-jump-accent" href="q2-facts/?v=20261204qf3">Q2 必記政策事實 ↗</a>
+      </nav>
     </header>
 
     <div class="fc-sections">
-      <section class="fc-card" aria-labelledby="skeleton-heading">
-        <h2 id="skeleton-heading">一、見題先寫乜（Q1 五行 ＋ Q2 五行）</h2>
-        <p class="fc-sub">開考獲准動筆後，於容許草稿位置寫，先留骨架再讀題填短語／數字／資料位置。</p>
-
-        <div class="fc-block">
-          <h3 lang="en">Q1 英文（五行骨架）</h3>
-          <ul class="fc-skeleton-list" lang="en">
-            <li><strong>TASK:</strong> Role → Reader | Ask | Objective | Criteria / Limits</li>
-            <li><strong>PROBLEMS:</strong> Gap + Evidence → Impact</li>
-            <li><strong>OPTIONS:</strong> Same criteria | Benefit / Constraint / Cost → Pick</li>
-            <li><strong>DELIVERY:</strong> Who | What | When / Pilot | Resources / Safeguards</li>
-            <li><strong>CLOSE:</strong> KPIs + Baseline | Review → Decision | Approval</li>
-          </ul>
-          <ul class="fc-notes">
-            <li>先讀題鎖定 Task（含文件格式）及指定準則／預算／時限／權限；再掃 Data File 標記問題、方案與限制，數據核對時段、群體、單位與分母。</li>
-            <li>問題及方案數按題目需要；成本分清 <span lang="en">one-off / recurrent</span>，KPI 須同口徑 <span lang="en">baseline</span>，欠資料標明「先收集」，唔作數。</li>
-            <li>呈批按題目對象調整，唔固定寫 <span lang="en">Members</span>。</li>
-          </ul>
-          <div class="fc-deep-links">
-            <a href="../q1/?v=20261204a#structure">Q1 結構詳解 ↗</a>
-            <a href="../q1/?v=20261204a#tips">Q1 寫作貼士 ↗</a>
-          </div>
+      <!-- 1. Timing & Time-Crash Triage -->
+      <section id="timing" class="fc-card" aria-labelledby="timing-heading">
+        <div class="fc-sec-head">
+          <span class="fc-sec-num" aria-hidden="true">01</span>
+          <h2 id="timing-heading">一、開考時間分配（180 分鐘）＋「時間唔夠」止蝕觸發線</h2>
         </div>
 
-        <div class="fc-block">
-          <h3>Q2 中文（五行骨架）</h3>
-          <ul class="fc-skeleton-list">
-            <li><strong>審題：</strong>題眼／停筆時間 → 立場或判斷＋條件</li>
-            <li><strong>理據：</strong>理1＋例｜理2＋例</li>
-            <li><strong>反駁：</strong>最強反方 → 回應／界線</li>
-            <li><strong>建議：</strong>誰做＋措施／替代｜量度指標</li>
-            <li><strong>短結：</strong>重申立場或判斷＋首要條件｜不加新論點</li>
-          </ul>
-          <ul class="fc-notes">
-            <li>「是否同意」題明確支持／反對；「評析／建議」題先定整體判斷或優先方向。</li>
-            <li>兩項不同理據於草稿各寫論點詞＋相關香港例子，正文展開「事實 → 機制 → 受影響者」。</li>
-            <li>承認最強反方再回應；建議講清誰做、做乜、如何量度；短結唔加新論點。</li>
-          </ul>
-          <div class="fc-deep-links">
-            <a href="q2-facts/?v=20261204qf3">Q2 47 題必記事實 ↗</a>
-            <a href="../q2/?v=20261203f#structure">Q2 五步結構 ↗</a>
-            <a href="../q2/?v=20261203f#tips">Q2 寫作貼士 ↗</a>
-          </div>
-        </div>
-
-        <p class="fc-shared-rule">先跟題目要求，骨架係防漏提示，唔係固定段數；草稿寫詞，正文先展開推論。</p>
-      </section>
-
-      <section class="fc-card" aria-labelledby="timing-heading">
-        <h2 id="timing-heading">二、時間分配（總共 180 分鐘）</h2>
         <p>JRE 全卷共 <strong>180 分鐘</strong>（3 小時），必須完成 <strong>Q1 英文 ＋ Q2 中文</strong>，時間自行分配。</p>
+
         <div class="fc-time-grid" role="list" aria-label="建議時間分配">
           <div class="fc-time-box" role="listitem">
             <div class="fc-time-label">Q1 英文</div>
@@ -267,6 +440,7 @@
             <div class="fc-time-val">10 分鐘</div>
           </div>
         </div>
+
         <div class="fc-triage" aria-label="時間唔夠止蝕觸發線">
           <h3>「時間唔夠」止蝕觸發線（Time-Crash Triage）</h3>
           <ul>
@@ -274,18 +448,48 @@
             <li><strong>Q2 剩 15 分鐘：</strong>每步壓縮為 2–3 句（「<strong>立場 ＋ 1 條機制 ＋ 1 句反駁 ＋ 具體措施 ＋ 1 句短結</strong>」），寧願結構齊全唔好斷尾。</li>
           </ul>
         </div>
+
         <p class="fc-source-note"><strong>個人建議，非官方每題時限；已包括讀題、規劃及寫作。</strong>（合計：95 ＋ 75 ＋ 10 ＝ 180 分鐘）</p>
         <p class="fc-source-note">官方考試說明：<a href="https://www.csb.gov.hk/english/recruit/exammat/353.html" target="_blank" rel="noopener">公務員事務局 JRE 考試資料 ↗</a></p>
       </section>
 
-      <section class="fc-card" aria-labelledby="q1-rescue-heading">
-        <h2 id="q1-rescue-heading">三、Q1 格式抬頭 ＋ 5 句急救句式</h2>
+      <!-- 2. Q1 English Quick Reference -->
+      <section id="q1" class="fc-card" aria-labelledby="q1-heading">
+        <div class="fc-sec-head">
+          <span class="fc-sec-num" aria-hidden="true">02</span>
+          <h2 id="q1-heading">二、Q1 英文速記（五行骨架 ＋ 格式抬頭 ＋ 5 句急救句式）</h2>
+        </div>
+
+        <p class="fc-sub">開考獲准動筆後，於容許草稿位置寫，先留骨架再讀題填短語／數字／資料位置。</p>
+
         <div class="fc-block">
-          <h3>文件格式抬頭與呈批對照</h3>
+          <div class="fc-sub-head">
+            <span class="fc-badge">草稿骨架</span>
+            <h3 lang="en">Q1 英文（五行骨架）</h3>
+          </div>
+          <ul class="fc-skeleton-list" lang="en">
+            <li><strong>TASK:</strong> Role → Reader | Ask | Objective | Criteria / Limits</li>
+            <li><strong>PROBLEMS:</strong> Gap + Evidence → Impact</li>
+            <li><strong>OPTIONS:</strong> Same criteria | Benefit / Constraint / Cost → Pick</li>
+            <li><strong>DELIVERY:</strong> Who | What | When / Pilot | Resources / Safeguards</li>
+            <li><strong>CLOSE:</strong> KPIs + Baseline | Review → Decision | Approval</li>
+          </ul>
+          <ul class="fc-notes">
+            <li>先讀題鎖定 Task（含文件格式）及指定準則／預算／時限／權限；再掃 Data File 標記問題、方案與限制，數據核對時段、群體、單位與分母。</li>
+            <li>問題及方案數按題目需要；成本分清 <span lang="en">one-off / recurrent</span>，KPI 須同口徑 <span lang="en">baseline</span>，欠資料標明「先收集」，唔作數。</li>
+            <li>呈批按題目對象調整，唔固定寫 <span lang="en">Members</span>。</li>
+          </ul>
+        </div>
+
+        <div class="fc-block">
+          <div class="fc-sub-head">
+            <span class="fc-badge">格式對照</span>
+            <h3>文件格式抬頭與呈批對照</h3>
+          </div>
           <div class="fc-format-grid">
             <div class="fc-format-box">
               <strong lang="en">Discussion Paper</strong>
-              開頭：<code>Title / Purpose</code><br />
+              開頭：<code lang="en">Title / Purpose</code><br />
               呈批：<code lang="en">For Members' consideration / advice</code>
             </div>
             <div class="fc-format-box">
@@ -302,35 +506,95 @@
         </div>
 
         <div class="fc-block">
-          <h3>5 句萬用急救骨架句（考前 30 秒掃完）</h3>
+          <div class="fc-sub-head">
+            <span class="fc-badge">30 秒速掃</span>
+            <h3>5 句萬用急救骨架句（考前 30 秒掃完）</h3>
+          </div>
           <ol class="fc-rescue-list">
-            <li><span class="fc-rescue-tag">交代限制（Constraint）：</span><span lang="en">While Option X offers [benefit], its feasibility is constrained by [budget / timeline / manpower].</span></li>
-            <li><span class="fc-rescue-tag">行內處理反方（Inline objection）：</span><span lang="en">Although stakeholders may raise concerns over [risk], this can be mitigated through [safeguard].</span></li>
-            <li><span class="fc-rescue-tag">提出試行（Phased pilot）：</span><span lang="en">To contain operational risk, a phased pilot in [target group] is recommended before territory-wide rollout.</span></li>
-            <li><span class="fc-rescue-tag">交代缺資料（Data gap）：</span><span lang="en">As baseline data on [metric] is currently unavailable, [dept] should collect baseline figures before full rollout.</span></li>
-            <li><span class="fc-rescue-tag">呈批收尾（Approval）：</span><span lang="en">[Members / Addressee] are invited to endorse the recommended option and implementation plan above.</span></li>
+            <li><span class="fc-rescue-tag">1. 交代限制（Constraint）</span><span lang="en">While Option X offers [benefit], its feasibility is constrained by [budget / timeline / manpower].</span></li>
+            <li><span class="fc-rescue-tag">2. 行內處理反方（Inline objection）</span><span lang="en">Although stakeholders may raise concerns over [risk], this can be mitigated through [safeguard].</span></li>
+            <li><span class="fc-rescue-tag">3. 提出試行（Phased pilot）</span><span lang="en">To contain operational risk, a phased pilot in [target group] is recommended before territory-wide rollout.</span></li>
+            <li><span class="fc-rescue-tag">4. 交代缺資料（Data gap）</span><span lang="en">As baseline data on [metric] is currently unavailable, [dept] should collect baseline figures before full rollout.</span></li>
+            <li><span class="fc-rescue-tag">5. 呈批收尾（Approval）</span><span lang="en">[Members / Addressee] are invited to endorse the recommended option and implementation plan above.</span></li>
           </ol>
         </div>
-      </section>
 
-      <section class="fc-card" aria-labelledby="q2-formula-heading">
-        <h2 id="q2-formula-heading">四、Q2 建議段 4 格公式 ＋ 高危口語／錯字雷區</h2>
-        <p class="fc-skeleton">主責部門 → 具體機制 → 配套／門檻 → 量度指標</p>
-        <div class="fc-swap-grid" role="list" aria-label="口語轉書面語對照">
-          <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">唔少</span><span>→</span><span class="fc-swap-good">相當比例／不少</span></div>
-          <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">睇返</span><span>→</span><span class="fc-swap-good">觀乎／回顧</span></div>
-          <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">俾</span><span>→</span><span class="fc-swap-good">予／向……提供</span></div>
-          <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">解決到</span><span>→</span><span class="fc-swap-good">有效紓緩／針對性處理</span></div>
-          <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">咁樣</span><span>→</span><span class="fc-swap-good">此舉／藉此</span></div>
-          <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">好似</span><span>→</span><span class="fc-swap-good">譬如／例如</span></div>
+        <div class="fc-card-links" aria-label="Q1 延伸閱讀">
+          <a href="../q1/?v=20261204a#structure">Q1 結構詳解 ↗</a>
+          <a href="../q1/?v=20261204a#tips">Q1 寫作貼士 ↗</a>
         </div>
-        <p class="fc-warn-note">提醒：Q2 全程以繁體中文書面語作答，切勿寫簡體字或廣東話口語。</p>
       </section>
 
-      <section class="fc-card" aria-labelledby="checklist-heading">
-        <h2 id="checklist-heading">五、最後防錯短清單 ＋ 交卷前 5 分鐘掃描順序</h2>
+      <!-- 3. Q2 Chinese Quick Reference -->
+      <section id="q2" class="fc-card" aria-labelledby="q2-heading">
+        <div class="fc-sec-head">
+          <span class="fc-sec-num" aria-hidden="true">03</span>
+          <h2 id="q2-heading">三、Q2 中文速記（五行骨架 ＋ 建議段 4 格公式 ＋ 高危口語／錯字雷區）</h2>
+        </div>
+
         <div class="fc-block">
-          <h3>四點防錯短清單</h3>
+          <div class="fc-sub-head">
+            <span class="fc-badge">草稿骨架</span>
+            <h3>Q2 中文（五行骨架）</h3>
+          </div>
+          <ul class="fc-skeleton-list">
+            <li><strong>審題：</strong>題眼／停筆時間 → 立場或判斷＋條件</li>
+            <li><strong>理據：</strong>理1＋例｜理2＋例</li>
+            <li><strong>反駁：</strong>最強反方 → 回應／界線</li>
+            <li><strong>建議：</strong>誰做＋措施／替代｜量度指標</li>
+            <li><strong>短結：</strong>重申立場或判斷＋首要條件｜不加新論點</li>
+          </ul>
+          <ul class="fc-notes">
+            <li>「是否同意」題明確支持／反對；「評析／建議」題先定整體判斷或優先方向。</li>
+            <li>兩項不同理據於草稿各寫論點詞＋相關香港例子，正文展開「事實 → 機制 → 受影響者」。</li>
+            <li>承認最強反方再回應；建議講清誰做、做乜、如何量度；短結唔加新論點。</li>
+          </ul>
+          <p class="fc-shared-rule">先跟題目要求，骨架係防漏提示，唔係固定段數；草稿寫詞，正文先展開推論。</p>
+        </div>
+
+        <div class="fc-block">
+          <div class="fc-sub-head">
+            <span class="fc-badge">建議公式</span>
+            <h3>建議段 4 格公式</h3>
+          </div>
+          <p class="fc-skeleton">主責部門 → 具體機制 → 配套／門檻 → 量度指標</p>
+        </div>
+
+        <div class="fc-block">
+          <div class="fc-sub-head">
+            <span class="fc-badge fc-badge-danger">書面語防錯</span>
+            <h3>高危口語／錯字雷區（口語轉書面語）</h3>
+          </div>
+          <div class="fc-swap-grid" role="list" aria-label="口語轉書面語對照">
+            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">唔少</span><span>→</span><span class="fc-swap-good">相當比例／不少</span></div>
+            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">睇返</span><span>→</span><span class="fc-swap-good">觀乎／回顧</span></div>
+            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">俾</span><span>→</span><span class="fc-swap-good">予／向……提供</span></div>
+            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">解決到</span><span>→</span><span class="fc-swap-good">有效紓緩／針對性處理</span></div>
+            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">咁樣</span><span>→</span><span class="fc-swap-good">此舉／藉此</span></div>
+            <div class="fc-swap-item" role="listitem"><span class="fc-swap-bad">好似</span><span>→</span><span class="fc-swap-good">譬如／例如</span></div>
+          </div>
+          <p class="fc-warn-note">提醒：Q2 全程以繁體中文書面語作答，切勿寫簡體字或廣東話口語。</p>
+        </div>
+
+        <div class="fc-card-links" aria-label="Q2 延伸閱讀">
+          <a class="fc-link-primary" href="q2-facts/?v=20261204qf3">Q2 47 題必記政策事實 ↗</a>
+          <a href="../q2/?v=20261203f#structure">Q2 五步結構 ↗</a>
+          <a href="../q2/?v=20261203f#tips">Q2 寫作貼士 ↗</a>
+        </div>
+      </section>
+
+      <!-- 4. Pre-submission Checklist & Last 5-min Scan -->
+      <section id="checklist" class="fc-card" aria-labelledby="checklist-heading">
+        <div class="fc-sec-head">
+          <span class="fc-sec-num" aria-hidden="true">04</span>
+          <h2 id="checklist-heading">四、交卷前｜四點防錯短清單 ＋ 最後 5 分鐘掃描順序</h2>
+        </div>
+
+        <div class="fc-block">
+          <div class="fc-sub-head">
+            <span class="fc-badge">防錯清單</span>
+            <h3>四點防錯短清單</h3>
+          </div>
           <ol class="fc-checklist">
             <li><strong>答齊題目／語言格式：</strong>核對 Q1 文件格式與指定要求、Q2 繁中作答及所有分題，唔漏答。</li>
             <li><strong>證據口徑及政策狀態準確：</strong>核對時段、單位與分母，分清已實施、試行或擬議；投入唔等於成果。</li>
@@ -340,7 +604,10 @@
         </div>
 
         <div class="fc-block">
-          <h3>交卷前最後 5 分鐘「掃描順序」</h3>
+          <div class="fc-sub-head">
+            <span class="fc-badge fc-badge-warn">最後 5 分鐘</span>
+            <h3>交卷前最後 5 分鐘「掃描順序」</h3>
+          </div>
           <ol class="fc-scan-list">
             <li><strong>① 檢查分題與頁數：</strong>有冇漏答任何分題、漏寫頁碼或題號。</li>
             <li><strong>② 核對 Q1 數據口徑：</strong>數字、<code>$</code>／<code>%</code>、年份及單位有冇抄錯 Data File。</li>
@@ -351,6 +618,7 @@
         </div>
       </section>
 
+      <!-- Practical Exam-day Reminder -->
       <details class="fc-details">
         <summary>明日考場實務極短提示</summary>
         <div class="fc-details-body">
@@ -358,6 +626,10 @@
           <p><strong>進場心法：寫完齊結構 &gt; 追求完美用字。</strong></p>
         </div>
       </details>
+
+      <div class="fc-top-return">
+        <a href="#top">↑ 返回頂部</a>
+      </div>
     </div>
   </main>
 </body>
