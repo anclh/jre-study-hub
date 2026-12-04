@@ -411,6 +411,83 @@
       color: var(--color-jade-deep);
       margin-bottom: .15rem;
     }
+    /* Q1 23-Cell Breakdown Responsive Table */
+    .fc-bd-group {
+      margin-top: var(--space-3);
+    }
+    .fc-bd-group:first-of-type {
+      margin-top: var(--space-2);
+    }
+    .fc-bd-group-title {
+      margin: 0 0 .4rem;
+      font-size: .9375rem;
+      font-weight: 700;
+      color: var(--color-jade-deep);
+    }
+    .fc-bd-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: var(--text-small);
+      line-height: 1.55;
+      table-layout: fixed;
+    }
+    .fc-bd-table th,
+    .fc-bd-table td {
+      padding: .5rem .65rem;
+      border: var(--rule);
+      text-align: start;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+    .fc-bd-table th {
+      background: var(--color-jade-soft);
+      color: var(--color-jade-deep);
+      font-weight: 700;
+    }
+    .fc-bd-table col.fc-bd-c1 { width: 17%; }
+    .fc-bd-table col.fc-bd-c2 { width: 31%; }
+    .fc-bd-table col.fc-bd-c3 { width: 52%; }
+    .fc-bd-cell-name {
+      font-weight: 700;
+      color: var(--color-jade-deep);
+    }
+    @media (max-width: 639px) {
+      .fc-bd-table,
+      .fc-bd-table thead,
+      .fc-bd-table tbody,
+      .fc-bd-table tr,
+      .fc-bd-table th,
+      .fc-bd-table td {
+        display: block;
+        width: 100%;
+      }
+      .fc-bd-table thead {
+        display: none;
+      }
+      .fc-bd-table tr {
+        margin-bottom: .5rem;
+        border: var(--rule);
+        border-inline-start: 3px solid var(--color-jade);
+        border-radius: 6px;
+        background: var(--color-paper);
+        overflow: hidden;
+      }
+      .fc-bd-table td {
+        border: 0;
+        border-top: var(--rule);
+        padding: .4rem .7rem;
+      }
+      .fc-bd-table td:first-child {
+        border-top: 0;
+        background: var(--color-jade-soft);
+        padding-bottom: .35rem;
+      }
+      .fc-bd-table td[data-label]:not(:first-child)::before {
+        content: attr(data-label) "：";
+        font-weight: 700;
+        color: var(--color-jade-deep);
+      }
+    }
     /* Oral-to-Written Swaps */
     .fc-swap-grid {
       display: grid;
@@ -704,6 +781,103 @@
                 <li>問題及方案數按題目需要；成本分清 <span lang="en">one-off / recurrent</span>，KPI 須同口徑 <span lang="en">baseline</span>，欠資料標明「先收集」，唔作數。</li>
                 <li>呈批按題目對象調整，唔固定寫 <span lang="en">Members</span>。</li>
               </ul>
+            </details>
+          </div>
+
+          <div class="fc-block" id="q1-task-breakdown">
+            <details class="fc-block-details" open>
+              <summary class="fc-sub-head">
+                <span class="fc-sub-head-main">
+                  <span class="fc-badge">23 小格拆解</span>
+                  <h3>五行骨架逐格拆解｜From planning to writing</h3>
+                </span>
+              </summary>
+
+              <div class="fc-bd-group">
+                <h4 class="fc-bd-group-title">TASK｜先審題，再寫 Opening（5 格）</h4>
+                <table class="fc-bd-table">
+                  <colgroup><col class="fc-bd-c1"><col class="fc-bd-c2"><col class="fc-bd-c3"></colgroup>
+                  <thead><tr><th>小格</th><th>要做嘅動作</th><th>英文提示或句式</th></tr></thead>
+                  <tbody>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Role</td><td data-label="要做嘅動作">確認身份及權限</td><td data-label="英文提示或句式"><span lang="en">I am writing as [role].</span>（只作草稿提醒，通常毋須寫入正文）</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Reader</td><td data-label="要做嘅動作">確認讀者及可批甚麼</td><td data-label="英文提示或句式"><span lang="en">To: [reader / decision-maker]</span>（按文件格式）</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Ask</td><td data-label="要做嘅動作">圈分析／比較／建議／請示</td><td data-label="英文提示或句式" lang="en">This paper examines [issue], compares [options] and seeks endorsement of [proposal].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Objective</td><td data-label="要做嘅動作">想改善結果</td><td data-label="英文提示或句式" lang="en">The aim is to [desired outcome].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Criteria / Limits</td><td data-label="要做嘅動作">分清準則及硬限制</td><td data-label="英文提示或句式" lang="en">The proposal must meet [criteria] within [budget / deadline / authority].</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="fc-bd-group">
+                <h4 class="fc-bd-group-title">PROBLEMS｜每個獨立問題一段（3 格）</h4>
+                <table class="fc-bd-table">
+                  <colgroup><col class="fc-bd-c1"><col class="fc-bd-c2"><col class="fc-bd-c3"></colgroup>
+                  <thead><tr><th>小格</th><th>要做嘅動作</th><th>英文提示或句式</th></tr></thead>
+                  <tbody>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Gap</td><td data-label="要做嘅動作">現況與目標落差</td><td data-label="英文提示或句式" lang="en">A key barrier to [objective] is [specific gap].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Evidence</td><td data-label="要做嘅動作">引 Data File 並解釋</td><td data-label="英文提示或句式" lang="en">Document [X] shows [evidence]. This suggests [interpretation].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Impact</td><td data-label="要做嘅動作">邊個受影響及後果</td><td data-label="英文提示或句式" lang="en">If unresolved, [affected group / service] may face [consequence].</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="fc-bd-group">
+                <h4 class="fc-bd-group-title">OPTIONS｜所有方案同一把尺（5 格）</h4>
+                <table class="fc-bd-table">
+                  <colgroup><col class="fc-bd-c1"><col class="fc-bd-c2"><col class="fc-bd-c3"></colgroup>
+                  <thead><tr><th>小格</th><th>要做嘅動作</th><th>英文提示或句式</th></tr></thead>
+                  <tbody>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Same criteria</td><td data-label="要做嘅動作">題目指定／最影響決定準則</td><td data-label="英文提示或句式" lang="en">The options are assessed against [criteria].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Benefit</td><td data-label="要做嘅動作">各方案具體好處</td><td data-label="英文提示或句式" lang="en">Option A would [benefit].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Constraint</td><td data-label="要做嘅動作">限制怎影響</td><td data-label="英文提示或句式" lang="en">However, [constraint] would limit [effectiveness / feasibility].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Cost</td><td data-label="要做嘅動作">資金人手時間代價，一次性／經常分開</td><td data-label="英文提示或句式" lang="en">It would require [one-off cost] and [annual recurrent cost].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Pick</td><td data-label="要做嘅動作">選擇原因及主要疑慮</td><td data-label="英文提示或句式" lang="en">On balance, [option] is preferred because [reason]. To address [concern], [party] should [safeguard].</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="fc-bd-group">
+                <h4 class="fc-bd-group-title">DELIVERY｜首選變可執行建議（5 格）</h4>
+                <table class="fc-bd-table">
+                  <colgroup><col class="fc-bd-c1"><col class="fc-bd-c2"><col class="fc-bd-c3"></colgroup>
+                  <thead><tr><th>小格</th><th>要做嘅動作</th><th>英文提示或句式</th></tr></thead>
+                  <tbody>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Who</td><td data-label="要做嘅動作">牽頭協作</td><td data-label="英文提示或句式" lang="en">[Lead] should coordinate implementation, with [partner] responsible for [task].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">What</td><td data-label="要做嘅動作">核心措施處理 P1</td><td data-label="英文提示或句式" lang="en">The scheme should [core measure] to address [P1].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">When / Pilot</td><td data-label="要做嘅動作">幾時邊度試幾耐</td><td data-label="英文提示或句式" lang="en">A pilot should run in [setting] for [period], starting [time].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Resources</td><td data-label="要做嘅動作">資金人手承接力</td><td data-label="英文提示或句式" lang="en">Before launch, [lead] should confirm [funding / staffing / capacity].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Safeguards</td><td data-label="要做嘅動作">配套處理 P2／風險</td><td data-label="英文提示或句式" lang="en">To address [P2 / risk], [party] should provide [specific safeguard].</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="fc-bd-group">
+                <h4 class="fc-bd-group-title">CLOSE｜量度→檢討→決定→呈批（5 格）</h4>
+                <table class="fc-bd-table">
+                  <colgroup><col class="fc-bd-c1"><col class="fc-bd-c2"><col class="fc-bd-c3"></colgroup>
+                  <thead><tr><th>小格</th><th>要做嘅動作</th><th>英文提示或句式</th></tr></thead>
+                  <tbody>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">KPIs</td><td data-label="要做嘅動作">問題改善／服務質素</td><td data-label="英文提示或句式" lang="en">Performance should be measured using [outcome / quality indicators].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Baseline</td><td data-label="要做嘅動作">試行前同口徑數據</td><td data-label="英文提示或句式" lang="en">Results should be compared with [like-for-like pre-pilot baselines].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Review</td><td data-label="要做嘅動作">合適時間</td><td data-label="英文提示或句式" lang="en">[Lead] should review the results after [period].</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Decision</td><td data-label="要做嘅動作">擴展調整停止</td><td data-label="英文提示或句式" lang="en">It should expand the scheme only if [conditions]; otherwise, it should modify or discontinue it.</td></tr>
+                    <tr><td class="fc-bd-cell-name" data-label="小格" lang="en">Approval</td><td data-label="要做嘅動作">今次要批咩</td><td data-label="英文提示或句式" lang="en">Members are invited to endorse [specific proposal].</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="fc-bd-group">
+                <h4 class="fc-bd-group-title">五句口訣</h4>
+                <ul class="fc-rescue-list" aria-label="五行骨架五句口訣">
+                  <li><span class="fc-rescue-tag">TASK</span>我係邊個，寫俾邊個，要做咩，為咩，有咩限制？</li>
+                  <li><span class="fc-rescue-tag">PROBLEMS</span>差咩，有咩證據，造成咩後果？</li>
+                  <li><span class="fc-rescue-tag">OPTIONS</span>同尺比較，利、限、成本，最後揀。</li>
+                  <li><span class="fc-rescue-tag">DELIVERY</span>誰、做咩、幾時試、人錢、保障。</li>
+                  <li><span class="fc-rescue-tag">CLOSE</span>量咩、同咩比、幾時檢討、之後點、而家批咩。</li>
+                </ul>
+              </div>
+
+              <p class="fc-shared-rule"><strong>提醒：</strong>每格係內容檢查，唔代表一定各寫一句。按題目要求調整；數字跟 Data File；未知成本列明待估算及審批；基線欠缺先收集；Members 按實際讀者改。全屬學習填空骨架、非官方硬性格式。</p>
             </details>
           </div>
 
